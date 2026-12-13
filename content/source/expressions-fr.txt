@@ -1,0 +1,84 @@
+[Psychology]
+prendre du recul|S'éloigner mentalement d'une situation pour mieux la comprendre.|Avant de répondre à cette critique, elle a préféré prendre du recul.
+un biais de confirmation|Une tendance à retenir surtout ce qui confirme une conviction préalable.|Son biais de confirmation lui faisait ignorer les témoignages contraires.
+remettre en question|Examiner de nouveau une idée dont on doutait peu jusque-là.|Cette rencontre l'a amené à remettre en question ses certitudes.
+faire la part des choses|Distinguer les éléments d'une situation pour porter un jugement nuancé.|Il faut faire la part des choses entre fatigue passagère et désaccord profond.
+se fier aux apparences|Juger à partir de signes visibles qui peuvent être trompeurs.|Se fier aux apparences conduit parfois à confondre assurance et compétence.
+[Philosophy]
+aller de soi|Paraître évident sans nécessiter de justification.|Ce qui va de soi dans une famille peut surprendre dans une autre.
+encore faut-il distinguer|Introduire une distinction nécessaire pour préciser un raisonnement.|La liberté compte, encore faut-il distinguer choix réel et choix imposé.
+une fin en soi|Une chose recherchée pour sa propre valeur.|La connaissance peut constituer une fin en soi.
+donner du sens à|Rendre une expérience compréhensible ou lui attribuer une valeur.|Transmettre un savoir donne du sens à son travail.
+à bien des égards|Sous plusieurs aspects, sans affirmer que cela vaut absolument.|À bien des égards, attendre fait partie de l'apprentissage.
+[Economics]
+un coût caché|Une dépense ou une conséquence négative peu visible au premier abord.|Les trajets quotidiens représentent un coût caché du logement moins cher.
+faire peser le coût sur|Faire supporter une dépense ou un désavantage à quelqu'un.|Cette organisation fait peser le coût des retards sur les clients.
+à long terme|Sur une période assez longue pour dépasser les effets immédiats.|À long terme, entretenir le matériel revient souvent moins cher.
+une marge de manœuvre|Une capacité à agir ou à choisir malgré des contraintes.|Une petite épargne lui a rendu une marge de manœuvre.
+un arbitrage nécessaire|Un choix entre des avantages qu'on ne peut pas tous obtenir.|Le budget oblige à un arbitrage nécessaire entre confort et proximité.
+[Science]
+à la lumière de|En tenant compte d'une information ou d'un élément nouveau.|Il faut revoir cette hypothèse à la lumière des résultats.
+écarter une hypothèse|Exclure une explication parce qu'elle ne correspond pas aux éléments disponibles.|Cette observation ne suffit pas à écarter une hypothèse.
+un faisceau d'indices|Un ensemble de signes qui, rapprochés, soutiennent une interprétation.|Un faisceau d'indices est plus convaincant qu'une anecdote isolée.
+rester prudent quant à|Éviter une conclusion trop assurée au sujet de quelque chose.|Il faut rester prudent quant à la portée de cette expérience.
+mettre à l'épreuve|Tester la solidité d'une idée ou d'une méthode.|Un résultat surprenant permet de mettre à l'épreuve nos explications.
+[Technology]
+reprendre la main|Retrouver le contrôle d'une action ou d'une décision.|Désactiver les alertes lui a permis de reprendre la main sur ses soirées.
+un effet pervers|Une conséquence indésirable produite par une mesure pourtant bien intentionnée.|La mesure a eu pour effet pervers de multiplier les démarches.
+faciliter l'accès à|Rendre une ressource ou une activité plus accessible.|Un outil simple peut faciliter l'accès à la création musicale.
+déléguer son jugement|Laisser un autre acteur ou un outil décider à sa place.|Suivre une recommandation ne devrait pas signifier déléguer son jugement.
+une dépendance accrue|Un besoin plus important de recourir à quelque chose pour agir.|L'automatisation peut entraîner une dépendance accrue aux outils.
+[History]
+avec le recul|En jugeant une situation après un certain temps, avec davantage d'informations.|Avec le recul, cette décision paraît moins inévitable.
+remettre dans son contexte|Interpréter un fait en tenant compte des circonstances de son époque.|Remettre une lettre dans son contexte permet d'en saisir le ton.
+laisser une empreinte|Produire une influence qui reste perceptible dans le temps.|Les migrations ont laissé une empreinte dans les noms de rues.
+un récit dominant|Une interprétation largement diffusée qui peut masquer d'autres points de vue.|Les archives familiales compliquent parfois le récit dominant.
+faire l'objet de débats|Susciter plusieurs interprétations ou positions discutées.|L'héritage de cette réforme continue de faire l'objet de débats.
+[Human behavior]
+se conformer aux attentes|Adapter son comportement à ce que les autres jugent souhaitable.|Elle se conformait aux attentes du groupe sans partager son avis.
+un cercle vicieux|Un enchaînement dans lequel une difficulté renforce ce qui l'a produite.|Le silence et la méfiance ont créé un cercle vicieux.
+prêter une intention à|Attribuer un motif à quelqu'un sans nécessairement le connaître.|On prête parfois une intention hostile à une simple maladresse.
+chercher l'approbation|Vouloir obtenir l'accord ou l'estime des autres.|Chercher l'approbation de tous peut empêcher de prendre position.
+laisser le bénéfice du doute|Ne pas retenir immédiatement l'interprétation la plus défavorable.|Je lui ai laissé le bénéfice du doute quand il a oublié de répondre.
+[Relationships]
+poser des limites|Préciser ce que l'on accepte pour préserver une relation ou son équilibre.|Poser des limites permet parfois de rester disponible sans s'épuiser.
+un non-dit|Une attente ou un désaccord qui reste inexprimé.|Un non-dit sur les dépenses a fini par créer des tensions.
+faire un pas vers l'autre|Accepter un effort ou une concession pour améliorer la relation.|Chacun a fait un pas vers l'autre pour trouver un rythme de visites.
+renouer le dialogue|Recommencer à échanger après une période de silence ou de tension.|Reconnaître sa maladresse a permis de renouer le dialogue.
+tenir compte de|Intégrer un élément ou le point de vue d'autrui dans sa décision.|Il faut tenir compte de sa fatigue avant de lui demander une réponse.
+[Business]
+tenir ses engagements|Faire ce que l'on a promis.|Une petite entreprise fidélise ses clients en tenant ses engagements.
+une logique de court terme|Une manière de décider qui privilégie les résultats immédiats.|Une logique de court terme peut fragiliser la qualité du service.
+faire valoir un argument|Présenter une raison afin qu'elle soit prise en considération.|Elle a fait valoir un argument concret en faveur de la formation.
+responsabiliser les équipes|Donner aux collaborateurs une capacité d'action accompagnée de responsabilités.|Responsabiliser les équipes suppose de leur laisser une vraie autonomie.
+des intérêts divergents|Des objectifs qui ne vont pas spontanément dans la même direction.|Clients et fournisseurs peuvent avoir des intérêts divergents sur les délais.
+[Society]
+le vivre-ensemble|La manière dont des personnes différentes partagent un espace social.|Le vivre-ensemble se construit aussi dans les petits espaces communs.
+avoir voix au chapitre|Pouvoir participer à une discussion ou à une décision.|Les habitants veulent avoir voix au chapitre sur l'avenir du quartier.
+creuser les inégalités|Augmenter les différences d'accès aux ressources ou aux possibilités.|Une procédure uniquement numérique peut creuser les inégalités.
+un bien commun|Une ressource ou un avantage dont la communauté partage l'usage et la responsabilité.|Le parc est un bien commun qui demande un entretien régulier.
+retisser des liens|Reconstruire des relations sociales affaiblies ou rompues.|Un atelier de quartier peut contribuer à retisser des liens.
+[Productivity]
+ménager des plages de temps|Réserver des périodes suffisamment longues pour une activité.|Elle ménage des plages de temps sans réunion pour réfléchir.
+une marge de sécurité|Une réserve de temps ou de moyens pour absorber l'imprévu.|Prévoir une marge de sécurité évite de travailler constamment dans l'urgence.
+disperser ses efforts|Répartir son énergie entre trop d'activités pour progresser efficacement.|À force de tout commencer, il dispersait ses efforts.
+aller à l'essentiel|Se concentrer sur ce qui compte vraiment.|Clarifier la question permet d'aller à l'essentiel.
+un rendement décroissant|Une situation où chaque effort supplémentaire apporte moins de bénéfices.|Au-delà d'un certain temps, la révision présente un rendement décroissant.
+[Personal development]
+se donner les moyens de|Organiser des conditions concrètes pour rendre un objectif possible.|Elle se donne les moyens de progresser en réservant dix minutes par jour.
+revoir ses ambitions|Modifier ses objectifs à partir de son expérience ou de ses priorités.|Revoir ses ambitions peut être un choix réfléchi plutôt qu'un renoncement.
+tirer parti d'un échec|Utiliser une difficulté passée pour améliorer une démarche.|Il a tiré parti de son échec en demandant un retour précis.
+prendre son élan|Préparer les conditions qui permettront de commencer ou de progresser.|Un premier projet modeste lui a permis de prendre son élan.
+un sentiment de maîtrise|L'impression de pouvoir comprendre et influencer ce que l'on fait.|Des objectifs réalistes renforcent le sentiment de maîtrise.
+[Ethics]
+il convient de nuancer|Il faut préciser ou limiter une affirmation trop générale.|Il convient de nuancer cette critique en examinant les contraintes réelles.
+un conflit d'intérêts|Une situation où un avantage personnel risque d'influencer un jugement.|Choisir le prestataire de sa famille crée un conflit d'intérêts.
+une question de principe|Un enjeu décidé selon une valeur morale plutôt que selon la facilité.|Pour elle, reconnaître l'erreur était une question de principe.
+fixer une limite|Déterminer le point au-delà duquel une pratique devient inacceptable.|Il faut fixer une limite à l'utilisation des informations privées.
+répondre de ses actes|Assumer les conséquences et la responsabilité de ses décisions.|Une bonne intention ne dispense pas de répondre de ses actes.
+[Everyday life]
+la charge mentale|L'effort de prévoir, d'organiser et de garder en mémoire les tâches.|Répartir les courses ne suffit pas toujours à partager la charge mentale.
+faire avec les moyens du bord|S'organiser avec les ressources disponibles.|Nous avons fait avec les moyens du bord pour accueillir les invités.
+changer de rythme|Modifier l'allure ou l'organisation habituelle de ses activités.|Marcher le matin lui permet de changer de rythme.
+peser le pour et le contre|Examiner les avantages et les inconvénients avant de choisir.|Ils ont pesé le pour et le contre avant de déménager.
+relativiser un désagrément|Ramener un problème à des proportions plus justes.|Une conversation agréable lui a permis de relativiser le désagrément du retard.

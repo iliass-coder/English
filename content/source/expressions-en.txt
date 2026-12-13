@@ -1,0 +1,84 @@
+[Psychology]
+confirmation bias|The tendency to favour information that supports an existing belief.|Confirmation bias made her notice praise and overlook constructive criticism.
+hold up to scrutiny|Remain convincing after careful examination.|Our first impression did not hold up to scrutiny.
+jump to conclusions|Form a judgment before considering enough evidence.|When someone stays quiet, we should not jump to conclusions about their motives.
+reframe the problem|Describe a difficulty differently to reveal other solutions.|We reframed the problem as a need for reassurance rather than a lack of effort.
+leave room for doubt|Accept that a conclusion might be mistaken.|Even a persuasive explanation should leave room for doubt.
+[Philosophy]
+take for granted|Accept something without questioning or appreciating it.|We often take for granted the freedom to change our minds.
+draw a distinction|Explain a meaningful difference between two things.|We should draw a distinction between pleasure and lasting fulfilment.
+an end in itself|Something valuable for its own sake, rather than as a means to something else.|For her, learning was an end in itself.
+beg the question of|Raise a further question that needs an answer.|His proposal begs the question of who will decide what counts as success.
+reconcile competing demands|Find a workable balance between conflicting needs.|Parents must reconcile competing demands on their time.
+[Economics]
+opportunity cost|The value of the best alternative given up when making a choice.|The opportunity cost of a long commute is time that could be spent resting.
+create an incentive|Make a particular action more attractive or rewarding.|Charging for waste can create an incentive to repair things.
+bear the cost|Experience or pay for the negative consequences of something.|Residents bear the cost of noise from late deliveries.
+in the long run|Over an extended period, after immediate effects have passed.|Cheap materials may prove expensive in the long run.
+a false economy|A saving that leads to greater costs later.|Skipping maintenance is often a false economy.
+[Science]
+tentative conclusion|A finding accepted provisionally, pending further evidence.|The team presented a tentative conclusion rather than a final verdict.
+account for|Explain something or include it in a calculation.|The study could not account for every difference between the groups.
+rule out|Exclude an explanation or possibility on the basis of evidence.|One failed test does not rule out the entire approach.
+weight of evidence|The combined strength of the available supporting information.|The weight of evidence matters more than one dramatic example.
+revise an assumption|Change a belief used as a starting point for reasoning.|Unexpected results forced the researchers to revise an assumption.
+[Technology]
+frictionless experience|An interaction designed to require very little effort.|A frictionless experience can make spending less deliberate.
+delegate judgment|Allow another person or system to make decisions for you.|We can automate a reminder without delegating judgment about our priorities.
+unintended consequences|Effects that were not planned or anticipated.|The new notification system had unintended consequences for concentration.
+retain control|Keep the ability to direct or change what happens.|Users should retain control over which messages interrupt them.
+lower the barrier to|Make an activity easier to begin or access.|A simple interface can lower the barrier to learning a new skill.
+[History]
+with hindsight|Using knowledge gained after an event has happened.|With hindsight, the decision looks easier than it felt at the time.
+historical context|The conditions and beliefs surrounding an event in the past.|Historical context helps explain a choice without necessarily excusing it.
+leave a lasting mark|Have an effect that continues well after an event.|A period of migration can leave a lasting mark on a city's language.
+an uneven process|A development that advances at different speeds or affects people differently.|Social reform is usually an uneven process.
+challenge the prevailing view|Question the opinion most widely accepted at a particular time.|Private letters can challenge the prevailing view of a famous leader.
+[Human behavior]
+follow the crowd|Act as others do instead of making an independent choice.|We followed the crowd even though nobody had checked the route.
+a self-fulfilling prophecy|An expectation that influences behaviour in ways that make it come true.|Expecting rejection can become a self-fulfilling prophecy if it makes us withdraw.
+give someone the benefit of the doubt|Interpret uncertain behaviour generously.|I gave him the benefit of the doubt when he missed the meeting.
+social approval|Acceptance or praise from other people.|Social approval can encourage generosity but also discourage dissent.
+act on impulse|Do something suddenly without much reflection.|She waited a day before replying so that she would not act on impulse.
+[Relationships]
+set boundaries|Make clear what behaviour or demands you will accept.|Setting boundaries helped them remain friends without feeling constantly available.
+meet someone halfway|Compromise by making a reasonable effort on both sides.|They met each other halfway when deciding how often to visit.
+take someone at their word|Believe that a person means what they say.|I took her at her word when she said she needed space.
+an unspoken expectation|A requirement or hope that has not been expressed directly.|An unspoken expectation about money created resentment.
+repair a breach of trust|Restore confidence after someone has damaged it.|An apology can begin to repair a breach of trust, but consistent behaviour matters more.
+[Business]
+align incentives|Arrange rewards so that they encourage the intended behaviour.|The company aligned incentives by rewarding reliable service rather than rushed sales.
+make a compelling case|Present reasons that are clear and persuasive.|She made a compelling case for reducing unnecessary meetings.
+short-term gain|An advantage obtained quickly, possibly at a later cost.|The discount brought a short-term gain but weakened customer trust.
+take ownership|Accept responsibility for a task or outcome.|Staff were more willing to take ownership when they could influence decisions.
+deliver on a promise|Do what was previously agreed or advertised.|A small business builds credibility by delivering on its promises.
+[Society]
+a level playing field|Conditions in which people have a reasonably fair chance.|Equal access to transport helps create a level playing field.
+the common good|Benefits shared by a community as a whole.|Maintaining public parks serves the common good.
+bridge a divide|Reduce separation or misunderstanding between groups.|Shared projects can bridge a divide between newcomers and established residents.
+have a say|Be able to express a view that influences a decision.|Tenants should have a say in changes to their building.
+erode trust|Gradually weaken confidence in people or institutions.|Rules applied inconsistently erode trust.
+[Productivity]
+protect your attention|Limit distractions so that you can concentrate deliberately.|I protect my attention by checking messages at set times.
+diminishing returns|A situation in which extra effort produces progressively smaller benefits.|After several hours of revision, diminishing returns set in.
+make headway|Make noticeable progress on a difficult task.|We made headway once we broke the project into smaller decisions.
+a bottleneck|A point that slows down an entire process.|Waiting for one person's approval became a bottleneck.
+build in slack|Leave spare time or capacity for uncertainty.|We built in slack so that one delayed delivery would not derail the week.
+[Personal development]
+a steep learning curve|A period in which substantial learning is needed quickly.|Starting the job involved a steep learning curve.
+follow through|Complete an action or commitment after beginning it.|She made a modest plan that she could actually follow through on.
+take setbacks in stride|Respond to difficulties without losing overall composure or direction.|Experience helped him take setbacks in stride.
+a sense of agency|The feeling that your actions can influence your circumstances.|Choosing a manageable goal restored her sense of agency.
+outgrow an ambition|Stop wanting a goal because your interests or values have changed.|He outgrew an ambition to become famous but still loved performing.
+[Ethics]
+a conflict of interest|A situation in which personal benefit could influence professional judgment.|Reviewing a friend's application creates a conflict of interest.
+on balance|After considering advantages and disadvantages together.|On balance, publishing the error was the more responsible choice.
+a matter of principle|Something decided by a moral commitment rather than immediate convenience.|She refused the gift as a matter of principle.
+draw the line|Decide the limit beyond which something becomes unacceptable.|We need to draw the line between persuasion and manipulation.
+justify the means|Make the methods used morally acceptable because of an intended result.|A worthwhile goal does not automatically justify the means.
+[Everyday life]
+mental load|The effort of remembering, planning, and coordinating responsibilities.|Sharing chores did not remove the mental load of organising them.
+make do with|Manage using what is available rather than what would be ideal.|We made do with a small table and still hosted a memorable dinner.
+a change of pace|An activity or rhythm different from the usual one.|Walking to the market offered a welcome change of pace.
+weigh up the options|Consider the advantages and disadvantages before deciding.|We weighed up the options before repairing the old fridge.
+put things into perspective|See a situation in a broader and more proportionate way.|A conversation with a neighbour put the inconvenience into perspective.

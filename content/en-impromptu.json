@@ -1,0 +1,2152 @@
+[
+  {
+    "id": "en-impromptu-001",
+    "title": "Convenience and resilience",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Technology",
+    "difficulty": "B2",
+    "question": "Is convenience making society less resilient?",
+    "angles": [
+      "Skills that become less practised",
+      "Benefits for people with limited time or mobility",
+      "Ways to retain useful fallback options"
+    ],
+    "followUp": "Who should bear the cost of keeping backup options available when most people rarely use them?",
+    "expressions": [
+      {
+        "expression": "frictionless experience",
+        "definition": "An interaction designed to require very little effort.",
+        "example": "A frictionless experience can make spending less deliberate."
+      },
+      {
+        "expression": "delegate judgment",
+        "definition": "Allow another person or system to make decisions for you.",
+        "example": "We can automate a reminder without delegating judgment about our priorities."
+      },
+      {
+        "expression": "unintended consequences",
+        "definition": "Effects that were not planned or anticipated.",
+        "example": "The new notification system had unintended consequences for concentration."
+      },
+      {
+        "expression": "retain control",
+        "definition": "Keep the ability to direct or change what happens.",
+        "example": "Users should retain control over which messages interrupt them."
+      },
+      {
+        "expression": "lower the barrier to",
+        "definition": "Make an activity easier to begin or access.",
+        "example": "A simple interface can lower the barrier to learning a new skill."
+      }
+    ],
+    "model": "Convenience can weaken resilience when it removes every occasion to practise a useful skill. If we never navigate without instructions or solve a minor household problem, a disruption can feel larger than it needs to. However, inconvenience is not automatically educational. Convenient services can give people with disabilities greater independence and free time for demanding work. I would therefore distinguish assistance from complete dependence. We can enjoy efficient tools while keeping a few fallback habits, such as knowing an alternative route or maintaining essential supplies. The goal is not to recreate unnecessary hardship, but to retain enough practical judgment to function when the easiest option disappears."
+  },
+  {
+    "id": "en-impromptu-002",
+    "title": "Ambition that changes direction",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Personal development",
+    "difficulty": "B2",
+    "question": "When does ambition stop helping a person grow?",
+    "angles": [
+      "Ambition as a source of effort",
+      "Costs to health and relationships",
+      "Changing a goal without abandoning commitment"
+    ],
+    "followUp": "How can someone distinguish a thoughtful change of direction from giving up because progress is difficult?",
+    "expressions": [
+      {
+        "expression": "a steep learning curve",
+        "definition": "A period in which substantial learning is needed quickly.",
+        "example": "Starting the job involved a steep learning curve."
+      },
+      {
+        "expression": "follow through",
+        "definition": "Complete an action or commitment after beginning it.",
+        "example": "She made a modest plan that she could actually follow through on."
+      },
+      {
+        "expression": "take setbacks in stride",
+        "definition": "Respond to difficulties without losing overall composure or direction.",
+        "example": "Experience helped him take setbacks in stride."
+      },
+      {
+        "expression": "a sense of agency",
+        "definition": "The feeling that your actions can influence your circumstances.",
+        "example": "Choosing a manageable goal restored her sense of agency."
+      },
+      {
+        "expression": "outgrow an ambition",
+        "definition": "Stop wanting a goal because your interests or values have changed.",
+        "example": "He outgrew an ambition to become famous but still loved performing."
+      }
+    ],
+    "model": "Ambition becomes less helpful when protecting the goal matters more than understanding why we chose it. A demanding project can develop skill and persistence, but it can also narrow our attention until every relationship looks like a distraction. The difficulty is that outward success may hide this change for a long time. I would look at whether the goal still expresses a considered priority and whether the costs remain acceptable. Revising an ambition need not mean becoming passive. It may mean applying the same commitment to something more meaningful. Growth includes learning what deserves sustained effort, not simply becoming better at enduring whatever an earlier version of ourselves decided to pursue."
+  },
+  {
+    "id": "en-impromptu-003",
+    "title": "Discipline and motivation",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Productivity",
+    "difficulty": "B2",
+    "question": "Is discipline more important than motivation?",
+    "angles": [
+      "Starting versus maintaining effort",
+      "The role of realistic routines",
+      "Signs that a goal needs reconsideration"
+    ],
+    "followUp": "Could relying on discipline prevent someone from noticing that their environment needs to change?",
+    "expressions": [
+      {
+        "expression": "protect your attention",
+        "definition": "Limit distractions so that you can concentrate deliberately.",
+        "example": "I protect my attention by checking messages at set times."
+      },
+      {
+        "expression": "diminishing returns",
+        "definition": "A situation in which extra effort produces progressively smaller benefits.",
+        "example": "After several hours of revision, diminishing returns set in."
+      },
+      {
+        "expression": "make headway",
+        "definition": "Make noticeable progress on a difficult task.",
+        "example": "We made headway once we broke the project into smaller decisions."
+      },
+      {
+        "expression": "a bottleneck",
+        "definition": "A point that slows down an entire process.",
+        "example": "Waiting for one person's approval became a bottleneck."
+      },
+      {
+        "expression": "build in slack",
+        "definition": "Leave spare time or capacity for uncertainty.",
+        "example": "We built in slack so that one delayed delivery would not derail the week."
+      }
+    ],
+    "model": "Discipline is especially useful when an activity matters but its immediate rewards are weak. A modest routine allows us to continue without waiting for the right mood. Nevertheless, discipline cannot decide whether the activity is worthwhile. Motivation provides information about interest, meaning, and changing circumstances, although that information is not always reliable in a difficult week. I would use discipline to protect a reasonable commitment and periodic reflection to examine the commitment itself. The strongest arrangement combines a manageable habit with a clear purpose and room for adjustment. Otherwise, we risk either abandoning everything when enthusiasm fades or efficiently following a plan that no longer serves us."
+  },
+  {
+    "id": "en-impromptu-004",
+    "title": "The burden of choice",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Psychology",
+    "difficulty": "B2",
+    "question": "Does having more choice make people less satisfied?",
+    "angles": [
+      "Freedom and opportunity",
+      "Comparison and regret",
+      "Useful limits on low-stakes choices"
+    ],
+    "followUp": "Who should decide which options are removed when simplification also limits someone else's preferences?",
+    "expressions": [
+      {
+        "expression": "confirmation bias",
+        "definition": "The tendency to favour information that supports an existing belief.",
+        "example": "Confirmation bias made her notice praise and overlook constructive criticism."
+      },
+      {
+        "expression": "hold up to scrutiny",
+        "definition": "Remain convincing after careful examination.",
+        "example": "Our first impression did not hold up to scrutiny."
+      },
+      {
+        "expression": "jump to conclusions",
+        "definition": "Form a judgment before considering enough evidence.",
+        "example": "When someone stays quiet, we should not jump to conclusions about their motives."
+      },
+      {
+        "expression": "reframe the problem",
+        "definition": "Describe a difficulty differently to reveal other solutions.",
+        "example": "We reframed the problem as a need for reassurance rather than a lack of effort."
+      },
+      {
+        "expression": "leave room for doubt",
+        "definition": "Accept that a conclusion might be mistaken.",
+        "example": "Even a persuasive explanation should leave room for doubt."
+      }
+    ],
+    "model": "More choice can improve satisfaction when the alternatives correspond to genuine differences in people's needs. A broader range of working arrangements, for instance, can make life more manageable. Problems arise when the number of options exceeds our ability to compare them meaningfully. We may keep imagining a better alternative even after making a reasonable decision. The answer is not necessarily to remove freedom, but to simplify the process. We can identify a few essential criteria, set a sensible time limit, and accept a good option when further searching adds little. Satisfaction depends partly on the quality of the available choices and partly on knowing when comparison has stopped helping."
+  },
+  {
+    "id": "en-impromptu-005",
+    "title": "Security and fulfilment",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Economics",
+    "difficulty": "C1",
+    "question": "Should people prioritise financial security over personal fulfilment?",
+    "angles": [
+      "The freedom created by a financial buffer",
+      "The cost of delaying meaningful work",
+      "Different responsibilities and risk tolerance"
+    ],
+    "followUp": "Can the expectation that everyone should build a financial buffer unfairly restrict people who have little chance to save?",
+    "expressions": [
+      {
+        "expression": "opportunity cost",
+        "definition": "The value of the best alternative given up when making a choice.",
+        "example": "The opportunity cost of a long commute is time that could be spent resting."
+      },
+      {
+        "expression": "create an incentive",
+        "definition": "Make a particular action more attractive or rewarding.",
+        "example": "Charging for waste can create an incentive to repair things."
+      },
+      {
+        "expression": "bear the cost",
+        "definition": "Experience or pay for the negative consequences of something.",
+        "example": "Residents bear the cost of noise from late deliveries."
+      },
+      {
+        "expression": "in the long run",
+        "definition": "Over an extended period, after immediate effects have passed.",
+        "example": "Cheap materials may prove expensive in the long run."
+      },
+      {
+        "expression": "a false economy",
+        "definition": "A saving that leads to greater costs later.",
+        "example": "Skipping maintenance is often a false economy."
+      }
+    ],
+    "model": "Financial security often supports fulfilment rather than competing with it. A reliable income can reduce anxiety and give someone the freedom to leave an unhealthy situation. Yet security has no obvious finishing line, so postponing every meaningful ambition until life feels completely safe can become permanent. I would consider responsibilities, the reversibility of the decision, and the resources needed for a trial period. Someone supporting dependants may reasonably choose differently from someone with fewer obligations. A gradual experiment can sometimes preserve stability while testing another path. The useful question is not which value should always win, but what level of security makes a worthwhile risk proportionate to the person's circumstances."
+  },
+  {
+    "id": "en-impromptu-006",
+    "title": "Intelligence and judgment",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Philosophy",
+    "difficulty": "C1",
+    "question": "Can someone be highly intelligent but exercise poor judgment?",
+    "angles": [
+      "Reasoning skill versus choice of goals",
+      "The influence of emotion and status",
+      "Openness to correction"
+    ],
+    "followUp": "How can we encourage correction without making expertise seem no more valuable than an uninformed opinion?",
+    "expressions": [
+      {
+        "expression": "take for granted",
+        "definition": "Accept something without questioning or appreciating it.",
+        "example": "We often take for granted the freedom to change our minds."
+      },
+      {
+        "expression": "draw a distinction",
+        "definition": "Explain a meaningful difference between two things.",
+        "example": "We should draw a distinction between pleasure and lasting fulfilment."
+      },
+      {
+        "expression": "an end in itself",
+        "definition": "Something valuable for its own sake, rather than as a means to something else.",
+        "example": "For her, learning was an end in itself."
+      },
+      {
+        "expression": "beg the question of",
+        "definition": "Raise a further question that needs an answer.",
+        "example": "His proposal begs the question of who will decide what counts as success."
+      },
+      {
+        "expression": "reconcile competing demands",
+        "definition": "Find a workable balance between conflicting needs.",
+        "example": "Parents must reconcile competing demands on their time."
+      }
+    ],
+    "model": "Intelligence can help a person construct arguments quickly without ensuring that the starting assumptions are sensible. In fact, a skilled reasoner may become unusually good at defending a preferred conclusion. Judgment also involves choosing relevant evidence, understanding other people's constraints, and recognising when confidence exceeds knowledge. These abilities overlap with intelligence but are not identical to it. I would be cautious about treating either academic success or verbal fluency as proof of practical wisdom. Better judgment seems to require habits that invite correction: asking what could change one's mind, consulting people with different experience, and admitting the limits of a clever explanation. Ability becomes more useful when it remains accountable to reality."
+  },
+  {
+    "id": "en-impromptu-007",
+    "title": "Independent thought",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Human behavior",
+    "difficulty": "C1",
+    "question": "What does it mean to think independently while learning from other people?",
+    "angles": [
+      "Dependence on shared knowledge",
+      "Examining reasons behind agreement",
+      "The temptation to disagree for status"
+    ],
+    "followUp": "When time is limited, what makes trusting an authority a responsible shortcut?",
+    "expressions": [
+      {
+        "expression": "follow the crowd",
+        "definition": "Act as others do instead of making an independent choice.",
+        "example": "We followed the crowd even though nobody had checked the route."
+      },
+      {
+        "expression": "a self-fulfilling prophecy",
+        "definition": "An expectation that influences behaviour in ways that make it come true.",
+        "example": "Expecting rejection can become a self-fulfilling prophecy if it makes us withdraw."
+      },
+      {
+        "expression": "give someone the benefit of the doubt",
+        "definition": "Interpret uncertain behaviour generously.",
+        "example": "I gave him the benefit of the doubt when he missed the meeting."
+      },
+      {
+        "expression": "social approval",
+        "definition": "Acceptance or praise from other people.",
+        "example": "Social approval can encourage generosity but also discourage dissent."
+      },
+      {
+        "expression": "act on impulse",
+        "definition": "Do something suddenly without much reflection.",
+        "example": "She waited a day before replying so that she would not act on impulse."
+      }
+    ],
+    "model": "Independent thinking cannot mean forming every belief without help. We depend on other people's knowledge far beyond what we could verify personally. The more realistic aim is to remain responsible for how we accept and use that knowledge. This includes noticing the source of a claim, considering credible objections, and distinguishing expertise from popularity. It also means avoiding automatic opposition, which can be just as dependent on the crowd as automatic agreement. I would regard independence as a method rather than a distinctive set of opinions. Someone may reach the same conclusion as their friends while thinking carefully, or adopt an unusual view mainly because being different brings social approval."
+  },
+  {
+    "id": "en-impromptu-008",
+    "title": "Learning from failure",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Personal development",
+    "difficulty": "B2",
+    "question": "Is failure necessary for personal growth?",
+    "angles": [
+      "Learning through direct experience",
+      "Learning from other people's mistakes",
+      "Conditions that make a setback informative"
+    ],
+    "followUp": "Does protecting learners from serious failure sometimes leave them unprepared for unavoidable setbacks later?",
+    "expressions": [
+      {
+        "expression": "a steep learning curve",
+        "definition": "A period in which substantial learning is needed quickly.",
+        "example": "Starting the job involved a steep learning curve."
+      },
+      {
+        "expression": "follow through",
+        "definition": "Complete an action or commitment after beginning it.",
+        "example": "She made a modest plan that she could actually follow through on."
+      },
+      {
+        "expression": "take setbacks in stride",
+        "definition": "Respond to difficulties without losing overall composure or direction.",
+        "example": "Experience helped him take setbacks in stride."
+      },
+      {
+        "expression": "a sense of agency",
+        "definition": "The feeling that your actions can influence your circumstances.",
+        "example": "Choosing a manageable goal restored her sense of agency."
+      },
+      {
+        "expression": "outgrow an ambition",
+        "definition": "Stop wanting a goal because your interests or values have changed.",
+        "example": "He outgrew an ambition to become famous but still loved performing."
+      }
+    ],
+    "model": "Failure is common in growth, but calling it necessary can make avoidable harm sound desirable. People can learn through observation, feedback, and well-designed practice without experiencing every consequence themselves. A setback becomes useful when it reveals a specific weakness and there is enough support to attempt a correction. Repeated failure without explanation may simply damage confidence. I would therefore focus less on celebrating failure and more on making learning possible when it occurs. Small experiments can expose mistakes at a manageable cost. Growth may require the willingness to risk being wrong, but that is different from assuming that suffering or defeat automatically makes someone wiser or stronger."
+  },
+  {
+    "id": "en-impromptu-009",
+    "title": "The value of disagreement",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Society",
+    "difficulty": "C1",
+    "question": "Should a good community make disagreement comfortable?",
+    "angles": [
+      "Psychological safety and honest participation",
+      "Necessary discomfort when beliefs are challenged",
+      "Standards for respectful conflict"
+    ],
+    "followUp": "Who gets to define respectful conduct when different groups experience the same language differently?",
+    "expressions": [
+      {
+        "expression": "a level playing field",
+        "definition": "Conditions in which people have a reasonably fair chance.",
+        "example": "Equal access to transport helps create a level playing field."
+      },
+      {
+        "expression": "the common good",
+        "definition": "Benefits shared by a community as a whole.",
+        "example": "Maintaining public parks serves the common good."
+      },
+      {
+        "expression": "bridge a divide",
+        "definition": "Reduce separation or misunderstanding between groups.",
+        "example": "Shared projects can bridge a divide between newcomers and established residents."
+      },
+      {
+        "expression": "have a say",
+        "definition": "Be able to express a view that influences a decision.",
+        "example": "Tenants should have a say in changes to their building."
+      },
+      {
+        "expression": "erode trust",
+        "definition": "Gradually weaken confidence in people or institutions.",
+        "example": "Rules applied inconsistently erode trust."
+      }
+    ],
+    "model": "A community should make disagreement possible without promising that it will always feel comfortable. Being challenged can be unsettling, especially when a belief is connected to identity or belonging. Removing all discomfort might therefore remove meaningful debate as well. What a group can reasonably protect is fair treatment: people should not face humiliation or exclusion merely for raising a relevant objection. At the same time, disagreement does not excuse intimidation or endless demands for attention. Clear standards about evidence, conduct, and participation help. I would aim for a setting where members can tolerate the discomfort of examination because they trust the process, rather than one where every difficult conversation is avoided."
+  },
+  {
+    "id": "en-impromptu-010",
+    "title": "Honesty and tact",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Ethics",
+    "difficulty": "B2",
+    "question": "Is it ever kinder to withhold the truth?",
+    "angles": [
+      "The purpose of speaking",
+      "Timing and the listener's needs",
+      "Consequences of prolonged silence"
+    ],
+    "followUp": "Would your answer change if the person had explicitly asked for complete honesty?",
+    "expressions": [
+      {
+        "expression": "a conflict of interest",
+        "definition": "A situation in which personal benefit could influence professional judgment.",
+        "example": "Reviewing a friend's application creates a conflict of interest."
+      },
+      {
+        "expression": "on balance",
+        "definition": "After considering advantages and disadvantages together.",
+        "example": "On balance, publishing the error was the more responsible choice."
+      },
+      {
+        "expression": "a matter of principle",
+        "definition": "Something decided by a moral commitment rather than immediate convenience.",
+        "example": "She refused the gift as a matter of principle."
+      },
+      {
+        "expression": "draw the line",
+        "definition": "Decide the limit beyond which something becomes unacceptable.",
+        "example": "We need to draw the line between persuasion and manipulation."
+      },
+      {
+        "expression": "justify the means",
+        "definition": "Make the methods used morally acceptable because of an intended result.",
+        "example": "A worthwhile goal does not automatically justify the means."
+      }
+    ],
+    "model": "Withholding a truth can be kind when the information is irrelevant, unnecessarily intrusive, or delivered at a moment when the person cannot use it. However, kindness can also become a convenient name for avoiding an uncomfortable conversation. If silence leaves someone making an important decision on a false assumption, it may protect our ease rather than their interests. I would consider the likely consequences, the relationship, and whether a more careful formulation is possible. Honesty does not require saying everything immediately or harshly. Often the responsible choice is to tell the necessary truth with enough context and respect that the person can respond, rather than treating bluntness and concealment as the only alternatives."
+  },
+  {
+    "id": "en-impromptu-011",
+    "title": "The four-day question",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Business",
+    "difficulty": "C1",
+    "question": "Should success at work be judged by results rather than time spent?",
+    "angles": [
+      "Visible outcomes and invisible support work",
+      "Fair comparisons between different roles",
+      "The risks of rewarding narrow targets"
+    ],
+    "followUp": "How could a manager exercise judgment without introducing favouritism into the assessment?",
+    "expressions": [
+      {
+        "expression": "align incentives",
+        "definition": "Arrange rewards so that they encourage the intended behaviour.",
+        "example": "The company aligned incentives by rewarding reliable service rather than rushed sales."
+      },
+      {
+        "expression": "make a compelling case",
+        "definition": "Present reasons that are clear and persuasive.",
+        "example": "She made a compelling case for reducing unnecessary meetings."
+      },
+      {
+        "expression": "short-term gain",
+        "definition": "An advantage obtained quickly, possibly at a later cost.",
+        "example": "The discount brought a short-term gain but weakened customer trust."
+      },
+      {
+        "expression": "take ownership",
+        "definition": "Accept responsibility for a task or outcome.",
+        "example": "Staff were more willing to take ownership when they could influence decisions."
+      },
+      {
+        "expression": "deliver on a promise",
+        "definition": "Do what was previously agreed or advertised.",
+        "example": "A small business builds credibility by delivering on its promises."
+      }
+    ],
+    "model": "Results are usually more meaningful than the appearance of constant activity, but the word needs careful definition. A person who supports colleagues or prevents problems may create value that is difficult to count. Conversely, an impressive short-term result can depend on transferring costs to someone else. I would assess outcomes alongside the quality and sustainability of the process. Time still matters where availability is part of the service, as in care or customer support. The aim should be to reduce rewards for performative busyness without replacing them with simplistic targets. A fair system makes different contributions visible and leaves room for informed judgment rather than assuming one measure can describe every role."
+  },
+  {
+    "id": "en-impromptu-012",
+    "title": "Explaining uncertainty",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Science",
+    "difficulty": "C1",
+    "question": "Should experts openly emphasise uncertainty when communicating with the public?",
+    "angles": [
+      "Trust through transparency",
+      "The risk of confusing caution with ignorance",
+      "Clear guidance under incomplete knowledge"
+    ],
+    "followUp": "What should an expert do when accurate nuance is repeatedly presented by others as evidence that no conclusion is possible?",
+    "expressions": [
+      {
+        "expression": "tentative conclusion",
+        "definition": "A finding accepted provisionally, pending further evidence.",
+        "example": "The team presented a tentative conclusion rather than a final verdict."
+      },
+      {
+        "expression": "account for",
+        "definition": "Explain something or include it in a calculation.",
+        "example": "The study could not account for every difference between the groups."
+      },
+      {
+        "expression": "rule out",
+        "definition": "Exclude an explanation or possibility on the basis of evidence.",
+        "example": "One failed test does not rule out the entire approach."
+      },
+      {
+        "expression": "weight of evidence",
+        "definition": "The combined strength of the available supporting information.",
+        "example": "The weight of evidence matters more than one dramatic example."
+      },
+      {
+        "expression": "revise an assumption",
+        "definition": "Change a belief used as a starting point for reasoning.",
+        "example": "Unexpected results forced the researchers to revise an assumption."
+      }
+    ],
+    "model": "Experts should explain important uncertainty, but they also need to make its practical meaning understandable. Saying that nothing is completely certain can obscure a strong body of evidence just as easily as overstating confidence can conceal a weak one. A useful explanation distinguishes what is well established, what remains disputed, and whether those doubts affect the recommended action. People often need guidance before every question is resolved. Transparency should therefore support a decision rather than merely list qualifications. I would trust an expert who explains both the basis for advice and the conditions under which it might change. That approach presents revision as part of responsible knowledge rather than as an embarrassing reversal."
+  },
+  {
+    "id": "en-impromptu-013",
+    "title": "Lessons from the past",
+    "language": "en",
+    "type": "impromptu",
+    "category": "History",
+    "difficulty": "B2",
+    "question": "Can studying history improve everyday judgment?",
+    "angles": [
+      "Recognising recurring patterns",
+      "Differences between past and present",
+      "Humility about people facing uncertainty"
+    ],
+    "followUp": "Can historical knowledge sometimes make people too quick to force new events into familiar patterns?",
+    "expressions": [
+      {
+        "expression": "with hindsight",
+        "definition": "Using knowledge gained after an event has happened.",
+        "example": "With hindsight, the decision looks easier than it felt at the time."
+      },
+      {
+        "expression": "historical context",
+        "definition": "The conditions and beliefs surrounding an event in the past.",
+        "example": "Historical context helps explain a choice without necessarily excusing it."
+      },
+      {
+        "expression": "leave a lasting mark",
+        "definition": "Have an effect that continues well after an event.",
+        "example": "A period of migration can leave a lasting mark on a city's language."
+      },
+      {
+        "expression": "an uneven process",
+        "definition": "A development that advances at different speeds or affects people differently.",
+        "example": "Social reform is usually an uneven process."
+      },
+      {
+        "expression": "challenge the prevailing view",
+        "definition": "Question the opinion most widely accepted at a particular time.",
+        "example": "Private letters can challenge the prevailing view of a famous leader."
+      }
+    ],
+    "model": "History can improve judgment by showing how reasonable people acted under conditions they did not fully understand. It reminds us that familiar institutions and assumptions were once choices, often contested ones. However, historical examples are not ready-made instructions for current problems. Similar situations may differ in ways that determine the outcome. I would use history to generate questions rather than automatic answers: who benefits from this account, what alternatives were available, and what information did people have? This approach can make us less impressed by claims of inevitability. The benefit lies in a more careful way of reasoning, not in expecting the past to provide an exact script for the next decision."
+  },
+  {
+    "id": "en-impromptu-014",
+    "title": "The price of constant availability",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Relationships",
+    "difficulty": "B2",
+    "question": "Does being a good friend require being consistently available?",
+    "angles": [
+      "Reliability during important moments",
+      "Boundaries and competing responsibilities",
+      "Explicit expectations about contact"
+    ],
+    "followUp": "How would you respond if two friends had sincerely different needs for contact?",
+    "expressions": [
+      {
+        "expression": "set boundaries",
+        "definition": "Make clear what behaviour or demands you will accept.",
+        "example": "Setting boundaries helped them remain friends without feeling constantly available."
+      },
+      {
+        "expression": "meet someone halfway",
+        "definition": "Compromise by making a reasonable effort on both sides.",
+        "example": "They met each other halfway when deciding how often to visit."
+      },
+      {
+        "expression": "take someone at their word",
+        "definition": "Believe that a person means what they say.",
+        "example": "I took her at her word when she said she needed space."
+      },
+      {
+        "expression": "an unspoken expectation",
+        "definition": "A requirement or hope that has not been expressed directly.",
+        "example": "An unspoken expectation about money created resentment."
+      },
+      {
+        "expression": "repair a breach of trust",
+        "definition": "Restore confidence after someone has damaged it.",
+        "example": "An apology can begin to repair a breach of trust, but consistent behaviour matters more."
+      }
+    ],
+    "model": "A good friend should be dependable, but dependable does not mean permanently reachable. People have work, family commitments, and periods when their own capacity is limited. Constant messaging may create an impression of closeness without providing meaningful support. I would place more weight on honest expectations and the quality of attention when it matters. A friend can explain that they reply slowly while still taking an important concern seriously. That said, boundaries should not become an excuse for a permanently one-sided relationship. Both people need some confidence that their needs count. Sustainable friendship combines realistic limits with a willingness to make room for one another, rather than treating speed of response as a complete measure of care."
+  },
+  {
+    "id": "en-impromptu-015",
+    "title": "The unproductive evening",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Everyday life",
+    "difficulty": "B2",
+    "question": "Do we need to justify how we spend our free time?",
+    "angles": [
+      "Rest as a legitimate need",
+      "Responsibilities toward other people",
+      "The pressure to turn hobbies into achievements"
+    ],
+    "followUp": "Could refusing to evaluate leisure habits make it harder to notice when they have become compulsive?",
+    "expressions": [
+      {
+        "expression": "mental load",
+        "definition": "The effort of remembering, planning, and coordinating responsibilities.",
+        "example": "Sharing chores did not remove the mental load of organising them."
+      },
+      {
+        "expression": "make do with",
+        "definition": "Manage using what is available rather than what would be ideal.",
+        "example": "We made do with a small table and still hosted a memorable dinner."
+      },
+      {
+        "expression": "a change of pace",
+        "definition": "An activity or rhythm different from the usual one.",
+        "example": "Walking to the market offered a welcome change of pace."
+      },
+      {
+        "expression": "weigh up the options",
+        "definition": "Consider the advantages and disadvantages before deciding.",
+        "example": "We weighed up the options before repairing the old fridge."
+      },
+      {
+        "expression": "put things into perspective",
+        "definition": "See a situation in a broader and more proportionate way.",
+        "example": "A conversation with a neighbour put the inconvenience into perspective."
+      }
+    ],
+    "model": "Free time should not require a productivity report, although our choices can still affect people who share responsibilities with us. Rest, amusement, and unstructured conversation have value even when they produce no visible improvement. The pressure to optimise every evening can make leisure feel like another obligation. At the same time, calling time free does not automatically make every habit satisfying or harmless. I would ask whether the activity is chosen willingly, fits our responsibilities, and leaves us feeling reasonably restored. That is a more useful standard than whether it sounds impressive to others. We can reflect on our habits without having to turn relaxation into a project that must prove its economic or educational return."
+  },
+  {
+    "id": "en-impromptu-016",
+    "title": "The confident speaker",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Psychology",
+    "difficulty": "C1",
+    "question": "Why do people sometimes find confident explanations more convincing than careful ones?",
+    "angles": [
+      "Cognitive ease and clear delivery",
+      "Social expectations about expertise",
+      "Ways to assess reasons fairly"
+    ],
+    "followUp": "Should a careful speaker adapt by sounding more confident even when the subject remains uncertain?",
+    "expressions": [
+      {
+        "expression": "confirmation bias",
+        "definition": "The tendency to favour information that supports an existing belief.",
+        "example": "Confirmation bias made her notice praise and overlook constructive criticism."
+      },
+      {
+        "expression": "hold up to scrutiny",
+        "definition": "Remain convincing after careful examination.",
+        "example": "Our first impression did not hold up to scrutiny."
+      },
+      {
+        "expression": "jump to conclusions",
+        "definition": "Form a judgment before considering enough evidence.",
+        "example": "When someone stays quiet, we should not jump to conclusions about their motives."
+      },
+      {
+        "expression": "reframe the problem",
+        "definition": "Describe a difficulty differently to reveal other solutions.",
+        "example": "We reframed the problem as a need for reassurance rather than a lack of effort."
+      },
+      {
+        "expression": "leave room for doubt",
+        "definition": "Accept that a conclusion might be mistaken.",
+        "example": "Even a persuasive explanation should leave room for doubt."
+      }
+    ],
+    "model": "Confidence reduces the effort of listening. A clear, decisive explanation gives us a structure and relieves the discomfort of uncertainty, so we may mistake that feeling for evidence of accuracy. Social habits also encourage us to associate hesitation with ignorance. Yet careful speakers may pause because they recognise relevant complications. This does not mean an uncertain answer is automatically better. I would separate presentation from support by asking what reasons the speaker offers, what alternatives they considered, and what would challenge the conclusion. Good communication should make careful reasoning accessible. We should not demand either theatrical certainty or endless qualification when a clear statement of the evidence and its limits would serve us better."
+  },
+  {
+    "id": "en-impromptu-017",
+    "title": "Owning fewer things",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Economics",
+    "difficulty": "B2",
+    "question": "Does owning less necessarily create more freedom?",
+    "angles": [
+      "Maintenance and financial commitments",
+      "The convenience and security of useful possessions",
+      "Different material circumstances"
+    ],
+    "followUp": "When does keeping something for future use become a costly refusal to let it go?",
+    "expressions": [
+      {
+        "expression": "opportunity cost",
+        "definition": "The value of the best alternative given up when making a choice.",
+        "example": "The opportunity cost of a long commute is time that could be spent resting."
+      },
+      {
+        "expression": "create an incentive",
+        "definition": "Make a particular action more attractive or rewarding.",
+        "example": "Charging for waste can create an incentive to repair things."
+      },
+      {
+        "expression": "bear the cost",
+        "definition": "Experience or pay for the negative consequences of something.",
+        "example": "Residents bear the cost of noise from late deliveries."
+      },
+      {
+        "expression": "in the long run",
+        "definition": "Over an extended period, after immediate effects have passed.",
+        "example": "Cheap materials may prove expensive in the long run."
+      },
+      {
+        "expression": "a false economy",
+        "definition": "A saving that leads to greater costs later.",
+        "example": "Skipping maintenance is often a false economy."
+      }
+    ],
+    "model": "Owning fewer things can free time, space, and money that would otherwise go into maintenance or replacement. It may also reduce the pressure to organise life around purchases. However, the freedom to own little can depend on reliable access to shared resources or the ability to buy something again when needed. For someone with limited money, keeping useful spare items may provide security rather than clutter. I would avoid turning a preference for simplicity into a universal moral standard. The relevant question is whether possessions support a person's real activities or impose obligations that no longer make sense. Freedom comes from an appropriate relationship with things, not from reaching a particular number of objects."
+  },
+  {
+    "id": "en-impromptu-018",
+    "title": "Privacy and personalisation",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Technology",
+    "difficulty": "C1",
+    "question": "How much personal information is reasonable to exchange for a more convenient service?",
+    "angles": [
+      "Practical benefits of tailored tools",
+      "Understanding the future use of information",
+      "Meaningful alternatives and control"
+    ],
+    "followUp": "Is consent meaningful if declining the exchange makes an essential service much harder to use?",
+    "expressions": [
+      {
+        "expression": "frictionless experience",
+        "definition": "An interaction designed to require very little effort.",
+        "example": "A frictionless experience can make spending less deliberate."
+      },
+      {
+        "expression": "delegate judgment",
+        "definition": "Allow another person or system to make decisions for you.",
+        "example": "We can automate a reminder without delegating judgment about our priorities."
+      },
+      {
+        "expression": "unintended consequences",
+        "definition": "Effects that were not planned or anticipated.",
+        "example": "The new notification system had unintended consequences for concentration."
+      },
+      {
+        "expression": "retain control",
+        "definition": "Keep the ability to direct or change what happens.",
+        "example": "Users should retain control over which messages interrupt them."
+      },
+      {
+        "expression": "lower the barrier to",
+        "definition": "Make an activity easier to begin or access.",
+        "example": "A simple interface can lower the barrier to learning a new skill."
+      }
+    ],
+    "model": "The answer depends less on the amount of information than on its sensitivity, purpose, and future use. Sharing a preference for larger text is different from disclosing an intimate pattern of behaviour. Convenience can be worthwhile, but the exchange is hard to assess if the explanation is vague or the information will be reused in unexpected ways. I would want clear limits, a realistic option to decline, and the ability to change my mind where possible. Responsibility should not fall entirely on users to interpret complex terms. A reasonable service asks only for what it needs and makes the trade-off understandable, so personalisation remains a choice rather than the automatic price of participation."
+  },
+  {
+    "id": "en-impromptu-019",
+    "title": "Respect and expertise",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Society",
+    "difficulty": "C2",
+    "question": "Should everyone's opinion receive equal attention in a public discussion?",
+    "angles": [
+      "Equal dignity versus relevant expertise",
+      "People affected by decisions",
+      "Procedures that prevent domination"
+    ],
+    "followUp": "What should happen when specialists and the people affected agree on the facts but disagree about acceptable risks?",
+    "expressions": [
+      {
+        "expression": "a level playing field",
+        "definition": "Conditions in which people have a reasonably fair chance.",
+        "example": "Equal access to transport helps create a level playing field."
+      },
+      {
+        "expression": "the common good",
+        "definition": "Benefits shared by a community as a whole.",
+        "example": "Maintaining public parks serves the common good."
+      },
+      {
+        "expression": "bridge a divide",
+        "definition": "Reduce separation or misunderstanding between groups.",
+        "example": "Shared projects can bridge a divide between newcomers and established residents."
+      },
+      {
+        "expression": "have a say",
+        "definition": "Be able to express a view that influences a decision.",
+        "example": "Tenants should have a say in changes to their building."
+      },
+      {
+        "expression": "erode trust",
+        "definition": "Gradually weaken confidence in people or institutions.",
+        "example": "Rules applied inconsistently erode trust."
+      }
+    ],
+    "model": "Everyone deserves basic respect, but that does not imply that every claim carries equal evidential weight. Relevant expertise matters, especially when a question involves technical facts. At the same time, expertise about a system does not automatically reveal how people experience its consequences. A public discussion may therefore need several kinds of knowledge. I would distinguish the right to be heard from an unlimited claim on attention or an equal authority on every issue. Fair procedures can invite affected people, examine reasons, and prevent one confident participant from dominating. The objective is a better decision that remains answerable to those it affects, rather than either a hierarchy immune to criticism or a contest where all assertions count equally."
+  },
+  {
+    "id": "en-impromptu-020",
+    "title": "The useful apology",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Ethics",
+    "difficulty": "B2",
+    "question": "What makes an apology meaningful?",
+    "angles": [
+      "Acknowledging the actual harm",
+      "Repair and changed behaviour",
+      "Limits on the expectation of forgiveness"
+    ],
+    "followUp": "Can an apology still be worthwhile when practical repair is impossible?",
+    "expressions": [
+      {
+        "expression": "a conflict of interest",
+        "definition": "A situation in which personal benefit could influence professional judgment.",
+        "example": "Reviewing a friend's application creates a conflict of interest."
+      },
+      {
+        "expression": "on balance",
+        "definition": "After considering advantages and disadvantages together.",
+        "example": "On balance, publishing the error was the more responsible choice."
+      },
+      {
+        "expression": "a matter of principle",
+        "definition": "Something decided by a moral commitment rather than immediate convenience.",
+        "example": "She refused the gift as a matter of principle."
+      },
+      {
+        "expression": "draw the line",
+        "definition": "Decide the limit beyond which something becomes unacceptable.",
+        "example": "We need to draw the line between persuasion and manipulation."
+      },
+      {
+        "expression": "justify the means",
+        "definition": "Make the methods used morally acceptable because of an intended result.",
+        "example": "A worthwhile goal does not automatically justify the means."
+      }
+    ],
+    "model": "A meaningful apology identifies what happened without making the injured person responsible for explaining why it mattered. It also accepts some obligation to repair the consequences where that is possible. Expressions of regret are valuable, but they become less convincing when followed immediately by excuses or demands for forgiveness. Context can help explain an action without cancelling responsibility for it. I would look for a proportionate change in behaviour rather than a dramatic display of guilt. The person receiving the apology may still need time or may choose not to restore the relationship. Taking responsibility means allowing that response instead of treating an apology as a transaction that automatically purchases renewed trust."
+  },
+  {
+    "id": "en-impromptu-021",
+    "title": "Asking for help at work",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Business",
+    "difficulty": "B2",
+    "question": "Does asking for help make a person look less competent?",
+    "angles": [
+      "Recognising limits early",
+      "The burden placed on colleagues",
+      "Building independence through good questions"
+    ],
+    "followUp": "What responsibility does a workplace have when people fear that honest questions will harm their career?",
+    "expressions": [
+      {
+        "expression": "align incentives",
+        "definition": "Arrange rewards so that they encourage the intended behaviour.",
+        "example": "The company aligned incentives by rewarding reliable service rather than rushed sales."
+      },
+      {
+        "expression": "make a compelling case",
+        "definition": "Present reasons that are clear and persuasive.",
+        "example": "She made a compelling case for reducing unnecessary meetings."
+      },
+      {
+        "expression": "short-term gain",
+        "definition": "An advantage obtained quickly, possibly at a later cost.",
+        "example": "The discount brought a short-term gain but weakened customer trust."
+      },
+      {
+        "expression": "take ownership",
+        "definition": "Accept responsibility for a task or outcome.",
+        "example": "Staff were more willing to take ownership when they could influence decisions."
+      },
+      {
+        "expression": "deliver on a promise",
+        "definition": "Do what was previously agreed or advertised.",
+        "example": "A small business builds credibility by delivering on its promises."
+      }
+    ],
+    "model": "Asking for help can demonstrate competence when it shows that a person understands the limits of their current knowledge. Concealing uncertainty until a deadline fails is rarely more professional. The manner of asking matters, however. A useful request explains the problem, describes what has already been tried, and identifies the decision that needs support. This respects the colleague's time and makes learning more likely. Repeatedly passing the same task to someone else without developing any understanding creates a different impression. I would judge help-seeking by whether it improves the outcome and future independence. A strong team makes early questions possible while also expecting people to take increasing ownership of what they learn."
+  },
+  {
+    "id": "en-impromptu-022",
+    "title": "Changing public memories",
+    "language": "en",
+    "type": "impromptu",
+    "category": "History",
+    "difficulty": "C1",
+    "question": "Should public commemorations change when society's values change?",
+    "angles": [
+      "Commemoration versus historical understanding",
+      "Whose experiences are represented",
+      "Different ways to reinterpret public objects"
+    ],
+    "followUp": "Could constant revision make shared public memory too unstable to support a sense of continuity?",
+    "expressions": [
+      {
+        "expression": "with hindsight",
+        "definition": "Using knowledge gained after an event has happened.",
+        "example": "With hindsight, the decision looks easier than it felt at the time."
+      },
+      {
+        "expression": "historical context",
+        "definition": "The conditions and beliefs surrounding an event in the past.",
+        "example": "Historical context helps explain a choice without necessarily excusing it."
+      },
+      {
+        "expression": "leave a lasting mark",
+        "definition": "Have an effect that continues well after an event.",
+        "example": "A period of migration can leave a lasting mark on a city's language."
+      },
+      {
+        "expression": "an uneven process",
+        "definition": "A development that advances at different speeds or affects people differently.",
+        "example": "Social reform is usually an uneven process."
+      },
+      {
+        "expression": "challenge the prevailing view",
+        "definition": "Question the opinion most widely accepted at a particular time.",
+        "example": "Private letters can challenge the prevailing view of a famous leader."
+      }
+    ],
+    "model": "Public commemoration is a present decision about what deserves honour, so it can reasonably change as a community reconsiders its values. That does not mean the historical record should be simplified to match current preferences. A monument may be moved, contextualised, or retained with a fuller explanation, depending on its role and location. I would ask what the public should learn and whose experience has been left out. Keeping an object untouched is also a choice about memory, not a neutral absence of choice. A thoughtful process preserves evidence while allowing debate about honour, rather than assuming that every change erases history or that every inherited tribute deserves permanent approval."
+  },
+  {
+    "id": "en-impromptu-023",
+    "title": "Evidence from experience",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Science",
+    "difficulty": "B2",
+    "question": "When should personal experience influence a general conclusion?",
+    "angles": [
+      "Experience as a source of questions",
+      "Limits of small or selective samples",
+      "Combining observation with broader evidence"
+    ],
+    "followUp": "What should we do when a person's experience conflicts with a strong statistical pattern?",
+    "expressions": [
+      {
+        "expression": "tentative conclusion",
+        "definition": "A finding accepted provisionally, pending further evidence.",
+        "example": "The team presented a tentative conclusion rather than a final verdict."
+      },
+      {
+        "expression": "account for",
+        "definition": "Explain something or include it in a calculation.",
+        "example": "The study could not account for every difference between the groups."
+      },
+      {
+        "expression": "rule out",
+        "definition": "Exclude an explanation or possibility on the basis of evidence.",
+        "example": "One failed test does not rule out the entire approach."
+      },
+      {
+        "expression": "weight of evidence",
+        "definition": "The combined strength of the available supporting information.",
+        "example": "The weight of evidence matters more than one dramatic example."
+      },
+      {
+        "expression": "revise an assumption",
+        "definition": "Change a belief used as a starting point for reasoning.",
+        "example": "Unexpected results forced the researchers to revise an assumption."
+      }
+    ],
+    "model": "Personal experience matters because it can reveal a problem that broad measures overlook. Someone's account of an inaccessible service, for example, may expose a weakness worth investigating. But one experience cannot automatically establish how common the problem is or what caused it. Memory and selection also shape the examples we notice. I would use experience as evidence with a clearly stated scope: it can demonstrate that something happened and suggest questions, while broader conclusions need comparison and additional information. Dismissing experience entirely loses valuable insight. Treating it as universally decisive creates another error. The strongest approach connects lived observations with wider evidence and remains willing to revise both the explanation and the proposed response."
+  },
+  {
+    "id": "en-impromptu-024",
+    "title": "Being busy and being important",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Human behavior",
+    "difficulty": "C1",
+    "question": "Why can busyness become a source of social status?",
+    "angles": [
+      "Visible effort as a signal",
+      "The fear of appearing unnecessary",
+      "Healthier ways to recognise contribution"
+    ],
+    "followUp": "Could praising calm efficiency overlook people whose roles genuinely require sustained high workloads?",
+    "expressions": [
+      {
+        "expression": "follow the crowd",
+        "definition": "Act as others do instead of making an independent choice.",
+        "example": "We followed the crowd even though nobody had checked the route."
+      },
+      {
+        "expression": "a self-fulfilling prophecy",
+        "definition": "An expectation that influences behaviour in ways that make it come true.",
+        "example": "Expecting rejection can become a self-fulfilling prophecy if it makes us withdraw."
+      },
+      {
+        "expression": "give someone the benefit of the doubt",
+        "definition": "Interpret uncertain behaviour generously.",
+        "example": "I gave him the benefit of the doubt when he missed the meeting."
+      },
+      {
+        "expression": "social approval",
+        "definition": "Acceptance or praise from other people.",
+        "example": "Social approval can encourage generosity but also discourage dissent."
+      },
+      {
+        "expression": "act on impulse",
+        "definition": "Do something suddenly without much reflection.",
+        "example": "She waited a day before replying so that she would not act on impulse."
+      }
+    ],
+    "model": "Busyness can signal that other people need us, which makes it an attractive shorthand for importance. It is also easier to display than the quality of our choices or the problems we prevented. The danger is that an exhausting schedule becomes part of an identity worth defending. Someone may then resist useful changes because having fewer demands feels like becoming less valuable. I would encourage recognition of specific contributions rather than admiration for permanent overload. This includes acknowledging preparation, care, and reliable outcomes that do not look dramatic. A person can be committed without being constantly occupied, just as a crowded calendar can conceal work that contributes little to any considered priority."
+  },
+  {
+    "id": "en-impromptu-025",
+    "title": "The unexpected conversation",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Everyday life",
+    "difficulty": "B2",
+    "question": "Should we make more room for unplanned conversations in daily life?",
+    "angles": [
+      "Connection and unexpected ideas",
+      "Respect for time and boundaries",
+      "Small opportunities that do not require constant availability"
+    ],
+    "followUp": "How can a community encourage casual contact without making less sociable residents feel judged?",
+    "expressions": [
+      {
+        "expression": "mental load",
+        "definition": "The effort of remembering, planning, and coordinating responsibilities.",
+        "example": "Sharing chores did not remove the mental load of organising them."
+      },
+      {
+        "expression": "make do with",
+        "definition": "Manage using what is available rather than what would be ideal.",
+        "example": "We made do with a small table and still hosted a memorable dinner."
+      },
+      {
+        "expression": "a change of pace",
+        "definition": "An activity or rhythm different from the usual one.",
+        "example": "Walking to the market offered a welcome change of pace."
+      },
+      {
+        "expression": "weigh up the options",
+        "definition": "Consider the advantages and disadvantages before deciding.",
+        "example": "We weighed up the options before repairing the old fridge."
+      },
+      {
+        "expression": "put things into perspective",
+        "definition": "See a situation in a broader and more proportionate way.",
+        "example": "A conversation with a neighbour put the inconvenience into perspective."
+      }
+    ],
+    "model": "Unplanned conversations can create connection that a tightly scheduled life rarely produces. A brief exchange with a neighbour may reveal a practical need or simply make a familiar place feel more human. However, spontaneity is valuable only when it does not depend on one person ignoring another's limits. People may be tired, working, or unwilling to discuss something personal. I would make room through small, low-pressure openings rather than an expectation of constant sociability. A greeting and a genuine opportunity to decline can be enough. The aim is to preserve possibilities for contact while respecting that meaningful daily life also includes concentration, solitude, and the right to pass through a space quietly."
+  },
+  {
+    "id": "en-impromptu-026",
+    "title": "Freedom and limits",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Philosophy",
+    "difficulty": "C2",
+    "question": "Can a self-imposed limit increase personal freedom?",
+    "angles": [
+      "Limits that protect attention",
+      "Commitment and future flexibility",
+      "The difference between choice and compulsion"
+    ],
+    "followUp": "If a limit becomes difficult to revise, can it still be described as freely chosen?",
+    "expressions": [
+      {
+        "expression": "take for granted",
+        "definition": "Accept something without questioning or appreciating it.",
+        "example": "We often take for granted the freedom to change our minds."
+      },
+      {
+        "expression": "draw a distinction",
+        "definition": "Explain a meaningful difference between two things.",
+        "example": "We should draw a distinction between pleasure and lasting fulfilment."
+      },
+      {
+        "expression": "an end in itself",
+        "definition": "Something valuable for its own sake, rather than as a means to something else.",
+        "example": "For her, learning was an end in itself."
+      },
+      {
+        "expression": "beg the question of",
+        "definition": "Raise a further question that needs an answer.",
+        "example": "His proposal begs the question of who will decide what counts as success."
+      },
+      {
+        "expression": "reconcile competing demands",
+        "definition": "Find a workable balance between conflicting needs.",
+        "example": "Parents must reconcile competing demands on their time."
+      }
+    ],
+    "model": "A limit can increase freedom when it protects us from pressures that would otherwise determine our behaviour. A spending boundary may preserve the ability to leave a bad job, and a limit on messages may create space for sustained thought. However, a rule can become restrictive if maintaining it matters more than the purpose it originally served. I would distinguish a chosen commitment that remains open to review from a rigid identity that cannot tolerate exceptions. Freedom is not always the largest number of immediate options. It can also mean having the capacity to act on considered priorities. A useful limit strengthens that capacity without making every change feel like a failure of character."
+  },
+  {
+    "id": "en-impromptu-027",
+    "title": "The changing definition of success",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Personal development",
+    "difficulty": "C1",
+    "question": "Should our definition of success change as we get older?",
+    "angles": [
+      "Learning from experience",
+      "Commitments that remain valuable",
+      "Pressure to follow conventional life stages"
+    ],
+    "followUp": "How can someone reconsider success without using changing priorities to rationalise every disappointment?",
+    "expressions": [
+      {
+        "expression": "a steep learning curve",
+        "definition": "A period in which substantial learning is needed quickly.",
+        "example": "Starting the job involved a steep learning curve."
+      },
+      {
+        "expression": "follow through",
+        "definition": "Complete an action or commitment after beginning it.",
+        "example": "She made a modest plan that she could actually follow through on."
+      },
+      {
+        "expression": "take setbacks in stride",
+        "definition": "Respond to difficulties without losing overall composure or direction.",
+        "example": "Experience helped him take setbacks in stride."
+      },
+      {
+        "expression": "a sense of agency",
+        "definition": "The feeling that your actions can influence your circumstances.",
+        "example": "Choosing a manageable goal restored her sense of agency."
+      },
+      {
+        "expression": "outgrow an ambition",
+        "definition": "Stop wanting a goal because your interests or values have changed.",
+        "example": "He outgrew an ambition to become famous but still loved performing."
+      }
+    ],
+    "model": "Our understanding of success should be allowed to change as experience reveals needs and interests we could not previously understand. A goal chosen at eighteen may still matter at forty, but its continued value should not be assumed merely because we invested in it. Equally, change is not automatically wiser than persistence. Some meaningful commitments become rewarding only after a long period of effort. I would review the reasons behind the goal and the costs of continuing, rather than follow a schedule of what people are supposed to want at each age. Success can involve continuity or revision. What matters is that the definition reflects a thoughtful relationship with our present circumstances instead of an unexamined demand from the past."
+  },
+  {
+    "id": "en-impromptu-028",
+    "title": "The multitasking claim",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Productivity",
+    "difficulty": "B2",
+    "question": "Is multitasking ever a good use of attention?",
+    "angles": [
+      "Routine activities versus demanding thought",
+      "Coordination costs and errors",
+      "Choosing combinations deliberately"
+    ],
+    "followUp": "Should the other person have a say when multitasking takes place during a shared activity?",
+    "expressions": [
+      {
+        "expression": "protect your attention",
+        "definition": "Limit distractions so that you can concentrate deliberately.",
+        "example": "I protect my attention by checking messages at set times."
+      },
+      {
+        "expression": "diminishing returns",
+        "definition": "A situation in which extra effort produces progressively smaller benefits.",
+        "example": "After several hours of revision, diminishing returns set in."
+      },
+      {
+        "expression": "make headway",
+        "definition": "Make noticeable progress on a difficult task.",
+        "example": "We made headway once we broke the project into smaller decisions."
+      },
+      {
+        "expression": "a bottleneck",
+        "definition": "A point that slows down an entire process.",
+        "example": "Waiting for one person's approval became a bottleneck."
+      },
+      {
+        "expression": "build in slack",
+        "definition": "Leave spare time or capacity for uncertainty.",
+        "example": "We built in slack so that one delayed delivery would not derail the week."
+      }
+    ],
+    "model": "Multitasking can work when one activity is familiar and places little demand on the same mental resources as the other. Folding laundry while listening to a light discussion is different from answering complex messages during a difficult conversation. The problem is that rapid switching often feels like simultaneous progress even when it adds mistakes and recovery time. I would judge the combination by the consequences and the quality required, rather than by how busy it feels. Some tasks deserve undivided attention because errors or missed details matter. Combining low-stakes activities can be convenient, but a useful habit includes knowing when to separate them and noticing whether one activity is quietly receiving much less attention than intended."
+  },
+  {
+    "id": "en-impromptu-029",
+    "title": "The need for recognition",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Psychology",
+    "difficulty": "C1",
+    "question": "Is wanting recognition a weakness?",
+    "angles": [
+      "Social feedback and belonging",
+      "Dependence on external approval",
+      "Choosing whose judgment matters"
+    ],
+    "followUp": "Can personal standards become just as demanding and unreliable as the approval of other people?",
+    "expressions": [
+      {
+        "expression": "confirmation bias",
+        "definition": "The tendency to favour information that supports an existing belief.",
+        "example": "Confirmation bias made her notice praise and overlook constructive criticism."
+      },
+      {
+        "expression": "hold up to scrutiny",
+        "definition": "Remain convincing after careful examination.",
+        "example": "Our first impression did not hold up to scrutiny."
+      },
+      {
+        "expression": "jump to conclusions",
+        "definition": "Form a judgment before considering enough evidence.",
+        "example": "When someone stays quiet, we should not jump to conclusions about their motives."
+      },
+      {
+        "expression": "reframe the problem",
+        "definition": "Describe a difficulty differently to reveal other solutions.",
+        "example": "We reframed the problem as a need for reassurance rather than a lack of effort."
+      },
+      {
+        "expression": "leave room for doubt",
+        "definition": "Accept that a conclusion might be mistaken.",
+        "example": "Even a persuasive explanation should leave room for doubt."
+      }
+    ],
+    "model": "Wanting recognition is an ordinary response to doing something that matters to us. Other people's attention can confirm that an effort was understood and can help us identify a real contribution. The risk appears when recognition becomes the only basis for valuing the activity. We may then prefer visible achievements to meaningful work or interpret silence as evidence of failure. I would not aim to eliminate the desire, which can become another unrealistic demand. Instead, I would diversify the sources of judgment: personal standards, informed feedback, and relationships that are not conditional on performance. Recognition can be welcome without having the power to determine whether every effort was worth making in the first place."
+  },
+  {
+    "id": "en-impromptu-030",
+    "title": "Paying for reliability",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Economics",
+    "difficulty": "C1",
+    "question": "When is it reasonable to pay more for a more reliable option?",
+    "angles": [
+      "The hidden costs of failure",
+      "Financial constraints and uncertainty",
+      "Evidence behind a claim of quality"
+    ],
+    "followUp": "Should essential products meet a common reliability standard instead of making durability a premium feature?",
+    "expressions": [
+      {
+        "expression": "opportunity cost",
+        "definition": "The value of the best alternative given up when making a choice.",
+        "example": "The opportunity cost of a long commute is time that could be spent resting."
+      },
+      {
+        "expression": "create an incentive",
+        "definition": "Make a particular action more attractive or rewarding.",
+        "example": "Charging for waste can create an incentive to repair things."
+      },
+      {
+        "expression": "bear the cost",
+        "definition": "Experience or pay for the negative consequences of something.",
+        "example": "Residents bear the cost of noise from late deliveries."
+      },
+      {
+        "expression": "in the long run",
+        "definition": "Over an extended period, after immediate effects have passed.",
+        "example": "Cheap materials may prove expensive in the long run."
+      },
+      {
+        "expression": "a false economy",
+        "definition": "A saving that leads to greater costs later.",
+        "example": "Skipping maintenance is often a false economy."
+      }
+    ],
+    "model": "Paying more can be reasonable when failure would create costs far beyond the purchase price. A dependable tool used every day may save interruptions, replacement effort, and frustration. However, a higher price does not establish reliability, and a person with a tight budget may be unable to make the cheaper long-term choice. I would look for credible evidence of durability, the frequency of use, and the consequences of a breakdown. The calculation should include alternatives such as borrowing or repair. Reliability is worth paying for when the benefit is relevant and believable, rather than when a brand merely sells reassurance. We should also recognise that limited money can make apparently inefficient choices entirely understandable."
+  },
+  {
+    "id": "en-impromptu-031",
+    "title": "Tools and skill",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Technology",
+    "difficulty": "B2",
+    "question": "Do tools that make a task easier stop us from learning it properly?",
+    "angles": [
+      "Removing unnecessary barriers",
+      "Skills needed when tools fail",
+      "Understanding versus manual performance"
+    ],
+    "followUp": "Who should decide which older skills remain essential when a new tool becomes widely available?",
+    "expressions": [
+      {
+        "expression": "frictionless experience",
+        "definition": "An interaction designed to require very little effort.",
+        "example": "A frictionless experience can make spending less deliberate."
+      },
+      {
+        "expression": "delegate judgment",
+        "definition": "Allow another person or system to make decisions for you.",
+        "example": "We can automate a reminder without delegating judgment about our priorities."
+      },
+      {
+        "expression": "unintended consequences",
+        "definition": "Effects that were not planned or anticipated.",
+        "example": "The new notification system had unintended consequences for concentration."
+      },
+      {
+        "expression": "retain control",
+        "definition": "Keep the ability to direct or change what happens.",
+        "example": "Users should retain control over which messages interrupt them."
+      },
+      {
+        "expression": "lower the barrier to",
+        "definition": "Make an activity easier to begin or access.",
+        "example": "A simple interface can lower the barrier to learning a new skill."
+      }
+    ],
+    "model": "An easier tool can support learning by removing a frustrating barrier and letting the learner focus on the main idea. A calculator, for example, may free attention for the structure of a problem. But support becomes a limitation if the person never understands what the tool is doing or cannot notice an implausible result. I would separate unnecessary manual effort from knowledge needed for judgment. Not every older skill must be preserved at full proficiency, yet some basic understanding remains valuable. Good learning uses tools deliberately and occasionally tests what the learner can explain without them. The aim is capable participation, rather than either dependence on every shortcut or an insistence on difficulty for its own sake."
+  },
+  {
+    "id": "en-impromptu-032",
+    "title": "Fairness in shared spaces",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Society",
+    "difficulty": "B2",
+    "question": "Should shared spaces prioritise the majority's preferences?",
+    "angles": [
+      "Practical coordination",
+      "Needs that numbers may hide",
+      "Reasonable accommodation and limits"
+    ],
+    "followUp": "What should happen when two minority groups have equally serious but incompatible needs?",
+    "expressions": [
+      {
+        "expression": "a level playing field",
+        "definition": "Conditions in which people have a reasonably fair chance.",
+        "example": "Equal access to transport helps create a level playing field."
+      },
+      {
+        "expression": "the common good",
+        "definition": "Benefits shared by a community as a whole.",
+        "example": "Maintaining public parks serves the common good."
+      },
+      {
+        "expression": "bridge a divide",
+        "definition": "Reduce separation or misunderstanding between groups.",
+        "example": "Shared projects can bridge a divide between newcomers and established residents."
+      },
+      {
+        "expression": "have a say",
+        "definition": "Be able to express a view that influences a decision.",
+        "example": "Tenants should have a say in changes to their building."
+      },
+      {
+        "expression": "erode trust",
+        "definition": "Gradually weaken confidence in people or institutions.",
+        "example": "Rules applied inconsistently erode trust."
+      }
+    ],
+    "model": "The majority's preferences matter because shared spaces need workable arrangements, but numbers alone do not settle every question of fairness. A small group may have a need that is essential to participation, while the majority's competing preference is merely convenient. I would consider the seriousness of each need, the cost of accommodation, and whether different uses can coexist. This does not imply that every individual preference deserves a separate arrangement. Clear reasons and a process for raising overlooked difficulties can help. A fair space aims to include people on reasonable terms, rather than allowing the largest group to define normality or promising a perfect solution that the available resources cannot support."
+  },
+  {
+    "id": "en-impromptu-033",
+    "title": "Forgiveness and trust",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Relationships",
+    "difficulty": "C1",
+    "question": "Can someone forgive another person without trusting them again?",
+    "angles": [
+      "Emotional release versus future expectations",
+      "Evidence of changed behaviour",
+      "The right to maintain boundaries"
+    ],
+    "followUp": "Could maintaining distrust indefinitely prevent us from recognising a genuine change in someone?",
+    "expressions": [
+      {
+        "expression": "set boundaries",
+        "definition": "Make clear what behaviour or demands you will accept.",
+        "example": "Setting boundaries helped them remain friends without feeling constantly available."
+      },
+      {
+        "expression": "meet someone halfway",
+        "definition": "Compromise by making a reasonable effort on both sides.",
+        "example": "They met each other halfway when deciding how often to visit."
+      },
+      {
+        "expression": "take someone at their word",
+        "definition": "Believe that a person means what they say.",
+        "example": "I took her at her word when she said she needed space."
+      },
+      {
+        "expression": "an unspoken expectation",
+        "definition": "A requirement or hope that has not been expressed directly.",
+        "example": "An unspoken expectation about money created resentment."
+      },
+      {
+        "expression": "repair a breach of trust",
+        "definition": "Restore confidence after someone has damaged it.",
+        "example": "An apology can begin to repair a breach of trust, but consistent behaviour matters more."
+      }
+    ],
+    "model": "Forgiveness and trust concern different parts of a relationship. Someone may decide not to organise their life around resentment while still judging that another person is unreliable. Trust is a forward-looking expectation, so it needs evidence about future behaviour rather than a declaration that the past is settled. I would avoid treating forgiveness as an obligation to restore the previous closeness. In some cases, gradual and limited contact allows confidence to rebuild. In others, maintaining distance is a reasonable boundary. A sincere apology can be meaningful without guaranteeing reconciliation. The person who caused harm should accept that repair may take time and that the other person's decision about access to their life remains their own."
+  },
+  {
+    "id": "en-impromptu-034",
+    "title": "Rules and discretion",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Ethics",
+    "difficulty": "C2",
+    "question": "When is making an exception to a rule more fair than applying it equally?",
+    "angles": [
+      "Relevant differences in circumstances",
+      "Consistency and favouritism",
+      "The purpose of the original rule"
+    ],
+    "followUp": "Would publishing the reasons for every exception create new privacy or administrative problems?",
+    "expressions": [
+      {
+        "expression": "a conflict of interest",
+        "definition": "A situation in which personal benefit could influence professional judgment.",
+        "example": "Reviewing a friend's application creates a conflict of interest."
+      },
+      {
+        "expression": "on balance",
+        "definition": "After considering advantages and disadvantages together.",
+        "example": "On balance, publishing the error was the more responsible choice."
+      },
+      {
+        "expression": "a matter of principle",
+        "definition": "Something decided by a moral commitment rather than immediate convenience.",
+        "example": "She refused the gift as a matter of principle."
+      },
+      {
+        "expression": "draw the line",
+        "definition": "Decide the limit beyond which something becomes unacceptable.",
+        "example": "We need to draw the line between persuasion and manipulation."
+      },
+      {
+        "expression": "justify the means",
+        "definition": "Make the methods used morally acceptable because of an intended result.",
+        "example": "A worthwhile goal does not automatically justify the means."
+      }
+    ],
+    "model": "An exception may be fair when applying a rule identically would undermine the purpose it was designed to serve. A deadline intended to coordinate work might reasonably change after an unavoidable disruption. Yet sympathy alone is not a sufficient standard, because compelling stories can receive more attention than equally serious but less visible needs. I would ask which difference matters, whether the same reasoning would apply to another person, and how the decision can be reviewed. Fair discretion should be explainable rather than personal. The aim is to preserve the rule's legitimate purpose while recognising relevant circumstances, not to divide people into those who know how to obtain special treatment and those who do not."
+  },
+  {
+    "id": "en-impromptu-035",
+    "title": "The virtue of admitting limits",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Business",
+    "difficulty": "C1",
+    "question": "Should a business openly admit what it cannot do well?",
+    "angles": [
+      "Trust through realistic promises",
+      "Competitive pressure and presentation",
+      "The need to improve genuine weaknesses"
+    ],
+    "followUp": "Can too much emphasis on limitations make an honest business appear worse than an overconfident competitor?",
+    "expressions": [
+      {
+        "expression": "align incentives",
+        "definition": "Arrange rewards so that they encourage the intended behaviour.",
+        "example": "The company aligned incentives by rewarding reliable service rather than rushed sales."
+      },
+      {
+        "expression": "make a compelling case",
+        "definition": "Present reasons that are clear and persuasive.",
+        "example": "She made a compelling case for reducing unnecessary meetings."
+      },
+      {
+        "expression": "short-term gain",
+        "definition": "An advantage obtained quickly, possibly at a later cost.",
+        "example": "The discount brought a short-term gain but weakened customer trust."
+      },
+      {
+        "expression": "take ownership",
+        "definition": "Accept responsibility for a task or outcome.",
+        "example": "Staff were more willing to take ownership when they could influence decisions."
+      },
+      {
+        "expression": "deliver on a promise",
+        "definition": "Do what was previously agreed or advertised.",
+        "example": "A small business builds credibility by delivering on its promises."
+      }
+    ],
+    "model": "A business should be clear about limitations that affect a customer's decision. Realistic promises reduce misunderstanding and can build more durable trust than a claim to be excellent at everything. However, admitting a weakness is not a substitute for addressing it, especially when the weakness concerns a basic obligation. I would distinguish an honest boundary around the service from a failure to provide what was already promised. A firm can say that it serves a narrower need exceptionally well while referring unsuitable requests elsewhere. This may lose an immediate sale, but it helps the customer choose intelligently. In the long run, credibility depends on whether the business's description matches the experience it consistently provides."
+  },
+  {
+    "id": "en-impromptu-036",
+    "title": "The story of progress",
+    "language": "en",
+    "type": "impromptu",
+    "category": "History",
+    "difficulty": "C2",
+    "question": "Is it misleading to describe history as steady progress?",
+    "angles": [
+      "Real improvements in living conditions",
+      "Unequal gains and reversals",
+      "The danger of assuming improvement is automatic"
+    ],
+    "followUp": "Can a more complicated account of progress still inspire people to work for change?",
+    "expressions": [
+      {
+        "expression": "with hindsight",
+        "definition": "Using knowledge gained after an event has happened.",
+        "example": "With hindsight, the decision looks easier than it felt at the time."
+      },
+      {
+        "expression": "historical context",
+        "definition": "The conditions and beliefs surrounding an event in the past.",
+        "example": "Historical context helps explain a choice without necessarily excusing it."
+      },
+      {
+        "expression": "leave a lasting mark",
+        "definition": "Have an effect that continues well after an event.",
+        "example": "A period of migration can leave a lasting mark on a city's language."
+      },
+      {
+        "expression": "an uneven process",
+        "definition": "A development that advances at different speeds or affects people differently.",
+        "example": "Social reform is usually an uneven process."
+      },
+      {
+        "expression": "challenge the prevailing view",
+        "definition": "Question the opinion most widely accepted at a particular time.",
+        "example": "Private letters can challenge the prevailing view of a famous leader."
+      }
+    ],
+    "model": "Describing history as steady progress overlooks reversals and the uneven distribution of gains. A period can improve opportunities for one group while worsening conditions for another. At the same time, rejecting every account of progress can conceal achievements that required substantial effort and remain worth defending. I would ask which aspect improved, for whom, and compared with what starting point. This makes the claim more precise without requiring a single verdict on an entire era. The language of inevitability is especially risky because it makes current benefits seem secure without continued work. A useful historical perspective recognises genuine improvement while preserving attention to its costs, exclusions, and the possibility that it can be lost."
+  },
+  {
+    "id": "en-impromptu-037",
+    "title": "Changing an explanation",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Science",
+    "difficulty": "C1",
+    "question": "Does changing scientific advice weaken its credibility?",
+    "angles": [
+      "Revision in response to new evidence",
+      "Poor communication of uncertainty",
+      "Distinguishing correction from careless claims"
+    ],
+    "followUp": "How much explanation is realistic when people need a clear recommendation quickly?",
+    "expressions": [
+      {
+        "expression": "tentative conclusion",
+        "definition": "A finding accepted provisionally, pending further evidence.",
+        "example": "The team presented a tentative conclusion rather than a final verdict."
+      },
+      {
+        "expression": "account for",
+        "definition": "Explain something or include it in a calculation.",
+        "example": "The study could not account for every difference between the groups."
+      },
+      {
+        "expression": "rule out",
+        "definition": "Exclude an explanation or possibility on the basis of evidence.",
+        "example": "One failed test does not rule out the entire approach."
+      },
+      {
+        "expression": "weight of evidence",
+        "definition": "The combined strength of the available supporting information.",
+        "example": "The weight of evidence matters more than one dramatic example."
+      },
+      {
+        "expression": "revise an assumption",
+        "definition": "Change a belief used as a starting point for reasoning.",
+        "example": "Unexpected results forced the researchers to revise an assumption."
+      }
+    ],
+    "model": "Changing advice can weaken confidence if the original recommendation was presented as more certain than the evidence justified. But revision itself is not a defect; refusing to respond to better information would be much more troubling. The important questions are why the advice changed and whether the earlier reasoning was reasonable at the time. I would expect a clear account of the new evidence, the practical consequence, and any uncertainty that remains. This also allows criticism of genuinely careless communication without treating every correction as proof of incompetence. Credibility is strongest when the process is transparent enough that people understand both the current recommendation and what might cause it to be reconsidered in the future."
+  },
+  {
+    "id": "en-impromptu-038",
+    "title": "The pleasure of being right",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Human behavior",
+    "difficulty": "C2",
+    "question": "Why can winning an argument make a conversation less useful?",
+    "angles": [
+      "Status and defensiveness",
+      "Learning versus defeating an opponent",
+      "Ways to recognise a valid objection"
+    ],
+    "followUp": "Are there public debates where defeating a harmful claim matters more than preserving the speaker's willingness to engage?",
+    "expressions": [
+      {
+        "expression": "follow the crowd",
+        "definition": "Act as others do instead of making an independent choice.",
+        "example": "We followed the crowd even though nobody had checked the route."
+      },
+      {
+        "expression": "a self-fulfilling prophecy",
+        "definition": "An expectation that influences behaviour in ways that make it come true.",
+        "example": "Expecting rejection can become a self-fulfilling prophecy if it makes us withdraw."
+      },
+      {
+        "expression": "give someone the benefit of the doubt",
+        "definition": "Interpret uncertain behaviour generously.",
+        "example": "I gave him the benefit of the doubt when he missed the meeting."
+      },
+      {
+        "expression": "social approval",
+        "definition": "Acceptance or praise from other people.",
+        "example": "Social approval can encourage generosity but also discourage dissent."
+      },
+      {
+        "expression": "act on impulse",
+        "definition": "Do something suddenly without much reflection.",
+        "example": "She waited a day before replying so that she would not act on impulse."
+      }
+    ],
+    "model": "Winning an argument can shift attention from understanding the issue to protecting status. Once someone feels defeated, admitting a useful point may seem like accepting a lower position in the relationship. The apparent victory then produces less honest information in future conversations. This does not mean every disagreement should end in a compromise or that a false claim must be treated gently enough to survive. I would focus on making reasons explicit and allowing a person to revise their position without humiliation. Recognising a valid objection also demonstrates that the discussion is answerable to evidence. A productive exchange can reach a firm conclusion while leaving both participants more capable of thinking about the subject, rather than merely recording who prevailed."
+  },
+  {
+    "id": "en-impromptu-039",
+    "title": "The value of ordinary rituals",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Everyday life",
+    "difficulty": "B2",
+    "question": "Do routines make daily life richer or more repetitive?",
+    "angles": [
+      "Stability and reduced decision-making",
+      "Attention to small experiences",
+      "The need to revise habits"
+    ],
+    "followUp": "How should a shared routine change when it still matters to one person but has become burdensome to another?",
+    "expressions": [
+      {
+        "expression": "mental load",
+        "definition": "The effort of remembering, planning, and coordinating responsibilities.",
+        "example": "Sharing chores did not remove the mental load of organising them."
+      },
+      {
+        "expression": "make do with",
+        "definition": "Manage using what is available rather than what would be ideal.",
+        "example": "We made do with a small table and still hosted a memorable dinner."
+      },
+      {
+        "expression": "a change of pace",
+        "definition": "An activity or rhythm different from the usual one.",
+        "example": "Walking to the market offered a welcome change of pace."
+      },
+      {
+        "expression": "weigh up the options",
+        "definition": "Consider the advantages and disadvantages before deciding.",
+        "example": "We weighed up the options before repairing the old fridge."
+      },
+      {
+        "expression": "put things into perspective",
+        "definition": "See a situation in a broader and more proportionate way.",
+        "example": "A conversation with a neighbour put the inconvenience into perspective."
+      }
+    ],
+    "model": "Routines can make daily life richer by reducing minor decisions and creating reliable occasions for things we value. A regular walk or shared meal may receive more attention precisely because it does not need to be arranged from scratch. But a routine can also become empty when its original purpose disappears and the obligation remains. I would judge it by what it makes possible: connection, rest, concentration, or simply less household effort. Occasional variation can reveal whether we still choose the habit or merely fear disturbing it. A satisfying daily life probably needs both dependable patterns and enough flexibility to respond to changing interests, circumstances, and the needs of other people."
+  },
+  {
+    "id": "en-impromptu-040",
+    "title": "The usefulness of regret",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Philosophy",
+    "difficulty": "C1",
+    "question": "Can regret be useful without becoming destructive?",
+    "angles": [
+      "Learning from a past choice",
+      "Hindsight and unfair self-judgment",
+      "Repair and limits of control"
+    ],
+    "followUp": "Could accepting unavoidable regret become an excuse for examining our decisions less carefully?",
+    "expressions": [
+      {
+        "expression": "take for granted",
+        "definition": "Accept something without questioning or appreciating it.",
+        "example": "We often take for granted the freedom to change our minds."
+      },
+      {
+        "expression": "draw a distinction",
+        "definition": "Explain a meaningful difference between two things.",
+        "example": "We should draw a distinction between pleasure and lasting fulfilment."
+      },
+      {
+        "expression": "an end in itself",
+        "definition": "Something valuable for its own sake, rather than as a means to something else.",
+        "example": "For her, learning was an end in itself."
+      },
+      {
+        "expression": "beg the question of",
+        "definition": "Raise a further question that needs an answer.",
+        "example": "His proposal begs the question of who will decide what counts as success."
+      },
+      {
+        "expression": "reconcile competing demands",
+        "definition": "Find a workable balance between conflicting needs.",
+        "example": "Parents must reconcile competing demands on their time."
+      }
+    ],
+    "model": "Regret can be useful when it identifies a value we neglected or a decision process we should change. It may also motivate repair if another person was affected. The destructive version repeatedly judges the past using information that was unavailable at the time, as though a better outcome had been guaranteed. I would distinguish a lesson we can act on from a story we rehearse without gaining anything new. Some regret may remain even after a reasonable decision, because meaningful choices often involve real losses. Accepting that does not make reflection pointless. It allows us to learn, make amends where possible, and stop demanding that every past choice should have preserved every alternative we now miss."
+  },
+  {
+    "id": "en-impromptu-041",
+    "title": "Starting before feeling ready",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Personal development",
+    "difficulty": "B2",
+    "question": "Should people begin difficult projects before they feel ready?",
+    "angles": [
+      "Readiness developed through action",
+      "Consequences of preventable mistakes",
+      "Small trials and support"
+    ],
+    "followUp": "How would you recognise that another month of preparation is genuinely necessary rather than a comfortable delay?",
+    "expressions": [
+      {
+        "expression": "a steep learning curve",
+        "definition": "A period in which substantial learning is needed quickly.",
+        "example": "Starting the job involved a steep learning curve."
+      },
+      {
+        "expression": "follow through",
+        "definition": "Complete an action or commitment after beginning it.",
+        "example": "She made a modest plan that she could actually follow through on."
+      },
+      {
+        "expression": "take setbacks in stride",
+        "definition": "Respond to difficulties without losing overall composure or direction.",
+        "example": "Experience helped him take setbacks in stride."
+      },
+      {
+        "expression": "a sense of agency",
+        "definition": "The feeling that your actions can influence your circumstances.",
+        "example": "Choosing a manageable goal restored her sense of agency."
+      },
+      {
+        "expression": "outgrow an ambition",
+        "definition": "Stop wanting a goal because your interests or values have changed.",
+        "example": "He outgrew an ambition to become famous but still loved performing."
+      }
+    ],
+    "model": "Readiness is sometimes a result of beginning, because we cannot discover every difficulty through preparation alone. A small first attempt can reveal what needs to be learned and make a vague ambition concrete. However, this principle has limits when mistakes would seriously affect other people or create costs we cannot absorb. I would start with the smallest useful version of the task, arrange relevant support, and define when to pause. Preparation should make action safer and more informative rather than become an endless substitute for it. The aim is neither reckless confidence nor perfect certainty, but a proportionate experiment that allows competence to grow through experience while respecting the consequences of getting something wrong."
+  },
+  {
+    "id": "en-impromptu-042",
+    "title": "Counting what matters",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Productivity",
+    "difficulty": "C1",
+    "question": "Can tracking a habit make it less meaningful?",
+    "angles": [
+      "Feedback and visible continuity",
+      "Pressure to protect a number",
+      "Measures that serve rather than replace the purpose"
+    ],
+    "followUp": "Would removing streaks make some people practise less even if the quality of each session improved?",
+    "expressions": [
+      {
+        "expression": "protect your attention",
+        "definition": "Limit distractions so that you can concentrate deliberately.",
+        "example": "I protect my attention by checking messages at set times."
+      },
+      {
+        "expression": "diminishing returns",
+        "definition": "A situation in which extra effort produces progressively smaller benefits.",
+        "example": "After several hours of revision, diminishing returns set in."
+      },
+      {
+        "expression": "make headway",
+        "definition": "Make noticeable progress on a difficult task.",
+        "example": "We made headway once we broke the project into smaller decisions."
+      },
+      {
+        "expression": "a bottleneck",
+        "definition": "A point that slows down an entire process.",
+        "example": "Waiting for one person's approval became a bottleneck."
+      },
+      {
+        "expression": "build in slack",
+        "definition": "Leave spare time or capacity for uncertainty.",
+        "example": "We built in slack so that one delayed delivery would not derail the week."
+      }
+    ],
+    "model": "Tracking can strengthen a habit by making small improvements visible and reducing the temptation to judge everything by today's mood. It becomes less helpful when protecting the record replaces the reason for practising. Someone may choose an easy activity to preserve a streak while avoiding the challenge that would produce real learning. I would use a measure as a prompt for reflection rather than a verdict on personal worth. It should be possible to explain what the number leaves out and to adapt the system when it distorts behaviour. A meaningful habit can benefit from evidence of continuity, but the measure needs to remain subordinate to the skill, health, or relationship it was intended to support."
+  },
+  {
+    "id": "en-impromptu-043",
+    "title": "The benefit of doubt",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Psychology",
+    "difficulty": "B2",
+    "question": "Should we assume good intentions when someone's behaviour is ambiguous?",
+    "angles": [
+      "Avoiding unnecessary conflict",
+      "Patterns that justify caution",
+      "Clarification and personal boundaries"
+    ],
+    "followUp": "Can someone exploit our willingness to seek clarification instead of drawing a firm conclusion?",
+    "expressions": [
+      {
+        "expression": "confirmation bias",
+        "definition": "The tendency to favour information that supports an existing belief.",
+        "example": "Confirmation bias made her notice praise and overlook constructive criticism."
+      },
+      {
+        "expression": "hold up to scrutiny",
+        "definition": "Remain convincing after careful examination.",
+        "example": "Our first impression did not hold up to scrutiny."
+      },
+      {
+        "expression": "jump to conclusions",
+        "definition": "Form a judgment before considering enough evidence.",
+        "example": "When someone stays quiet, we should not jump to conclusions about their motives."
+      },
+      {
+        "expression": "reframe the problem",
+        "definition": "Describe a difficulty differently to reveal other solutions.",
+        "example": "We reframed the problem as a need for reassurance rather than a lack of effort."
+      },
+      {
+        "expression": "leave room for doubt",
+        "definition": "Accept that a conclusion might be mistaken.",
+        "example": "Even a persuasive explanation should leave room for doubt."
+      }
+    ],
+    "model": "Assuming good intentions can prevent an uncertain event from becoming an unnecessary conflict. A missed message or awkward remark may have an ordinary explanation that has little to do with us. Still, generosity should not require ignoring a repeated pattern or accepting harm while waiting for proof of motive. I would begin with a proportionate interpretation, ask for clarification where it matters, and pay attention to behaviour over time. We do not need to know someone's deepest intention to set a boundary around an unacceptable action. The benefit of the doubt is useful as an opening stance, provided it remains open to evidence rather than becoming a duty to excuse everything indefinitely."
+  },
+  {
+    "id": "en-impromptu-044",
+    "title": "The hidden work of care",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Economics",
+    "difficulty": "C2",
+    "question": "Should unpaid care be treated as an economic contribution?",
+    "angles": [
+      "Work that supports other activity",
+      "Limits of assigning monetary values",
+      "Recognition and practical support"
+    ],
+    "followUp": "Could paying for some forms of care change the motivations or expectations within a family?",
+    "expressions": [
+      {
+        "expression": "opportunity cost",
+        "definition": "The value of the best alternative given up when making a choice.",
+        "example": "The opportunity cost of a long commute is time that could be spent resting."
+      },
+      {
+        "expression": "create an incentive",
+        "definition": "Make a particular action more attractive or rewarding.",
+        "example": "Charging for waste can create an incentive to repair things."
+      },
+      {
+        "expression": "bear the cost",
+        "definition": "Experience or pay for the negative consequences of something.",
+        "example": "Residents bear the cost of noise from late deliveries."
+      },
+      {
+        "expression": "in the long run",
+        "definition": "Over an extended period, after immediate effects have passed.",
+        "example": "Cheap materials may prove expensive in the long run."
+      },
+      {
+        "expression": "a false economy",
+        "definition": "A saving that leads to greater costs later.",
+        "example": "Skipping maintenance is often a false economy."
+      }
+    ],
+    "model": "Unpaid care is an economic contribution because it sustains people and makes many forms of paid work possible. Ignoring it produces a distorted picture of who creates value and who bears the cost of everyday life. Yet assigning a monetary estimate is not the same as understanding the relationship or ensuring fair support. Some aspects of care matter precisely because they are not transactions. I would use economic recognition to make needs and trade-offs visible, while also discussing time, security, and access to assistance. The goal is not to price every act of affection, but to stop treating essential labour as though it required no resources simply because no wage changes hands."
+  },
+  {
+    "id": "en-impromptu-045",
+    "title": "Digital silence",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Technology",
+    "difficulty": "C1",
+    "question": "Should people have a right to be unreachable for part of the day?",
+    "angles": [
+      "Attention and rest",
+      "Roles with genuine urgent responsibilities",
+      "Clear expectations and shared arrangements"
+    ],
+    "followUp": "Would such a right be fair to workers whose jobs cannot offer the same flexibility?",
+    "expressions": [
+      {
+        "expression": "frictionless experience",
+        "definition": "An interaction designed to require very little effort.",
+        "example": "A frictionless experience can make spending less deliberate."
+      },
+      {
+        "expression": "delegate judgment",
+        "definition": "Allow another person or system to make decisions for you.",
+        "example": "We can automate a reminder without delegating judgment about our priorities."
+      },
+      {
+        "expression": "unintended consequences",
+        "definition": "Effects that were not planned or anticipated.",
+        "example": "The new notification system had unintended consequences for concentration."
+      },
+      {
+        "expression": "retain control",
+        "definition": "Keep the ability to direct or change what happens.",
+        "example": "Users should retain control over which messages interrupt them."
+      },
+      {
+        "expression": "lower the barrier to",
+        "definition": "Make an activity easier to begin or access.",
+        "example": "A simple interface can lower the barrier to learning a new skill."
+      }
+    ],
+    "model": "People should generally be able to protect periods of attention and rest without being treated as uncooperative. Constant reachability creates a cost even when few messages arrive, because the possibility of interruption shapes behaviour. Some roles do involve urgent responsibilities, but those duties should be explicit, proportionate, and shared where possible. I would prefer clear arrangements about response times and emergency channels to a vague expectation that everyone remains available. A right to disconnect works best alongside responsibility for predictable communication: colleagues should know when to expect a reply. This preserves coordination while recognising that access to a device does not mean permanent consent to have one's time directed by whoever sends the next message."
+  },
+  {
+    "id": "en-impromptu-046",
+    "title": "The informed citizen",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Society",
+    "difficulty": "C1",
+    "question": "How much responsibility does a person have to stay informed about public issues?",
+    "angles": [
+      "Participation and consequences",
+      "Limited attention and emotional overload",
+      "Reliable sources and selective depth"
+    ],
+    "followUp": "Who should decide which knowledge is essential for responsible participation when public priorities are contested?",
+    "expressions": [
+      {
+        "expression": "a level playing field",
+        "definition": "Conditions in which people have a reasonably fair chance.",
+        "example": "Equal access to transport helps create a level playing field."
+      },
+      {
+        "expression": "the common good",
+        "definition": "Benefits shared by a community as a whole.",
+        "example": "Maintaining public parks serves the common good."
+      },
+      {
+        "expression": "bridge a divide",
+        "definition": "Reduce separation or misunderstanding between groups.",
+        "example": "Shared projects can bridge a divide between newcomers and established residents."
+      },
+      {
+        "expression": "have a say",
+        "definition": "Be able to express a view that influences a decision.",
+        "example": "Tenants should have a say in changes to their building."
+      },
+      {
+        "expression": "erode trust",
+        "definition": "Gradually weaken confidence in people or institutions.",
+        "example": "Rules applied inconsistently erode trust."
+      }
+    ],
+    "model": "Some responsibility to stay informed follows from the fact that our choices affect other people. However, no individual can understand every issue in detail, and constant exposure to updates may create anxiety without improving judgment. I would distinguish informed participation from permanent consumption of news. A workable approach uses reliable sources, checks consequential claims, and chooses a few matters for deeper attention. People also contribute through local experience and practical involvement, not only through knowing the latest developments. The standard should be proportionate to the decision being made. We need enough understanding to act responsibly and recognise our limits, rather than an impossible requirement to monitor everything or a convenient claim that nothing can be known well enough."
+  },
+  {
+    "id": "en-impromptu-047",
+    "title": "Boundaries and generosity",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Relationships",
+    "difficulty": "B2",
+    "question": "Can saying no strengthen a relationship?",
+    "angles": [
+      "Honest limits and reliable commitments",
+      "Disappointment and negotiation",
+      "Avoiding one-sided sacrifice"
+    ],
+    "followUp": "When does repeatedly saying no reveal an incompatibility that better communication cannot resolve?",
+    "expressions": [
+      {
+        "expression": "set boundaries",
+        "definition": "Make clear what behaviour or demands you will accept.",
+        "example": "Setting boundaries helped them remain friends without feeling constantly available."
+      },
+      {
+        "expression": "meet someone halfway",
+        "definition": "Compromise by making a reasonable effort on both sides.",
+        "example": "They met each other halfway when deciding how often to visit."
+      },
+      {
+        "expression": "take someone at their word",
+        "definition": "Believe that a person means what they say.",
+        "example": "I took her at her word when she said she needed space."
+      },
+      {
+        "expression": "an unspoken expectation",
+        "definition": "A requirement or hope that has not been expressed directly.",
+        "example": "An unspoken expectation about money created resentment."
+      },
+      {
+        "expression": "repair a breach of trust",
+        "definition": "Restore confidence after someone has damaged it.",
+        "example": "An apology can begin to repair a breach of trust, but consistent behaviour matters more."
+      }
+    ],
+    "model": "Saying no can strengthen a relationship when it replaces an agreement that would later produce resentment or be broken. A clear limit gives the other person information about what is realistically available. It can also make a future yes more credible because it is not automatic. Of course, refusal may still disappoint, and invoking boundaries should not excuse a complete unwillingness to accommodate anyone else. I would explain the relevant limit briefly and consider an alternative if one is genuinely possible. Healthy negotiation requires both people to recognise that care has practical constraints. The relationship becomes more sustainable when neither person has to hide those constraints in order to appear generous or deserving of affection."
+  },
+  {
+    "id": "en-impromptu-048",
+    "title": "Intentions and responsibility",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Ethics",
+    "difficulty": "C1",
+    "question": "How much should intentions matter when judging a harmful action?",
+    "angles": [
+      "Understanding motive",
+      "Repairing actual consequences",
+      "Learning without reducing people to one mistake"
+    ],
+    "followUp": "Should a person be equally responsible for consequences they could not reasonably have anticipated?",
+    "expressions": [
+      {
+        "expression": "a conflict of interest",
+        "definition": "A situation in which personal benefit could influence professional judgment.",
+        "example": "Reviewing a friend's application creates a conflict of interest."
+      },
+      {
+        "expression": "on balance",
+        "definition": "After considering advantages and disadvantages together.",
+        "example": "On balance, publishing the error was the more responsible choice."
+      },
+      {
+        "expression": "a matter of principle",
+        "definition": "Something decided by a moral commitment rather than immediate convenience.",
+        "example": "She refused the gift as a matter of principle."
+      },
+      {
+        "expression": "draw the line",
+        "definition": "Decide the limit beyond which something becomes unacceptable.",
+        "example": "We need to draw the line between persuasion and manipulation."
+      },
+      {
+        "expression": "justify the means",
+        "definition": "Make the methods used morally acceptable because of an intended result.",
+        "example": "A worthwhile goal does not automatically justify the means."
+      }
+    ],
+    "model": "Intentions matter because they help us understand whether an action was careless, confused, or deliberately harmful. Those differences can affect trust and the response that is appropriate. But a good intention does not remove the consequences or eliminate the need for repair. I would assess both dimensions separately: what the person meant to do and what their action actually caused. This makes it possible to acknowledge generosity while explaining why a particular form of help was unwelcome. It also avoids turning every mistake into a verdict on someone's whole character. Responsible judgment should support proportionate accountability and better future conduct, rather than choosing between complete condemnation and automatic forgiveness whenever someone says they meant well."
+  },
+  {
+    "id": "en-impromptu-049",
+    "title": "Learning in public organisations",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Business",
+    "difficulty": "C2",
+    "question": "Should organisations reward people for reporting their own mistakes?",
+    "angles": [
+      "Early correction and transparency",
+      "The risk of rewarding carelessness",
+      "Fair treatment across different levels of responsibility"
+    ],
+    "followUp": "How can an organisation maintain accountability when employees genuinely disagree about whether an error was avoidable?",
+    "expressions": [
+      {
+        "expression": "align incentives",
+        "definition": "Arrange rewards so that they encourage the intended behaviour.",
+        "example": "The company aligned incentives by rewarding reliable service rather than rushed sales."
+      },
+      {
+        "expression": "make a compelling case",
+        "definition": "Present reasons that are clear and persuasive.",
+        "example": "She made a compelling case for reducing unnecessary meetings."
+      },
+      {
+        "expression": "short-term gain",
+        "definition": "An advantage obtained quickly, possibly at a later cost.",
+        "example": "The discount brought a short-term gain but weakened customer trust."
+      },
+      {
+        "expression": "take ownership",
+        "definition": "Accept responsibility for a task or outcome.",
+        "example": "Staff were more willing to take ownership when they could influence decisions."
+      },
+      {
+        "expression": "deliver on a promise",
+        "definition": "Do what was previously agreed or advertised.",
+        "example": "A small business builds credibility by delivering on its promises."
+      }
+    ],
+    "model": "Organisations should make honest reporting safer and more useful than concealment, but a simple reward for every reported mistake could create distorted incentives. The valuable behaviour is early disclosure, accurate explanation, and participation in a correction. A fair response also distinguishes an understandable error from repeated neglect or deliberate misconduct. I would assess the circumstances and whether reporting improved the organisation's ability to prevent harm. Leaders need to apply similar standards to themselves, since openness will not survive a culture of selective punishment. Recognition can support learning when it rewards responsibility after an error, rather than the error itself. The objective is a reliable process in which problems become visible soon enough for people to do something constructive about them."
+  },
+  {
+    "id": "en-impromptu-050",
+    "title": "The good enough decision",
+    "language": "en",
+    "type": "impromptu",
+    "category": "Philosophy",
+    "difficulty": "B2",
+    "question": "When is choosing a good enough option wiser than searching for the best one?",
+    "angles": [
+      "Search costs and diminishing benefits",
+      "Stakes and reversibility",
+      "Clear criteria for stopping"
+    ],
+    "followUp": "Could a habit of accepting good enough choices gradually lower our standards in areas that really matter?",
+    "expressions": [
+      {
+        "expression": "take for granted",
+        "definition": "Accept something without questioning or appreciating it.",
+        "example": "We often take for granted the freedom to change our minds."
+      },
+      {
+        "expression": "draw a distinction",
+        "definition": "Explain a meaningful difference between two things.",
+        "example": "We should draw a distinction between pleasure and lasting fulfilment."
+      },
+      {
+        "expression": "an end in itself",
+        "definition": "Something valuable for its own sake, rather than as a means to something else.",
+        "example": "For her, learning was an end in itself."
+      },
+      {
+        "expression": "beg the question of",
+        "definition": "Raise a further question that needs an answer.",
+        "example": "His proposal begs the question of who will decide what counts as success."
+      },
+      {
+        "expression": "reconcile competing demands",
+        "definition": "Find a workable balance between conflicting needs.",
+        "example": "Parents must reconcile competing demands on their time."
+      }
+    ],
+    "model": "A good enough option is often wiser when the decision is reversible and additional comparison consumes more time than it is likely to save. Choosing an ordinary household item does not usually deserve the attention required for a major commitment. The difficulty is defining enough before fatigue makes the decision for us. I would identify a few essential requirements, a realistic budget, and a point at which further searching stops. This is not an argument for accepting poor quality in consequential matters. It is a way to allocate judgment where it has the greatest value. Sometimes the best overall decision includes recognising that the search itself has become a cost without a proportionate benefit."
+  }
+]

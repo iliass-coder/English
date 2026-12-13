@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#287b3f">
+  <title>Speaking practice · Word Randomizer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="core.js" defer></script>
+  <script src="recordings.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../newRandomword3.html">Word Randomizer</a>
+    <nav aria-label="Main navigation">
+      <a href="../newRandomword3.html">Word practice</a>
+      <a href="index.html" aria-current="page">Speaking practice</a>
+    </nav>
+  </header>
+  <main>
+    <div class="page-heading"><div><span class="eyebrow">Think clearly. Speak naturally.</span><h1>Speaking practice</h1><p>Active recall and deliberate practice, in your own voice.</p></div><span id="offline-state" class="badge" role="status">Preparing offline access…</span></div>
+    <div id="notice" role="status" class="notice" hidden></div>
+    <div id="fatal" role="alert" class="card" hidden></div>
+    <div id="workspace" hidden>
+      <div class="toolbar card">
+        <label>Practice language<select id="language"><option value="en">English</option><option value="fr">French</option></select></label>
+        <label>Exercise<select id="exercise-type"><option value="reformulation">Spontaneous Reformulation</option><option value="impromptu">Impromptu Speaking</option></select></label>
+        <div class="progress-label"><strong id="progress"></strong><small id="seen-progress"></small></div>
+      </div>
+      <nav class="tabs" aria-label="Speaking sections">
+        <button data-view="practice" aria-pressed="true">Practice</button><button data-view="history" aria-pressed="false">History</button><button data-view="expressions" aria-pressed="false">Saved expressions</button><button data-view="dashboard" aria-pressed="false">Progress</button>
+      </nav>
+      <section id="practice-view" aria-label="Exercise workspace">
+        <div class="filters"><label>Category<select id="category"><option value="">All categories</option></select></label><label>Difficulty<select id="difficulty"><option value="">All levels</option><option>B2</option><option>C1</option><option>C2</option></select></label><button id="next" class="primary">Next unseen exercise</button></div>
+        <details id="settings" class="card"><summary>Timer & recording settings</summary><div class="settings-grid">
+          <label>Preparation<select id="preparation"><option value="0">None</option><option value="5">5 seconds</option><option value="10">10 seconds</option><option value="15">15 seconds</option></select></label>
+          <label>Speaking<select id="speaking"><option value="60">60 seconds</option><option value="90">90 seconds</option><option value="120">120 seconds</option><option value="180">180 seconds</option></select></label>
+          <label>Timed reading<select id="reading"><option value="0">No reading limit</option><option value="45">45 seconds</option><option value="60">60 seconds</option><option value="90">90 seconds</option><option value="120">120 seconds</option></select></label>
+          <label class="check"><input id="sound" type="checkbox">Sound when time expires</label><label class="check"><input id="recording" type="checkbox">Record speaking attempts locally</label>
+        </div><p class="muted">Settings apply to the next attempt. Recording is optional. Audio is stored only in this browser; it is never uploaded.</p></details>
+        <article id="exercise" class="card exercise-card"><p>Loading your exercise…</p></article>
+        <section id="review" class="card" hidden aria-label="Review and self-assessment"></section>
+      </section>
+      <section id="history-view" class="card" hidden aria-label="Exercise history"></section>
+      <section id="expressions-view" class="card" hidden aria-label="Saved vocabulary"></section>
+      <section id="dashboard-view" hidden aria-label="Practice statistics"></section>
+      <footer><p>All speaking content and progress stay on this device. There is no automatic evaluation.</p><div class="actions"><button id="export">Export progress backup</button><label class="file-label">Restore backup<input id="import" type="file" accept="application/json"></label><button id="reset" class="danger">Reset this language & exercise</button></div><p class="muted">Backups include expressions and self-assessments. Recordings remain in this browser; download audio individually before clearing browser data.</p></footer>
+    </div>
+  </main>
+</body>
+</html>

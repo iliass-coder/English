@@ -1,0 +1,18 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const { execFileSync } = require('node:child_process');
+const { createHash } = require('node:crypto');
+const root = path.resolve(__dirname, '..');
+execFileSync(process.execPath, [path.join(__dirname, 'build-content.js')], { stdio: 'inherit' });
+const assetFiles = ['speaking/index.html', 'speaking/styles.css', 'speaking/core.js', 'speaking/app.js', 'speaking/recordings.js', ...fs.readdirSync(path.join(root, 'content')).filter(name => name.endsWith('.json')).sort().map(name => `content/${name}`)];
+const digest = createHash('sha256');
+for (const file of assetFiles) digest.update(fs.readFileSync(path.join(root, file)));
+const workerPath = path.join(root, 'speaking/sw.js');
+fs.writeFileSync(workerPath, fs.readFileSync(workerPath, 'utf8').replace(/const CACHE = '[^']+';/, `const CACHE = 'wordrandom-speaking-${digest.digest('hex').slice(0, 16)}';`));
+for (const file of ['speaking/core.js', 'speaking/app.js', 'speaking/recordings.js', 'speaking/sw.js', 'server.js']) execFileSync(process.execPath, ['--check', path.join(root, file)], { stdio: 'inherit' });
+const target = path.join(root, 'dist');
+fs.mkdirSync(target, { recursive: true });
+for (const file of ['index.html', 'newRandomword3.html', 'words.json', 'oxford-3000.json', 'images', 'speaking']) fs.cpSync(path.join(root, file), path.join(target, file), { recursive: true });
+fs.mkdirSync(path.join(target, 'content'), { recursive: true });
+for (const file of fs.readdirSync(path.join(root, 'content')).filter(name => name.endsWith('.json'))) fs.copyFileSync(path.join(root, 'content', file), path.join(target, 'content', file));
+console.log('Static deployment ready in dist/. No secrets, dependencies or editorial sources are included.');

@@ -233,6 +233,8 @@
     async function init() {
         try {
             state = C.loadState(localStorage);
+            const requestedLanguage = new URLSearchParams(location.search).get('language');
+            if (C.LANGUAGES.includes(requestedLanguage)) { state.language = requestedLanguage; save(); }
             const results = await Promise.all(C.LANGUAGES.flatMap(language => C.TYPES.map(async type => {
                 const key = `${language}-${type}`, response = await fetch(`../content/${key}.json`);
                 if (!response.ok) throw new Error(`Unable to load ${key}. Reconnect once to install offline content, then reload.`);
@@ -266,6 +268,10 @@
             };
             if (location.hash === '#expressions') setView('expressions'); else restoreCurrent();
             window.addEventListener('pagehide', () => { snapshot(); audio.stream?.getTracks().forEach(track => track.stop()); });
+            window.addEventListener('storage', event => {
+                if (event.key !== C.STORAGE_KEY || !event.newValue) return;
+                try { const incoming = JSON.parse(event.newValue); if (C.validState(incoming)) { state.expressions = incoming.expressions; if (view === 'expressions') renderExpressions(); } } catch { /* Preserve current state if another tab has invalid data. */ }
+            });
         } catch (error) {
             $('fatal').hidden = false; $('fatal').textContent = `${error.message} Your original word practice is available using the link above. Reload after resolving the issue.`;
             const exportRaw = document.createElement('button'); exportRaw.textContent = 'Download saved data for recovery';

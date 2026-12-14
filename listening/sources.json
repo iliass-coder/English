@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-13",
+  "sources": [
+    {
+      "id": "silencio-global-french",
+      "title": "Silencio Network — Global French Speech Dataset",
+      "url": "https://huggingface.co/datasets/SilencioNetwork/global-french-speech",
+      "license": "CC-BY-NC-4.0",
+      "revision": "f633e7557ff884c53f8b94b8dd3ed0c102bd9b37",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "licenseEvidence": "https://huggingface.co/datasets/SilencioNetwork/global-french-speech/blob/main/README.md#license",
+      "redistribution": "permitted",
+      "permittedUsage": "Noncommercial copying and adaptation with attribution, license link and indication of changes. Commercial use requires a separate license.",
+      "attribution": "Silencio Network, Global French Speech Dataset, 2026. CC BY-NC 4.0.",
+      "downloadHosts": ["huggingface.co"],
+      "downloadPrefixes": ["https://huggingface.co/datasets/SilencioNetwork/global-french-speech/resolve/f633e7557ff884c53f8b94b8dd3ed0c102bd9b37/"],
+      "limitations": "50 recordings across all varieties; 20 contributors self-report a Quebec variety. Prompted spontaneous monologues, not two-person conversations. Source transcripts are unreviewed ASR. Short originals cannot satisfy a 30-second minimum."
+    },
+    {
+      "id": "podga-02",
+      "title": "PodGA, épisode 2 — Susciter l’engagement",
+      "url": "https://www.pedagomosaique.com/balado-2-susciter-lengagement/",
+      "license": "CC-BY-NC-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "licenseEvidence": "https://www.pedagomosaique.com/balado-2-susciter-lengagement/",
+      "redistribution": "permitted",
+      "permittedUsage": "Noncommercial copying and adaptation with attribution and indication of changes. Adapted audio and transcript material is shared under CC BY-NC-SA 4.0, as required by the publisher’s resource license.",
+      "attribution": "PodGA, épisode 2 : Susciter l’engagement. Équipe du RÉCIT FGA; animation Jean-Félix Giguère Groulx et Richard Painchaud; montage Anick Fortin. Pédago mosaïque, 2021. CC BY-NC-SA 4.0.",
+      "downloadHosts": ["anchor.fm", "d3ctxlq1ktw2nl.cloudfront.net"],
+      "downloadPrefixes": ["https://anchor.fm/s/47a0d4e8/podcast/play/30927564/", "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2021-3-7/95e2985b-95f2-4c90-4217-b61b04f7c399.mp3"],
+      "limitations": "Professional conversations about adult education, not private everyday conversations. Only interview/round-table speech is selected; English sections, reading segments, music and contact details are excluded. Individual first languages, ages and regional accents are not documented by the episode page. Native Quebec French should not be inferred as an individual demographic fact."
+    },
+    {
+      "id": "talkbank-callfriend",
+      "title": "CABank French CallFriend Corpus",
+      "url": "https://talkbank.org/ca/access/CallFriend/fra-q.html",
+      "redistribution": "permission-required",
+      "licenseEvidence": "https://talkbank.org/0share/rules.html",
+      "blocker": "TalkBank's specific ground rules prohibit web redistribution of media without case-by-case contributor permission. No such permission is available in this session; no media downloaded."
+    },
+    {
+      "id": "ldc2019s18",
+      "title": "CALLFRIEND Canadian French Second Edition — LDC2019S18",
+      "url": "https://catalog.ldc.upenn.edu/LDC2019S18",
+      "redistribution": "not-verified",
+      "licenseEvidence": "https://catalog.ldc.upenn.edu/LDC2019S18",
+      "blocker": "Catalog returned a maintenance notice. No accessible license or authorized recording download was established. No account restriction or purchase requirement was bypassed."
+    },
+    {
+      "id": "sors-ton-vocal",
+      "title": "Corpus Sors ton vocal ! — FDLQ",
+      "url": "https://fdlq.recherche.usherbrooke.ca/corpus/corpus-sors-ton-vocal.html",
+      "redistribution": "not-verified",
+      "licenseEvidence": "https://fdlq.recherche.usherbrooke.ca/corpus/corpus-sors-ton-vocal.html",
+      "blocker": "912 voice messages with partially restricted access; the corpus description supplies no permission to download, excerpt and redistribute the recordings. It also explicitly lacks speaker demographic metadata. No restricted media downloaded."
+    },
+    {
+      "id": "maprof-dialogues",
+      "title": "Le québécois en 50 petits dialogues — maprofdefrançais",
+      "url": "https://maprofdefrancais.ca/dialogues-audios/",
+      "redistribution": "permission-required",
+      "licenseEvidence": "https://maprofdefrancais.ca/conditions-dutilisation/",
+      "blocker": "Download/listening availability does not grant redistribution. Terms describe personal study and reserve copyright in the media; no app-bundling permission found. These are scripted teaching dialogues rather than spontaneous conversations."
+    }
+  ]
+}

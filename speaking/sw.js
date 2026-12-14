@@ -1,4 +1,4 @@
-const CACHE = 'wordrandom-speaking-692e4cea3410f84d';
+const CACHE = 'wordrandom-speaking-50baae58204dd912';
 const ASSETS = ['./', './index.html', './styles.css', './core.js', './app.js', './recordings.js', '../content/en-reformulation.json', '../content/fr-reformulation.json', '../content/en-impromptu.json', '../content/fr-impromptu.json'];
 self.addEventListener('install', event => {
     event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#287b3f">
+  <title>Advanced Quebec French Listening Comprehension · Word Randomizer</title>
+  <link rel="stylesheet" href="../speaking/styles.css"><link rel="stylesheet" href="styles.css">
+  <script src="../speaking/core.js" defer></script><script src="core.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="../newRandomword3.html">Word Randomizer</a><nav aria-label="Main navigation"><a href="../newRandomword3.html">Word practice</a><a href="../speaking/">Speaking practice</a><a href="index.html" aria-current="page">Quebec listening</a></nav></header>
+  <main>
+    <div class="page-heading"><div><span class="eyebrow">Listen first. Discover the details.</span><h1>Advanced Quebec French Listening Comprehension</h1><p>Original voices, natural speed, and deliberate listening.</p></div><span class="badge" id="offline-state" role="status">Preparing offline access…</span></div>
+    <div class="notice" id="notice" role="status" hidden></div><div class="card" id="fatal" role="alert" hidden></div>
+    <div id="workspace" hidden>
+      <div class="card library-note"><strong id="library-count"></strong><p id="library-description"></p><a href="#sources" id="source-link">Sources, permissions & collection limits</a></div>
+      <nav class="tabs" aria-label="Listening sections"><button data-view="practice" aria-pressed="true">Practice</button><button data-view="history" aria-pressed="false">History & bookmarks</button><button data-view="progress" aria-pressed="false">Progress</button><button data-view="sources" aria-pressed="false">Sources & licenses</button><a class="vocab-link" href="../speaking/?language=fr#expressions">Saved French expressions</a></nav>
+      <section id="practice-view">
+        <div class="filters"><label>Difficulty<select id="difficulty"><option value="">All levels</option><option>B2</option><option>C1</option><option>C2</option></select></label><label>Documented accent<select id="accent"><option value="">All accents</option></select></label><label class="check"><input id="bookmarked-only" type="checkbox">Bookmarked only</label><button class="primary" id="next">Next unseen clip</button></div>
+        <div id="progress-label" class="muted"></div>
+        <article class="card" id="exercise">
+          <div id="clip-meta" class="exercise-meta"></div><h2 id="clip-heading">Listening challenge</h2>
+          <div class="player"><audio id="player" controls preload="metadata" aria-label="Quebec French recording"></audio><div class="actions"><button id="replay">Replay from beginning</button><label>Playback speed<select id="speed"><option value="0.75">0.75×</option><option value="1">1× · original speed</option><option value="1.25">1.25×</option></select></label><button id="bookmark" aria-pressed="false">Bookmark clip</button></div><div class="muted" id="audio-message" role="status"></div></div>
+          <div id="phase-content" lang="fr"></div>
+        </article>
+        <section class="card" id="review" hidden aria-label="Transcript and comprehension review"></section>
+      </section>
+      <section class="card" id="history-view" hidden></section><section id="progress-view" hidden></section><section class="card" id="sources-view" hidden></section>
+      <footer><p>Audio, notes and progress stay on this device. Answers are self-checked; there is no speech recognition or automatic comprehension grading.</p><div class="actions"><button id="export">Export listening progress</button><label class="file-label">Restore listening progress<input id="import" type="file" accept="application/json"></label><button id="reset" class="danger">Reset listening progress</button></div><p class="muted">The included recordings have separate noncommercial licenses. Attribution and changes are listed with every clip.</p></footer>
+    </div>
+  </main>
+</body>
+</html>

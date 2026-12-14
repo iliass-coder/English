@@ -2,6 +2,8 @@
 
 Run `npm ci`, then `npm start`. Open `http://localhost:8080/` for the existing word application or `http://localhost:8080/speaking/` for speaking practice. `PORT` is optional and defaults to 8080.
 
+Advanced Quebec French Listening Comprehension is available at `http://localhost:8080/listening/`. It reuses the interface and vocabulary collection, adds authentic local MP3 listening, and keeps its own progress. See [the listening implementation and licensing report](listening/README.md) for the actual collection, access blockers, offline use and reusable Python/FFmpeg import pipeline.
+
 ## Existing application and integration
 
 The existing application is a single HTML document with inline CSS and JavaScript, a green/gray visual identity, and direct DOM event handlers. Its random word selection mixes My Words and Oxford 3000 equally, independently of bank size. It provides definition reveal, browser pronunciation, images, search, and add/edit/delete forms. It fetches word banks from the existing GitHub repository; the Express server retains its GitHub-backed mutation routes and image uploads. There was no exercise engine, statistics service, local vocabulary collection, or test suite.

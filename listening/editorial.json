@@ -1,0 +1,1521 @@
+[
+  {
+    "id": "qc-silencio-musique-detente",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_1ed8c187-a06a-4844-b513-6716da5f191f.wav",
+    "start": 0,
+    "end": 49.8,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "La musique pour décrocher",
+    "topic": "Musique et détente",
+    "difficulty": "C1",
+    "transcript": "Ma façon préférée de me détendre, c'est d'écouter ma musique préférée. Quand j'écoute la musique, j'aime chanter avec la musique, donc je l'écoute pas mal fort. Même si la musique est forte, puis mon genre de musique préférée, c'est du rap. J'adore la musique pour me détendre. Ça me change les idées. J'ai pas besoin de penser au stress de tous les jours. Puis je peux garder mon focus sur la musique ou sur ce que je faisais, par exemple sur mon téléphone, ou si je colorie dans un livre à colorier, ou si j'écris dans un de mes petits [mot incertain] ou mes cahiers. J'ai toujours de la musique qui joue.",
+    "uncertainties": [
+      {
+        "text": "[mot incertain]",
+        "reason": "Le pluriel désignant le support d’écriture est mal reconnu par les systèmes. Aucun mot n’est imposé à cet endroit."
+      }
+    ],
+    "reformulation": "Cette personne se détend en écoutant du rap assez fort et en chantant. La musique détourne son attention du stress quotidien. Elle l’accompagne aussi pendant d’autres activités, comme utiliser son téléphone, colorier ou écrire.",
+    "summary": "Le rap sert de moyen de détente et accompagne plusieurs activités personnelles.",
+    "expressions": [
+      {
+        "surface": "pas mal fort",
+        "expression": "pas mal fort",
+        "definition": "Assez fort, voire très fort selon le contexte. Pas mal renforce ici l’intensité plutôt qu’il ne la nie.",
+        "example": "Elle parle pas mal fort quand elle est enthousiaste."
+      },
+      {
+        "surface": "Ça me change les idées",
+        "expression": "changer les idées",
+        "definition": "Détourner l’attention des préoccupations. Cette expression n’est pas exclusive au Québec.",
+        "example": "Une marche après le travail me change les idées."
+      },
+      {
+        "surface": "garder mon focus",
+        "expression": "garder son focus",
+        "definition": "Maintenir sa concentration. Focus est un emprunt à l’anglais fréquent dans certains usages familiers.",
+        "example": "J’éteins les notifications pour garder mon focus."
+      },
+      {
+        "surface": "J'ai pas besoin",
+        "expression": "j’ai pas besoin",
+        "definition": "Forme orale de je n’ai pas besoin : le ne de négation est absent. Ce phénomène existe dans plusieurs variétés du français.",
+        "example": "J’ai pas besoin de mon auto aujourd’hui."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quel genre de musique est mentionné ?",
+        "answer": "Le rap."
+      },
+      {
+        "question": "De quelle préoccupation la musique permet-elle de s’éloigner ?",
+        "answer": "Du stress de tous les jours."
+      },
+      {
+        "question": "Nommez deux activités que la personne peut faire en écoutant de la musique.",
+        "answer": "Utiliser son téléphone, colorier ou écrire. Deux de ces activités suffisent."
+      }
+    ]
+  },
+  {
+    "id": "qc-silencio-musique-habitude",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_1ed8c187-a06a-4844-b513-6716da5f191f.wav",
+    "start": 50.5,
+    "end": 102.5,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "Une habitude musicale de longue date",
+    "topic": "Vie à la maison et habitudes",
+    "difficulty": "C1",
+    "transcript": "Habituellement, je fais ça dans ma chambre parce qu'il n'y a personne d'autre dans la maison qui aime le rap, sauf mon chum. Puis même là, je peux pas en jouer trop avec lui parce qu'il aime pas ça comme moi j'aime ça. Puis ça fait depuis que je suis toute jeune que j'écoute ce type de musique pour me relaxer, je dirais depuis la septième année. Puis maintenant j'ai trente-cinq ans, puis en septième année, ben, j'avais treize ou douze. Donc ça fait vraiment longtemps que j'écoute cette musique. Ça me fait sentir calme. Je suis toujours plus heureuse quand j'entends la musique. Puis j'essaie de faire au moins une fois tous les jours, au moins une chanson par jour. Mais parfois il y a des journées que je vais passer par-dessus.",
+    "uncertainties": [],
+    "reformulation": "Cette personne écoute surtout du rap dans sa chambre, car les autres membres du foyer l’apprécient moins. Même son partenaire, qui en écoute, ne partage pas entièrement son enthousiasme. Cette habitude remonte au début de l’adolescence. Elle lui apporte du calme et de la joie, et la personne essaie d’écouter au moins une chanson chaque jour, avec quelques exceptions.",
+    "summary": "Une habitude commencée à l’adolescence reste une source quotidienne de calme, malgré des goûts musicaux différents dans le foyer.",
+    "expressions": [
+      {
+        "surface": "mon chum",
+        "expression": "mon chum",
+        "definition": "Dans ce contexte québécois, mon partenaire amoureux. Chum peut aussi désigner un ami dans d’autres contextes.",
+        "example": "Mon chum et moi, on va souper chez des amis."
+      },
+      {
+        "surface": "Puis même là",
+        "expression": "puis même là",
+        "definition": "Connecteur oral qui ajoute une réserve : même dans ce cas. Puis est souvent réduit phonétiquement à pis.",
+        "example": "On avait réservé tôt, puis même là, il restait peu de places."
+      },
+      {
+        "surface": "je peux pas",
+        "expression": "je peux pas",
+        "definition": "Négation orale sans ne, correspondant à je ne peux pas.",
+        "example": "Je peux pas mettre la musique aussi fort le soir."
+      },
+      {
+        "surface": "passer par-dessus",
+        "expression": "passer par-dessus",
+        "definition": "Ici, sauter une occasion ou ne pas faire l’activité ce jour-là, et non passer physiquement au-dessus.",
+        "example": "D’habitude je fais une marche, mais aujourd’hui je vais passer par-dessus."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Pourquoi la personne écoute-t-elle habituellement cette musique dans sa chambre ?",
+        "answer": "Parce que les autres personnes de la maison aiment peu le rap, à l’exception partielle de son partenaire."
+      },
+      {
+        "question": "Depuis quelle période cette habitude existe-t-elle ?",
+        "answer": "Depuis l’adolescence, vers la septième année, autour de douze ou treize ans."
+      },
+      {
+        "question": "Quel objectif quotidien la personne se donne-t-elle ?",
+        "answer": "Écouter au moins une chanson par jour, même si certains jours sont sautés."
+      }
+    ]
+  },
+  {
+    "id": "qc-silencio-vacances-montagne",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_2728bc08-494f-4eaa-8c35-476fcde64ed2.wav",
+    "start": 0,
+    "end": 30.95,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "Des vacances à la montagne",
+    "topic": "Voyage et loisirs",
+    "difficulty": "B2",
+    "transcript": "Pour mes vacances idéales, j'aimerais aller à la montagne dans les Alpes françaises. J'aimerais prendre des photos, relaxer. J'aimerais voyager avec ma copine. J'aimerais que les vacances durent toute la vie. J'adore les régions montagneuses.",
+    "uncertainties": [],
+    "reformulation": "Cette personne rêve de partir dans les Alpes françaises avec sa partenaire pour photographier les paysages et se détendre. Son goût pour la montagne est tel qu’elle souhaiterait prolonger indéfiniment ses vacances.",
+    "summary": "Les vacances rêvées combinent les Alpes, la photographie, la détente et un voyage en couple.",
+    "expressions": [
+      {
+        "surface": "relaxer",
+        "expression": "relaxer",
+        "definition": "Se détendre. L’emploi sans pronom est courant au Québec ; il ne faut pas le confondre avec une référence à la lenteur du fichier audio.",
+        "example": "La fin de semaine, j’aime relaxer au chalet."
+      },
+      {
+        "surface": "ma copine",
+        "expression": "ma copine",
+        "definition": "Dans ce contexte, la partenaire amoureuse. Ce mot existe également ailleurs dans la francophonie.",
+        "example": "Je pars quelques jours avec ma copine."
+      },
+      {
+        "surface": "durent toute la vie",
+        "expression": "durer toute la vie",
+        "definition": "Hyperbole exprimant ici le souhait que les vacances ne finissent jamais.",
+        "example": "Le voyage était si agréable qu’on aurait voulu qu’il dure toute la vie."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quelle destination précise est envisagée ?",
+        "answer": "Les Alpes françaises."
+      },
+      {
+        "question": "Quelles activités la personne souhaite-t-elle faire ?",
+        "answer": "Prendre des photos et se détendre."
+      },
+      {
+        "question": "Avec qui souhaite-t-elle voyager ?",
+        "answer": "Avec sa copine, c’est-à-dire sa partenaire."
+      }
+    ]
+  },
+  {
+    "id": "qc-silencio-courriels",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_41815622-0dd0-4fc2-a916-103b7dd4e9a7.wav",
+    "start": 0,
+    "end": 33.78,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "Consulter ses courriels hors du travail",
+    "topic": "Travail et habitudes numériques",
+    "difficulty": "B2",
+    "transcript": "D'habitude, mes courriels, je vais les regarder le matin quand je me lève ou sinon le soir avant de me coucher. Mais sinon, oui, je consulte mes e-mails quand je suis en dehors du travail. Je suis massothérapeute. Mes courriels, ça n'a pas vraiment rapport avec mon milieu de travail. Mais sinon, c'est comme j'ai dit, soit le matin quand je me lève ou le soir avant de me coucher, je vérifie mes courriels, mes vidéos YouTube et tout ce que j'ai à faire.",
+    "uncertainties": [],
+    "reformulation": "Cette personne consulte principalement sa messagerie au réveil ou avant de dormir. Son activité de massothérapie n’est pas étroitement liée aux courriels qu’elle reçoit. Elle profite de ces moments pour vérifier aussi d’autres contenus et tâches numériques.",
+    "summary": "La consultation des courriels relève surtout d’une routine personnelle matin et soir, plutôt que d’une obligation professionnelle.",
+    "expressions": [
+      {
+        "surface": "mes courriels",
+        "expression": "courriel",
+        "definition": "Message électronique. Courriel est un terme de français standard particulièrement implanté au Québec, pas un mot familier à corriger.",
+        "example": "Je t’ai envoyé les renseignements par courriel."
+      },
+      {
+        "surface": "ça n'a pas vraiment rapport",
+        "expression": "ça n’a pas rapport avec",
+        "definition": "Cela n’a pas de lien avec. La construction sans de après pas est fréquente dans l’oral québécois.",
+        "example": "Cette dépense-là, ça n’a pas rapport avec le projet."
+      },
+      {
+        "surface": "c'est comme j'ai dit",
+        "expression": "c’est comme j’ai dit",
+        "definition": "Formule orale de reprise : comme je l’ai déjà expliqué.",
+        "example": "C’est comme j’ai dit, je suis disponible surtout le matin."
+      }
+    ],
+    "questions": [
+      {
+        "question": "À quels moments les courriels sont-ils habituellement consultés ?",
+        "answer": "Le matin au réveil ou le soir avant de se coucher."
+      },
+      {
+        "question": "La personne décrit-elle ces courriels comme directement liés à son métier ?",
+        "answer": "Non. Elle précise qu’ils n’ont pas vraiment de rapport avec son milieu de travail."
+      },
+      {
+        "question": "Quel autre contenu numérique est mentionné à la fin ?",
+        "answer": "Les vidéos YouTube, en plus des autres choses à vérifier ou à faire."
+      }
+    ]
+  },
+  {
+    "id": "qc-silencio-revenus",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_f15f473b-f1f3-48a0-8b82-e7f12f29b91e.wav",
+    "start": 0,
+    "end": 35.65,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "Plusieurs activités pour gagner sa vie",
+    "topic": "Travail et budget",
+    "difficulty": "C1",
+    "transcript": "Avez-vous plusieurs sources de revenus ? Oui, je travaille à une compagnie aérienne. Je suis prêteur d'argent. Je gagne un peu d'argent avec ça en intérêt. Et aussi, je fais des ventes pour une compagnie japonaise qui n'est pas garantie à faire de l'argent. Dans la famille, ma femme, elle est à la maison, mais elle gagne [passage incertain sur une aide gouvernementale] qui aide beaucoup, énormément aussi. Et c'est jamais pareil à chaque mois.",
+    "uncertainties": [
+      {
+        "text": "[passage incertain sur une aide gouvernementale]",
+        "reason": "Les transcriptions divergent sur le nom et la formulation de l’aide. Aucun programme ni montant n’est supposé, et aucune question ne porte sur ce détail."
+      }
+    ],
+    "reformulation": "Cette personne décrit plusieurs sources d’argent : un emploi dans le secteur aérien, des intérêts sur des prêts et une activité de vente dont le rendement n’est pas assuré. Une aide publique est aussi évoquée sans que son nom puisse être établi avec certitude. Les ressources ne sont pas identiques chaque mois.",
+    "summary": "Les revenus proviennent de plusieurs activités, dont certaines sont variables ou incertaines.",
+    "expressions": [
+      {
+        "surface": "Je gagne un peu d'argent avec ça",
+        "expression": "gagner de l’argent avec ça",
+        "definition": "Tirer un revenu de l’activité qui vient d’être mentionnée. Ça reprend ici le fait de prêter de l’argent.",
+        "example": "Elle répare des vélos et gagne un peu d’argent avec ça."
+      },
+      {
+        "surface": "ma femme, elle",
+        "expression": "ma femme, elle…",
+        "definition": "Reprise orale d’un groupe nominal par un pronom. Cette dislocation sert à introduire ou souligner le sujet, sans ajouter une personne.",
+        "example": "Mon collègue, lui, il commence plus tôt."
+      },
+      {
+        "surface": "c'est jamais pareil",
+        "expression": "c’est jamais pareil",
+        "definition": "Cela varie ; la négation orale omet ne. Ce n’est pas nécessairement une plainte.",
+        "example": "Avec cet horaire, c’est jamais pareil d’une semaine à l’autre."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Dans quel secteur se trouve l’emploi mentionné au début ?",
+        "answer": "Dans une compagnie aérienne."
+      },
+      {
+        "question": "Comment le fait de prêter de l’argent produit-il un revenu ?",
+        "answer": "Grâce aux intérêts."
+      },
+      {
+        "question": "La personne présente-t-elle l’activité de vente comme un revenu garanti ?",
+        "answer": "Non. Elle indique que cette activité ne garantit pas de gagner de l’argent."
+      }
+    ]
+  },
+  {
+    "id": "qc-silencio-stress",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_9315e88b-7927-4841-ab55-1a4a208b5a85.wav",
+    "start": 0,
+    "end": 35.75,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "Revenir au calme et aller courir",
+    "topic": "Gestion du stress",
+    "difficulty": "C1",
+    "transcript": "Ma méthode contre le stress, c'est probablement de revenir à mon esprit, faire abstraction de tout ce qui m'entoure, me concentrer sur ma respiration. Ça aide beaucoup avec les crises d'anxiété, de redéfinir mes priorités, me faire une liste au besoin. C'est aussi, quand c'est un stress qui est là tout le temps, j'aime bien aller courir. Ça me permet de faire le vide, de penser à rien, puis d'avoir moins d'énergie quand je reviens pour avoir des pensées intrusives qui vont me nuire.",
+    "uncertainties": [],
+    "reformulation": "Cette personne explique sa manière personnelle de réagir au stress : se recentrer sur sa respiration, remettre ses priorités en ordre et, si nécessaire, rédiger une liste. Lorsque la tension persiste, courir l’aide à se dégager mentalement de ses préoccupations. Il s’agit de son expérience, pas d’une prescription médicale.",
+    "summary": "La personne associe recentrage, organisation et course pour gérer son stress.",
+    "expressions": [
+      {
+        "surface": "faire abstraction de",
+        "expression": "faire abstraction de",
+        "definition": "Mettre momentanément quelque chose de côté dans son attention ou son raisonnement. L’expression appartient au français général.",
+        "example": "Pour écouter, j’essaie de faire abstraction des bruits autour de moi."
+      },
+      {
+        "surface": "faire le vide",
+        "expression": "faire le vide",
+        "definition": "Se libérer provisoirement de ses préoccupations et du flux de pensées.",
+        "example": "Une promenade me permet de faire le vide."
+      },
+      {
+        "surface": "penser à rien",
+        "expression": "penser à rien",
+        "definition": "Forme orale de ne penser à rien. Le ne n’est pas prononcé dans cette formulation familière.",
+        "example": "Pendant quelques minutes, j’ai juste envie de penser à rien."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Sur quoi la personne concentre-t-elle son attention pour commencer ?",
+        "answer": "Sur sa respiration, en essayant de se détacher de ce qui l’entoure."
+      },
+      {
+        "question": "Quelles actions d’organisation mentionne-t-elle ?",
+        "answer": "Redéfinir ses priorités et faire une liste au besoin."
+      },
+      {
+        "question": "Quelle activité choisit-elle quand le stress est persistant ?",
+        "answer": "Aller courir pour faire le vide et diminuer la place des pensées intrusives."
+      }
+    ]
+  },
+  {
+    "id": "qc-silencio-gastronomie",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_74d70db6-c7b8-45c2-afdc-2e1bcf09afc5.wav",
+    "start": 0,
+    "end": 49.65,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "Découvrir un lieu par sa cuisine",
+    "topic": "Voyage et gastronomie",
+    "difficulty": "C1",
+    "transcript": "Oui, beaucoup. Pour moi, découvrir la gastronomie locale, c'est une des meilleures façons de comprendre la culture d'un endroit. Chaque plat [mot incertain] quelque chose de l'histoire, du climat et des traditions du pays. J'aime goûter des [mot incertain] que je ne trouve pas chez moi, même si parfois c'est un peu surprenant, que ce soit un plat de rue simple ou un repas typique préparé par des habitants. Je trouve que la cuisine locale permet de créer un vrai lien avec le lieu et les gens. En plus, c'est souvent à travers la nourriture qu'on garde les meilleurs [fin incertaine].",
+    "uncertainties": [
+      {
+        "text": "[mot incertain]",
+        "reason": "Les mots reconnus dans ces deux passages ne sont pas suffisamment fiables pour être imposés comme transcription exacte."
+      },
+      {
+        "text": "[fin incertaine]",
+        "reason": "La dernière formulation est peu fiable dans les sorties ASR ; elle ne sert pas aux questions."
+      }
+    ],
+    "reformulation": "La cuisine locale constitue, pour cette personne, une voie d’accès à la culture d’un endroit. Elle apprécie de goûter ce qui ne lui est pas familier, depuis la cuisine de rue jusqu’aux repas préparés par les habitants. La nourriture favorise ainsi un lien avec le lieu et les personnes rencontrées.",
+    "summary": "Goûter la cuisine locale permet de mieux comprendre un lieu et de se rapprocher de ses habitants.",
+    "expressions": [
+      {
+        "surface": "chez moi",
+        "expression": "chez moi",
+        "definition": "Selon le contexte, à la maison ou dans son milieu habituel. Ici, la personne compare la destination à son lieu de vie.",
+        "example": "On ne trouve pas ce plat-là chez moi."
+      },
+      {
+        "surface": "que ce soit",
+        "expression": "que ce soit… ou…",
+        "definition": "Introduire plusieurs possibilités qui soutiennent la même idée.",
+        "example": "J’aime marcher, que ce soit en ville ou en forêt."
+      },
+      {
+        "surface": "créer un vrai lien",
+        "expression": "créer un lien",
+        "definition": "Établir une relation ou une proximité. L’expression n’est pas spécifiquement québécoise.",
+        "example": "Cuisiner ensemble permet de créer un lien."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Qu’est-ce que la gastronomie permet de mieux comprendre, selon la personne ?",
+        "answer": "La culture d’un endroit."
+      },
+      {
+        "question": "Quels deux types de repas sont explicitement opposés comme exemples ?",
+        "answer": "Un plat de rue simple et un repas typique préparé par des habitants."
+      },
+      {
+        "question": "Quel effet la cuisine locale peut-elle avoir sur la relation au lieu et aux gens ?",
+        "answer": "Elle peut créer un lien réel avec le lieu et les personnes."
+      }
+    ]
+  },
+  {
+    "id": "qc-silencio-investissements",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_b2ab720b-2a32-494c-b28e-98236596e0d3.wav",
+    "start": 0,
+    "end": 30.5,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "Un horizon de plusieurs années",
+    "topic": "Rapport au temps et à l’argent",
+    "difficulty": "C1",
+    "transcript": "Normalement, je garde mes investissements le plus longtemps possible. Je suis un investisseur à long terme parce que je ne suis pas près de la retraite. Si je serais plus près de la retraite, je serais plus un trader, si on voudrait. Mais pour là, j'investis et j'attends au moins cinq ans avant de penser à sortir cet argent-là. C'est ma façon de voir les choses pour maintenant.",
+    "uncertainties": [],
+    "reformulation": "Cette personne privilégie actuellement des placements conservés pendant plusieurs années, puisqu’elle considère la retraite encore éloignée. Elle imagine qu’un horizon plus court pourrait modifier sa stratégie. Elle évoque un minimum de cinq ans avant d’envisager un retrait. Ce propos décrit une pratique personnelle, pas un conseil d’investissement.",
+    "summary": "La personne relie sa préférence actuelle pour le long terme au temps qui la sépare de la retraite.",
+    "expressions": [
+      {
+        "surface": "Si je serais",
+        "expression": "si je serais",
+        "definition": "Forme réellement conservée dans la transcription. En français standard, une hypothèse de ce type se formule avec si j’étais ; on ne corrige pas rétroactivement la voix.",
+        "example": "Reformulation standard : Si j’étais plus près de la retraite, je reverrais mon horizon."
+      },
+      {
+        "surface": "pour là",
+        "expression": "pour là",
+        "definition": "Dans cet usage familier, pour le moment ou actuellement.",
+        "example": "Pour là, on va garder la même organisation."
+      },
+      {
+        "surface": "cet argent-là",
+        "expression": "cet argent-là",
+        "definition": "Le démonstratif renforcé par là désigne précisément l’argent dont on vient de parler.",
+        "example": "Cet argent-là est réservé aux réparations."
+      }
+    ],
+    "questions": [
+      {
+        "question": "La personne se décrit-elle comme investissant à court ou à long terme ?",
+        "answer": "À long terme."
+      },
+      {
+        "question": "Quel événement futur influence son raisonnement ?",
+        "answer": "La retraite, qu’elle ne considère pas encore proche."
+      },
+      {
+        "question": "Quel délai minimal est mentionné avant d’envisager de retirer l’argent ?",
+        "answer": "Au moins cinq ans."
+      }
+    ]
+  },
+  {
+    "id": "qc-silencio-premiere-neige",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_84d586e4-7426-4f8b-9805-18b715f8ef70.wav",
+    "start": 0,
+    "end": 32.08,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "Une fenêtre sur la première neige",
+    "topic": "Météo et quartier",
+    "difficulty": "C1",
+    "transcript": "Ce que je vois à travers ma fenêtre, je vois les maisons qui sont à côté, les duplex qui sont à côté. Je vois les arbres, ils sont pleins de glace et de neige parce qu'il y a eu la première neige qui est tombée aujourd'hui. Il y a de la pluie verglaçante, les voitures, il y a de la neige sur le trottoir, il y a de la neige dans la rue, un peu de glace, un peu d'eau. C'est vraiment pas beau, c'est vraiment dégueulasse dehors.",
+    "uncertainties": [],
+    "reformulation": "Depuis sa fenêtre, la personne observe des maisons et des duplex voisins ainsi que des arbres couverts de neige et de glace. Une première chute de neige accompagnée de pluie verglaçante laisse un mélange d’eau, de glace et de neige dans la rue et sur le trottoir. La personne juge ces conditions très désagréables.",
+    "summary": "La première neige laisse un paysage de quartier glacé, humide et jugé peu agréable.",
+    "expressions": [
+      {
+        "surface": "les duplex",
+        "expression": "duplex",
+        "definition": "Au Québec, immeuble comprenant généralement deux logements indépendants. Le contexte ne décrit pas nécessairement un appartement sur deux étages.",
+        "example": "Il habite le logement du haut dans un duplex."
+      },
+      {
+        "surface": "pluie verglaçante",
+        "expression": "pluie verglaçante",
+        "definition": "Pluie qui gèle au contact de surfaces suffisamment froides et forme du verglas.",
+        "example": "La pluie verglaçante a rendu le trottoir glissant."
+      },
+      {
+        "surface": "dégueulasse dehors",
+        "expression": "c’est dégueulasse dehors",
+        "definition": "Jugement très familier sur un temps ou un état extérieur désagréable. Le registre est plus marqué que il fait mauvais.",
+        "example": "Avec toute cette gadoue, c’est dégueulasse dehors."
+      },
+      {
+        "surface": "les arbres, ils",
+        "expression": "les arbres, ils…",
+        "definition": "Reprise du sujet par un pronom, courante à l’oral ; il ne s’agit pas de deux groupes d’arbres.",
+        "example": "Les trottoirs, ils sont encore pleins de glace."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quels bâtiments la personne voit-elle près de chez elle ?",
+        "answer": "Des maisons et des duplex voisins, sans qu’une adresse soit donnée."
+      },
+      {
+        "question": "Qu’est-il tombé aujourd’hui selon la personne ?",
+        "answer": "La première neige ; la personne mentionne aussi de la pluie verglaçante."
+      },
+      {
+        "question": "Quel sentiment exprime-t-elle à propos de l’état extérieur ?",
+        "answer": "Un jugement nettement négatif : elle trouve l’extérieur très désagréable."
+      }
+    ]
+  },
+  {
+    "id": "qc-silencio-soupe-variete",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_ed4ff0cf-47d6-404b-aeb4-82291d87c1b1.wav",
+    "start": 0,
+    "end": 45.85,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "La soupe, un repas qui se transforme",
+    "topic": "Cuisine quotidienne",
+    "difficulty": "C1",
+    "transcript": "J'adore la soupe. La soupe, c'est le fun parce que tu peux tout le temps mettre des trucs différents. Tu peux prendre n'importe quel légume. Tu peux prendre des carottes, du chou-fleur, du chou, des oignons, des patates. Tu peux rajouter du riz, tu peux rajouter des pâtes. C'est vraiment versatile comme repas. Puis, tu sais, la soupe, ça comprend aussi les crèmes, les potages, les… toutes ces affaires-là. C'est comme toutes les différentes sortes de soupe, puis c'est vraiment le fun.",
+    "uncertainties": [],
+    "reformulation": "La personne apprécie la soupe pour sa variété. De nombreux légumes peuvent y entrer, ainsi que du riz ou des pâtes. Elle englobe aussi dans cette catégorie les préparations plus lisses, comme les crèmes et les potages, ce qui multiplie encore les possibilités.",
+    "summary": "La variété des ingrédients et des types de préparation rend la soupe particulièrement attrayante.",
+    "expressions": [
+      {
+        "surface": "c'est le fun",
+        "expression": "c’est le fun",
+        "definition": "Expression familière très courante au Québec : c’est agréable ou plaisant.",
+        "example": "C’est le fun de cuisiner avec ce qu’on a déjà."
+      },
+      {
+        "surface": "tout le temps",
+        "expression": "tout le temps",
+        "definition": "Toujours ou continuellement. Ici, cela exprime la possibilité répétée de varier.",
+        "example": "On trouve tout le temps une nouvelle combinaison."
+      },
+      {
+        "surface": "des patates",
+        "expression": "patates",
+        "definition": "Pommes de terre. Le mot est très courant dans la conversation au Québec et existe aussi ailleurs.",
+        "example": "J’ai ajouté des patates dans la soupe."
+      },
+      {
+        "surface": "toutes ces affaires-là",
+        "expression": "ces affaires-là",
+        "definition": "Ces choses ou ces éléments déjà évoqués. Affaires ne renvoie pas ici au commerce.",
+        "example": "Les légumes, les épices, toutes ces affaires-là vont dans la marmite."
+      },
+      {
+        "surface": "versatile",
+        "expression": "versatile",
+        "definition": "Employé ici au sens anglais de polyvalent ou adaptable. En français standard, versatile a traditionnellement un autre sens ; la reformulation garde le sens voulu.",
+        "example": "Formulation standard : C’est un repas très polyvalent."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Pourquoi la personne trouve-t-elle la soupe agréable ?",
+        "answer": "Parce qu’on peut varier constamment les ingrédients et les préparations."
+      },
+      {
+        "question": "Quels deux féculents peuvent être ajoutés, en plus des légumes ?",
+        "answer": "Du riz et des pâtes."
+      },
+      {
+        "question": "Quelles autres préparations sont incluses dans sa conception de la soupe ?",
+        "answer": "Les crèmes et les potages."
+      }
+    ]
+  },
+  {
+    "id": "qc-silencio-soupe-quotidien",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_ed4ff0cf-47d6-404b-aeb4-82291d87c1b1.wav",
+    "start": 46.05,
+    "end": 81.85,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "Manger de la soupe sans se répéter",
+    "topic": "Habitudes et improvisation en cuisine",
+    "difficulty": "C1",
+    "transcript": "Fait que tu manges tout le temps la même chose, mais c'est jamais la même chose. Fait que c'est parfait. Moi, je mange de la soupe à tous les jours. J'adore la soupe parce que c'est jamais pareil, c'est tout le temps différent. Je le fais avec les légumes que j'ai, puis c'est tout le temps bon. Suffit juste de savoir quelles épices mettre, puis… puis ça goûte différent. Tu peux mettre un bouillon de bœuf, un bouillon de poulet ou un bouillon de [mot incertain], n'importe lequel.",
+    "uncertainties": [
+      {
+        "text": "[mot incertain]",
+        "reason": "Le troisième type de bouillon n’est pas reconnu de façon fiable. La question ne demande que les deux premiers types clairement identifiés."
+      }
+    ],
+    "reformulation": "La personne mange de la soupe quotidiennement, mais ne s’en lasse pas parce qu’elle utilise différents légumes, épices et bouillons. Elle prépare son repas à partir des ingrédients disponibles. Les assaisonnements et le choix du bouillon modifient le goût malgré la répétition de cette catégorie de plat.",
+    "summary": "Un même type de repas peut rester varié grâce aux ingrédients disponibles et aux assaisonnements.",
+    "expressions": [
+      {
+        "surface": "Fait que",
+        "expression": "fait que",
+        "definition": "Connecteur oral québécois pouvant signifier donc ou alors. Selon l’usage, il sert aussi à poursuivre le discours sans conséquence logique forte.",
+        "example": "Il reste des légumes, fait que je vais faire une soupe."
+      },
+      {
+        "surface": "à tous les jours",
+        "expression": "à tous les jours",
+        "definition": "Chaque jour. La préposition à devant tous les jours est fréquente dans l’oral québécois ; la reformulation standard emploie tous les jours.",
+        "example": "J’en mange à tous les jours pendant l’hiver."
+      },
+      {
+        "surface": "ça goûte différent",
+        "expression": "ça goûte différent",
+        "definition": "Cela a un goût différent. L’emploi de goûter pour décrire la saveur d’un aliment est courant au Québec.",
+        "example": "Avec du cumin, ça goûte différent."
+      },
+      {
+        "surface": "Suffit juste",
+        "expression": "suffit juste de",
+        "definition": "Réduction orale de il suffit simplement de. Le sujet impersonnel il n’est pas exprimé.",
+        "example": "Suffit juste de réchauffer doucement."
+      }
+    ],
+    "questions": [
+      {
+        "question": "À quelle fréquence la personne dit-elle manger de la soupe ?",
+        "answer": "Tous les jours."
+      },
+      {
+        "question": "Pourquoi ne considère-t-elle pas cela comme toujours le même repas ?",
+        "answer": "Parce que les légumes, les épices et les bouillons peuvent changer, ce qui change le goût."
+      },
+      {
+        "question": "Quels sont les deux premiers types de bouillon clairement cités ?",
+        "answer": "Le bouillon de bœuf et le bouillon de poulet."
+      }
+    ]
+  },
+  {
+    "id": "qc-silencio-soupe-assaisonnement",
+    "sourceId": "silencio-global-french",
+    "sourceRecording": "data/audio_ed4ff0cf-47d6-404b-aeb4-82291d87c1b1.wav",
+    "start": 82.1,
+    "end": 129.45,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "source-and-local-asr-compared",
+    "title": "Une nouvelle saveur avec quelques ingrédients",
+    "topic": "Saveurs et cuisine simple",
+    "difficulty": "C1",
+    "transcript": "Tu peux mettre du paprika, de l'ail, de la [mot incertain] d'oignon, du sel, du rehausseur de saveurs. J'aime beaucoup le cumin puis le [mot incertain] aussi dans la soupe, c'est tout le temps très bon. Tu peux mettre de la soupe de tomates, des tomates broyées ou des tomates en dés. Ça donne tout le temps un petit goût de plus. Donc bref, la soupe, ça peut être très simple, juste un ingrédient puis quelques épices, ou plusieurs épices, plusieurs ingrédients. C'est toujours bon, pis c'est tout le temps une nouvelle surprise à chaque fois que tu fais une nouvelle saveur, pis moi j'aime vraiment ça.",
+    "uncertainties": [
+      {
+        "text": "[mot incertain]",
+        "reason": "La forme d’oignon et le nom de la seconde épice après cumin divergent entre les transcriptions. Aucune identification n’est inventée et aucune question ne demande ces mots."
+      }
+    ],
+    "reformulation": "Quelques assaisonnements suffisent à donner un goût nouveau à une soupe. La personne cite notamment le paprika, l’ail, le sel et le cumin. Les tomates, sous différentes formes, offrent une autre variation. Qu’elle soit très simple ou composée de nombreux ingrédients, une soupe peut ainsi devenir une nouvelle expérience de goût.",
+    "summary": "La soupe offre une grande liberté d’assaisonnement, avec des recettes simples comme avec des préparations plus variées.",
+    "expressions": [
+      {
+        "surface": "un petit goût de plus",
+        "expression": "un petit goût de plus",
+        "definition": "Une nuance supplémentaire de saveur. Petit rend la formulation moins absolue et plus conversationnelle.",
+        "example": "Les tomates donnent un petit goût de plus au bouillon."
+      },
+      {
+        "surface": "Donc bref",
+        "expression": "donc bref",
+        "definition": "Formule orale annonçant une synthèse après plusieurs exemples.",
+        "example": "Donc bref, on peut improviser avec les ingrédients disponibles."
+      },
+      {
+        "surface": "pis",
+        "expression": "pis",
+        "definition": "Graphie familière d’une réalisation réduite de puis, très fréquente au Québec. Ici, le connecteur ajoute une idée.",
+        "example": "J’ai mis des légumes, pis j’ai ajouté des épices."
+      },
+      {
+        "surface": "la soupe, ça",
+        "expression": "la soupe, ça…",
+        "definition": "Le thème est placé en tête, puis repris par ça. Cette structure est fréquente dans le français conversationnel.",
+        "example": "La soupe, ça se prépare facilement en grande quantité."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Citez deux assaisonnements clairement reconnaissables dans l’extrait.",
+        "answer": "Par exemple le paprika, l’ail, le sel ou le cumin. Les mots incertains ne sont pas exigés."
+      },
+      {
+        "question": "Quelles formes de tomates sont mentionnées ?",
+        "answer": "La soupe de tomates, les tomates broyées et les tomates en dés."
+      },
+      {
+        "question": "Faut-il nécessairement beaucoup d’ingrédients pour préparer une bonne soupe, selon la personne ?",
+        "answer": "Non. Une préparation simple avec un ingrédient et quelques épices peut aussi convenir."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-rester-engage",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 168.3,
+    "end": 200.6,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional interview: question and response",
+    "title": "Rester engagé malgré la distance",
+    "topic": "Motivation et formation à distance",
+    "difficulty": "C1",
+    "transcript": "Puis depuis ton entrée en poste, quels éléments semblent être les plus préoccupants pour les gens du milieu ? Clairement, dans les éléments qui reviennent le plus souvent, il y a la rétention des élèves. Les enseignants et les différents intervenants des centres sont vraiment concernés par le taux d'absentéisme qui augmente et l'engagement des élèves qui devient de plus en plus fragile. La distance physique créée par l'enseignement en ligne a vraiment beaucoup affecté certains élèves. Le souci d'aider les étudiants à demeurer investis dans leur projet de formation est vraiment présent et on nous questionne souvent sur les stratégies gagnantes pour favoriser l'engagement des élèves.",
+    "uncertainties": [],
+    "reformulation": "L’animateur demande quelles difficultés préoccupent le milieu. L’intervenante répond que le maintien des élèves en formation et la hausse des absences occupent une place importante. Elle relie la fragilisation de l’engagement à la distance physique introduite par l’enseignement en ligne. Les équipes cherchent donc des moyens de soutenir la continuité des projets d’études.",
+    "summary": "La distance et les absences rendent plus difficile le maintien de l’engagement dans les études.",
+    "expressions": [
+      {
+        "surface": "les gens du milieu",
+        "expression": "les gens du milieu",
+        "definition": "Les personnes du secteur ou de la communauté professionnelle dont il est question, et non des personnes situées au centre d’un lieu.",
+        "example": "Les gens du milieu souhaitent échanger sur leurs pratiques."
+      },
+      {
+        "surface": "demeurer investis",
+        "expression": "demeurer investi dans",
+        "definition": "Continuer à consacrer de l’attention et des efforts à quelque chose. Ici, investi ne renvoie pas à l’argent.",
+        "example": "Elle veut demeurer investie dans son projet malgré les obstacles."
+      },
+      {
+        "surface": "stratégies gagnantes",
+        "expression": "stratégies gagnantes",
+        "definition": "Moyens considérés comme efficaces dans une situation donnée. L’expression ne garantit pas un succès universel.",
+        "example": "L’équipe partage des stratégies gagnantes pour accueillir les nouveaux."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quels deux problèmes liés à la présence et à la continuité des études sont nommés ?",
+        "answer": "La rétention des élèves et l’augmentation du taux d’absentéisme."
+      },
+      {
+        "question": "Quel aspect de l’enseignement en ligne a affecté certains élèves ?",
+        "answer": "La distance physique qu’il a créée."
+      },
+      {
+        "question": "Que cherchent les personnes qui interrogent l’intervenante ?",
+        "answer": "Des stratégies efficaces pour favoriser l’engagement et aider les étudiants à rester investis dans leur formation."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-trois-leviers",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 201.7,
+    "end": 254.7,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional interview: question and response",
+    "title": "Ce que ça prend pour s’investir",
+    "topic": "Motivation et autonomie",
+    "difficulty": "C2",
+    "transcript": "Mais concrètement, qu'est-ce que ça prend pour qu'un élève soit engagé et motivé ? En fait, les recherches de Roland Viau sont super claires à ce sujet-là. Pour s'investir et être motivé, il y a trois leviers qu'il faut considérer. Premièrement, il faut que l'élève adulte sache à quoi sert l'activité ou l'apprentissage qu'on lui propose. À ce moment-là, il peut voir les avantages qu'il retire en s'engageant. C'est ce qu'on appelle la perception de la valeur. Ensuite, [enchaînement incertain] l'engagement de l'apprenant soit plus important quand les enseignants lui donnent l'occasion de prendre des décisions, d'avoir un certain contrôle sur son processus d'apprentissage. Ça, c'est le concept de sentiment de contrôle. Finalement, la perception que l'adulte a de sa compétence influence son engagement cognitif et sa persévérance dans l'apprentissage. L'élève qui surévalue ses capacités réussit mieux au final qu'un élève du même calibre qui se sous-évalue. Avoir un sentiment d'efficacité personnelle positive, c'est donc un levier très important.",
+    "uncertainties": [
+      {
+        "text": "[enchaînement incertain]",
+        "reason": "Les deux modèles ne restituent pas de manière suffisamment cohérente l’amorce de cette proposition. Le passage reste marqué plutôt que réécrit comme une phrase certaine."
+      }
+    ],
+    "reformulation": "L’intervenante distingue trois dimensions de la motivation : percevoir l’utilité d’une activité, disposer d’une part de décision et se sentir capable de réussir. Elle insiste enfin sur l’influence de l’image que l’adulte a de sa propre compétence. Ces éléments sont présentés comme des leviers pour soutenir l’engagement et la persévérance.",
+    "summary": "Le sens de l’activité, le contrôle sur les décisions et le sentiment de compétence sont les trois leviers exposés.",
+    "expressions": [
+      {
+        "surface": "qu'est-ce que ça prend",
+        "expression": "qu’est-ce que ça prend pour…",
+        "definition": "Tournure particulièrement courante au Québec : que faut-il pour… ou quelles conditions sont nécessaires pour… ?",
+        "example": "Qu’est-ce que ça prend pour que l’équipe avance ensemble ?"
+      },
+      {
+        "surface": "super claires",
+        "expression": "super clair",
+        "definition": "Très clair. Super sert d’intensif familier ; il n’ajoute pas une démonstration scientifique à lui seul.",
+        "example": "Son explication était super claire."
+      },
+      {
+        "surface": "à ce sujet-là",
+        "expression": "à ce sujet-là",
+        "definition": "À propos du point précis que l’on vient d’évoquer. Le là renforce le repérage dans le discours.",
+        "example": "J’aimerais ajouter une nuance à ce sujet-là."
+      },
+      {
+        "surface": "du même calibre",
+        "expression": "du même calibre",
+        "definition": "D’un niveau comparable. L’expression compare ici les capacités, et non la taille physique.",
+        "example": "Deux candidats du même calibre peuvent avoir des degrés de confiance différents."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quel premier levier concerne l’utilité de l’activité ?",
+        "answer": "La perception de sa valeur : savoir à quoi elle sert et quels avantages elle apporte."
+      },
+      {
+        "question": "À quoi renvoie le sentiment de contrôle dans l’extrait ?",
+        "answer": "À la possibilité de prendre des décisions et d’avoir une part de contrôle sur son apprentissage."
+      },
+      {
+        "question": "Quel troisième levier est développé à la fin ?",
+        "answer": "La perception de sa compétence, ou le sentiment d’efficacité personnelle."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-liens-quotidien",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 255.3,
+    "end": 304.85,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional interview: question and response",
+    "title": "Relier un apprentissage à la vie courante",
+    "topic": "Intérêt personnel et utilité",
+    "difficulty": "C1",
+    "transcript": "D'accord, mais quand on sait tout ça, on fait quoi concrètement ? En fait, il faut utiliser les ressources, les sources de motivation comme levier pour l'engagement dans les apprentissages. Ça peut vouloir dire plusieurs choses comme, par exemple, montrer aux élèves la pertinence des activités réalisées en classe. On peut le faire en faisant des liens avec leurs intérêts personnels. Pour ça, bien évidemment, il faut minimement connaître ses élèves. Le lien maître-élève, c'est un élément hyper puissant quand on parle d'engagement. Accorder régulièrement des moments privilégiés à chacun de ses étudiants, c'est primordial. Et en plus des liens avec leurs intérêts personnels, il y a des liens à faire avec les situations de la vie courante. Savoir que le produit croisé, c'est exactement ce que tu vas utiliser à l'épicerie pour trouver le meilleur prix, ça supporte l'intérêt et la motivation de l'élève. Apprendre pour faire un examen, ça fait des apprentissages beaucoup moins durables que quand on apprend pour utiliser concrètement ce qu'on va développer comme compétence.",
+    "uncertainties": [],
+    "reformulation": "Pour rendre l’apprentissage motivant, l’intervenante propose de le relier aux intérêts de la personne et à des situations concrètes. Cela exige de connaître les élèves et de leur accorder du temps. Elle donne l’exemple d’un calcul utilisé pour comparer des prix à l’épicerie et oppose cette utilité réelle à la seule préparation d’un examen.",
+    "summary": "Des liens personnels et des applications concrètes peuvent donner davantage de sens aux apprentissages.",
+    "expressions": [
+      {
+        "surface": "il faut minimement",
+        "expression": "minimement",
+        "definition": "Au minimum ou à tout le moins. Cet adverbe est fréquent dans l’usage québécois.",
+        "example": "Pour l’aider, il faut minimement comprendre sa demande."
+      },
+      {
+        "surface": "hyper puissant",
+        "expression": "hyper puissant",
+        "definition": "Très efficace ou très influent dans ce contexte. Hyper est un intensif familier.",
+        "example": "Un exemple bien choisi peut être hyper puissant pour expliquer une idée."
+      },
+      {
+        "surface": "ça supporte l'intérêt",
+        "expression": "supporter l’intérêt",
+        "definition": "Employé ici au sens de soutenir ou favoriser l’intérêt. Le sens ne correspond pas à tolérer quelque chose de pénible.",
+        "example": "Formulation standard : Ce lien avec le quotidien soutient l’intérêt de l’élève."
+      },
+      {
+        "surface": "à l'épicerie",
+        "expression": "à l’épicerie",
+        "definition": "Au Québec, l’épicerie peut désigner le magasin d’alimentation, y compris un supermarché.",
+        "example": "Je compare les prix des formats à l’épicerie."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quels deux types de liens peuvent donner du sens aux activités ?",
+        "answer": "Des liens avec les intérêts personnels et avec les situations de la vie courante."
+      },
+      {
+        "question": "Quel exemple concret de calcul est donné ?",
+        "answer": "Utiliser le produit croisé à l’épicerie pour trouver le meilleur prix."
+      },
+      {
+        "question": "Quelle opposition est faite à la fin ?",
+        "answer": "Apprendre seulement pour un examen est opposé à apprendre pour utiliser une compétence concrètement ; l’intervenante présente la seconde option comme plus durable."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-role-effort",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 306.05,
+    "end": 346.3,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional interview: extended response",
+    "title": "Pourquoi dire que c’est facile peut nuire",
+    "topic": "Effort et confiance",
+    "difficulty": "C1",
+    "transcript": "On doit aussi beaucoup miser sur le rôle de l'effort. Les élèves sont portés à croire que l'intelligence a plus de valeur que l'effort. Tu vois, un élève est généralement perçu comme intelligent par ses pairs parce qu'il réussit en faisant peu d'efforts. C'est donc super important de rappeler aux élèves le rôle essentiel de l'effort et de leur montrer qu'apprendre, c'est exigeant. Il faut aussi éviter de leur présenter des activités comme étant faciles à réaliser parce que quand l'élève échoue, il a vraiment le sentiment d'être convaincu qu'il est incompétent. Comment on peut se percevoir comme étant intelligent et compétent quand on ne réussit même pas quelque chose de très facile ? [Amorce incertaine] vaut présenter des défis réalisables dans la zone proximale de développement, puis plutôt parler aux élèves d'efforts qu'ils vont devoir fournir.",
+    "uncertainties": [
+      {
+        "text": "[Amorce incertaine]",
+        "reason": "L’amorce avant vaut est reconnue différemment ; elle n’est pas complétée par supposition."
+      }
+    ],
+    "reformulation": "L’intervenante souhaite valoriser l’effort au lieu d’associer l’intelligence à une réussite sans difficulté. Qualifier une tâche de très facile peut fragiliser un élève qui échoue, car il risque d’y voir une preuve d’incompétence. Elle recommande plutôt des défis accessibles accompagnés d’une explication de l’effort nécessaire.",
+    "summary": "Présenter une tâche comme facile peut transformer un échec en jugement sur soi ; mieux vaut rendre l’effort normal et le défi accessible.",
+    "expressions": [
+      {
+        "surface": "miser sur",
+        "expression": "miser sur",
+        "definition": "Accorder une importance particulière à un moyen ou compter sur lui pour obtenir un effet. Aucun jeu d’argent n’est en cause ici.",
+        "example": "L’équipe mise sur des échanges réguliers pour mieux travailler."
+      },
+      {
+        "surface": "sont portés à croire",
+        "expression": "être porté à croire",
+        "definition": "Avoir tendance à penser quelque chose, sans que cette idée soit forcément juste.",
+        "example": "On est portés à croire que les autres trouvent tout plus facile."
+      },
+      {
+        "surface": "Tu vois",
+        "expression": "tu vois",
+        "definition": "Marqueur conversationnel qui attire l’attention ou vérifie implicitement que l’autre suit le raisonnement.",
+        "example": "Tu vois, le problème vient surtout des attentes."
+      },
+      {
+        "surface": "super important",
+        "expression": "super important",
+        "definition": "Très important, dans un registre oral moins formel.",
+        "example": "C’est super important de savoir qu’on peut demander de l’aide."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quelle association entre intelligence et effort est critiquée ?",
+        "answer": "L’idée qu’une personne serait surtout intelligente parce qu’elle réussit en faisant peu d’efforts."
+      },
+      {
+        "question": "Quel risque apparaît si une activité annoncée comme très facile n’est pas réussie ?",
+        "answer": "L’élève peut se sentir incompétent et interpréter l’échec comme un jugement sur ses capacités."
+      },
+      {
+        "question": "Quelle manière de présenter le travail est privilégiée ?",
+        "answer": "Proposer des défis réalisables et expliquer l’effort qu’ils demandent."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-petits-choix",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 347.3,
+    "end": 406.3,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional interview: extended response",
+    "title": "De petits choix pour retrouver du contrôle",
+    "topic": "Autonomie et méthodes d’apprentissage",
+    "difficulty": "C2",
+    "transcript": "Aider les élèves à utiliser des stratégies d'apprentissage, puis à les gérer aussi, c'est important. Il faut réfléchir tout haut en modélisant les stratégies qu'on utilise. Il faut privilégier l'enseignement explicite pour permettre à tous de voir ce qui se passe dans la tête du prof et réaliser que derrière la bonne réponse, il y a tout un processus. Il faut aussi offrir des choix aux étudiants pour leur donner un sentiment de contrôle. Les laisser choisir, ça peut vouloir dire de travailler seul ou en [mot incertain], de les laisser choisir dans quel ordre ils veulent réaliser les tâches qui sont demandées. Ça peut aussi vouloir dire de proposer trois choix d'activités dans une banque de cinq. Il y a plein de petits choix qui peuvent leur être donnés qui ne sont pas nécessairement perçus comme ayant des impacts majeurs à long terme. Les cahiers d'apprentissage n'offrent pas véritablement de choix. C'est donc l'enseignant qui doit apporter toutes ces nuances-là. Par exemple, dans le cas des tâches répétitives, l'élève pourrait avoir le choix de faire deux numéros sur la page si l'apprentissage se développe bien. Le cahier, c'est un outil [mot incertain]. Ce n'est pas la dernière page qui est une destination. On n'est pas obligé de tout faire.",
+    "uncertainties": [
+      {
+        "text": "[mot incertain]",
+        "reason": "Le format de travail après seul et le mot suivant outil ne sont pas assez fiables dans les deux transcriptions pour être imposés. Ils ne sont pas demandés dans les questions."
+      }
+    ],
+    "reformulation": "L’intervenante propose de montrer les raisonnements à voix haute et de laisser aux étudiants des choix limités mais réels : l’ordre des tâches, une sélection d’activités ou le nombre d’exercices nécessaires. Elle distingue le développement d’une compétence du simple fait de remplir tout un cahier. Ces ajustements visent à renforcer l’autonomie et le sentiment de contrôle.",
+    "summary": "Rendre les stratégies visibles et proposer des choix adaptés peut compter davantage que terminer mécaniquement chaque page d’un cahier.",
+    "expressions": [
+      {
+        "surface": "réfléchir tout haut",
+        "expression": "réfléchir tout haut",
+        "definition": "Exprimer oralement les étapes de son raisonnement pour les rendre accessibles aux autres.",
+        "example": "Je vais réfléchir tout haut pour montrer comment je choisis."
+      },
+      {
+        "surface": "la tête du prof",
+        "expression": "le prof",
+        "definition": "Abréviation courante de professeur ou professeure, de registre oral. L’expression évoque ici le raisonnement de l’enseignant.",
+        "example": "Le prof explique pourquoi il a changé de méthode."
+      },
+      {
+        "surface": "Il y a plein de petits choix",
+        "expression": "plein de",
+        "definition": "Beaucoup de, dans une formulation courante à l’oral.",
+        "example": "Il y a plein de petites façons d’adapter l’activité."
+      },
+      {
+        "surface": "deux numéros",
+        "expression": "faire des numéros",
+        "definition": "Dans le contexte scolaire québécois, faire des exercices numérotés. Il ne s’agit pas de composer des numéros de téléphone.",
+        "example": "Faites les deux premiers numéros pour vérifier votre compréhension."
+      },
+      {
+        "surface": "toutes ces nuances-là",
+        "expression": "ces nuances-là",
+        "definition": "Ces ajustements ou distinctions précis, repris avec le marqueur là.",
+        "example": "Ces nuances-là changent la manière dont l’activité est vécue."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Pourquoi réfléchir tout haut devant les élèves ?",
+        "answer": "Pour rendre visibles les stratégies et le processus qui mènent à une réponse."
+      },
+      {
+        "question": "Donnez deux exemples de choix explicitement proposés.",
+        "answer": "Choisir l’ordre des tâches, trois activités dans une banque de cinq, ou faire seulement deux exercices sur une page lorsque l’apprentissage se développe bien."
+      },
+      {
+        "question": "Pourquoi n’est-il pas forcément nécessaire de terminer chaque exercice du cahier ?",
+        "answer": "Parce que le cahier est un outil : l’objectif est de développer l’apprentissage, pas d’atteindre mécaniquement sa dernière page."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-retroaction",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 407.6,
+    "end": 438.7,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional interview: extended response",
+    "title": "Reconnaître les bons coups",
+    "topic": "Retour constructif et appartenance",
+    "difficulty": "C1",
+    "transcript": "Finalement, la rétroaction, c'est aussi très important. Il faut éviter les compliments poison. Il faut célébrer les bons coups, nommer ce qui a été réussi dans une tâche plutôt que de s'attarder à la note quand elle est moins bonne. Féliciter, encourager et surtout donner la chance de se reprendre et de s'améliorer. Puis en plus de féliciter les élèves individuellement, il faut aussi penser à parler plus inclusivement, valoriser les efforts de son groupe, les remercier de leur participation. Ces attentions-là, ça crée un sentiment d'appartenance et c'est très riche de développer la fierté de faire partie d'un groupe ou d'un centre.",
+    "uncertainties": [],
+    "reformulation": "Un retour utile souligne précisément les réussites et offre la possibilité de recommencer pour progresser. L’intervenante conseille de ne pas se limiter à une note décevante. Elle ajoute une dimension collective : reconnaître la participation et les efforts du groupe peut favoriser un sentiment d’appartenance et de fierté.",
+    "summary": "Une rétroaction précise et encourageante soutient à la fois la progression individuelle et l’appartenance au groupe.",
+    "expressions": [
+      {
+        "surface": "la rétroaction",
+        "expression": "rétroaction",
+        "definition": "Retour donné à une personne sur son travail ou son action ; terme courant en contexte professionnel et scolaire québécois.",
+        "example": "Une rétroaction précise m’aide à savoir quoi améliorer."
+      },
+      {
+        "surface": "les bons coups",
+        "expression": "les bons coups",
+        "definition": "Les réussites, bonnes initiatives ou actions qui ont bien fonctionné. Le mot coups n’évoque pas ici de violence.",
+        "example": "À la réunion, on partage aussi les bons coups de la semaine."
+      },
+      {
+        "surface": "se reprendre",
+        "expression": "se reprendre",
+        "definition": "Faire une nouvelle tentative après une difficulté ou une erreur.",
+        "example": "J’ai raté cette explication, mais je vais me reprendre."
+      },
+      {
+        "surface": "Ces attentions-là",
+        "expression": "ces attentions-là",
+        "definition": "Ces gestes de considération dont on vient de parler. Le démonstratif reprend ici les remerciements et encouragements.",
+        "example": "Ces attentions-là nous donnent envie de participer."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Que recommande l’intervenante de nommer au lieu de se limiter à une mauvaise note ?",
+        "answer": "Ce qui a été réussi dans la tâche, les bons coups et les efforts."
+      },
+      {
+        "question": "Quelle possibilité devrait accompagner les encouragements ?",
+        "answer": "La possibilité de se reprendre et de s’améliorer."
+      },
+      {
+        "question": "Quel effet collectif les remerciements et la valorisation des efforts peuvent-ils produire ?",
+        "answer": "Un sentiment d’appartenance et la fierté de faire partie du groupe ou du centre."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-distance-plate",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 497.2,
+    "end": 538.6,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional round-table: question and response",
+    "title": "Si c’est plus plate, on n’est pas gagnant",
+    "topic": "Attention et échanges à distance",
+    "difficulty": "C1",
+    "transcript": "Hé, allô ! Alors, dans un premier temps, j'aimerais vous laisser la parole et vous demander, selon vous, pourquoi est-ce important de dynamiser l'apprentissage ? Robin, veux-tu prendre la parole ? Oui, tout à fait. À ta question, pourquoi dynamiser l'apprentissage en enseignement à distance ? C'est parce que, selon moi, l'enseignement à distance demande plus d'initiative de la part de l'apprenant, plus de motivation, plus de rigueur. Et puis, si c'est plus plate à distance qu'en personne, on n'est pas gagnant. Sauf qu'à distance, on a plus de moyens, plus de ressources pour dynamiser et puis rendre nos cours intéressants. Bref, soutenir l'engagement en enseignement à distance, c'est certainement une tâche plus grande. [Brève hésitation incertaine] difficile, oui, mais on a beaucoup plus de moyens.",
+    "uncertainties": [
+      {
+        "text": "[Brève hésitation incertaine]",
+        "reason": "Une courte transition avant difficile est reconnue différemment. Elle n’est pas remplacée par une formulation supposée."
+      }
+    ],
+    "reformulation": "L’animateur demande comment rendre l’apprentissage stimulant. Un participant répond que la distance exige davantage d’initiative, de motivation et de rigueur chez l’apprenant. Une expérience plus ennuyeuse que la présence n’apporterait aucun avantage. Il souligne néanmoins que le numérique offre aussi davantage de ressources pour rendre les cours intéressants.",
+    "summary": "L’apprentissage à distance demande un effort particulier d’engagement, mais dispose aussi de ressources à exploiter.",
+    "expressions": [
+      {
+        "surface": "plus plate",
+        "expression": "c’est plate",
+        "definition": "Au Québec, c’est ennuyeux, décevant ou peu intéressant selon le contexte. Ici, plate ne décrit pas une surface sans relief.",
+        "example": "Une rencontre où personne ne peut participer, c’est plate."
+      },
+      {
+        "surface": "on n'est pas gagnant",
+        "expression": "ne pas être gagnant",
+        "definition": "Ne pas tirer d’avantage d’une situation. Le propos ne décrit pas nécessairement une compétition.",
+        "example": "Si l’outil ajoute du travail sans aider, on n’est pas gagnant."
+      },
+      {
+        "surface": "Sauf qu'à distance",
+        "expression": "sauf que",
+        "definition": "Connecteur oral qui introduit une réserve ou un contraste avec ce qui précède.",
+        "example": "L’idée est bonne, sauf que le temps nous manque."
+      },
+      {
+        "surface": "laisser la parole",
+        "expression": "laisser la parole à",
+        "definition": "Inviter quelqu’un à intervenir et lui donner l’espace pour répondre.",
+        "example": "Je vais laisser la parole à ma collègue."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quelles qualités supplémentaires la distance demande-t-elle à l’apprenant ?",
+        "answer": "De l’initiative, de la motivation et de la rigueur."
+      },
+      {
+        "question": "Que signifie plus plate dans le raisonnement du participant ?",
+        "answer": "Plus ennuyeux ou moins intéressant que l’apprentissage en personne."
+      },
+      {
+        "question": "Quel avantage de la distance nuance les difficultés mentionnées ?",
+        "answer": "La disponibilité de davantage de moyens et de ressources pour rendre les cours intéressants."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-presence-nonverbale",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 538.65,
+    "end": 572.5,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional round-table: response and next question",
+    "title": "Ce que la présence physique apporte",
+    "topic": "Communication et langage non verbal",
+    "difficulty": "C1",
+    "transcript": "Un autre point qu'on pourrait aborder, là : pourquoi dynamiser l'apprentissage en enseignement à distance ? Bien, c'est parce que la présence physique permet d'animer une classe par des éléments non verbaux, des déplacements, des mouvements, des regards, toutes sortes d'interventions qui vont meubler l'activité d'apprentissage. C'est des choses qui peuvent être manquantes en visioconférence. Donc, c'est important de pallier à ce manque-là par d'autres ressources qui vont nous permettre de rendre notre enseignement plus dynamique et d'impliquer les élèves. Super intéressant. Annick, à ton avis, pourquoi est-ce que c'est important de dynamiser l'apprentissage ?",
+    "uncertainties": [],
+    "reformulation": "En présence, les mouvements, les regards et les déplacements contribuent à l’animation d’un groupe. Certains de ces moyens deviennent moins disponibles en visioconférence. Le participant propose donc de mobiliser d’autres ressources pour maintenir l’attention et la participation. L’animateur invite ensuite une autre personne à compléter la réflexion.",
+    "summary": "La visioconférence peut réduire certains moyens non verbaux de communication ; il faut alors trouver d’autres façons d’impliquer le groupe.",
+    "expressions": [
+      {
+        "surface": "meubler l'activité",
+        "expression": "meubler une activité",
+        "definition": "Donner du contenu, du rythme ou de la présence à un moment. Le verbe est métaphorique : aucun meuble n’est installé.",
+        "example": "De courts échanges peuvent meubler utilement un temps d’attente."
+      },
+      {
+        "surface": "pallier à ce manque-là",
+        "expression": "pallier à ce manque-là",
+        "definition": "Forme orale conservée dans l’enregistrement : compenser ce manque. La construction standard est pallier ce manque, sans à.",
+        "example": "Reformulation standard : Nous cherchons à pallier ce manque de contact."
+      },
+      {
+        "surface": "à ton avis",
+        "expression": "à ton avis",
+        "definition": "Formule qui sollicite le point de vue personnel de l’interlocuteur.",
+        "example": "À ton avis, quelle solution serait la plus simple ?"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quels moyens de communication autres que les mots sont cités ?",
+        "answer": "Les déplacements, les mouvements et les regards, entre autres éléments non verbaux."
+      },
+      {
+        "question": "Pourquoi faut-il chercher d’autres ressources en visioconférence ?",
+        "answer": "Parce que certains moyens liés à la présence physique peuvent y manquer."
+      },
+      {
+        "question": "Comment l’extrait se termine-t-il sur le plan de l’échange ?",
+        "answer": "L’animateur donne la parole à Annick et lui demande son avis sur l’importance de dynamiser l’apprentissage."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-socialisation",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 572.6,
+    "end": 613.2,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional round-table: extended response",
+    "title": "Quand la classe devient un lieu de lien social",
+    "topic": "Relations et appartenance",
+    "difficulty": "C1",
+    "transcript": "Robin nous a parlé de ce qui se passe en formation à distance, mais aussi de tout ce qui se passe dans les centres. Présentement, on n'a pas l'occasion de faire beaucoup d'activités parascolaires. En fait, c'est le seul lieu un peu de socialisation que les élèves ont, c'est à l'intérieur des groupes-classes. Il y a encore ce sentiment d'appartenance à leur milieu. Je trouve que d'avoir des cours qui sont dynamiques et qui les engagent dans leurs apprentissages, c'est déjà un petit plus, considérant qu'ils manquent quand même une bonne partie de tout ce qui était social avant et qui les attirait à l'école. Tout ce qui était en dehors de la classe ou des activités spéciales, comme il y en a moins, disons que c'est un bon moment pour essayer d'être plus dynamique en classe.",
+    "uncertainties": [],
+    "reformulation": "La personne rappelle que les activités extérieures aux cours sont moins nombreuses dans la situation décrite. Le groupe-classe prend donc une place importante comme espace de socialisation et d’appartenance. Des cours vivants ne remplacent pas toute la vie sociale perdue, mais peuvent apporter un soutien supplémentaire.",
+    "summary": "Quand les activités parascolaires diminuent, la qualité des échanges en classe contribue davantage au lien social.",
+    "expressions": [
+      {
+        "surface": "Présentement",
+        "expression": "présentement",
+        "definition": "Actuellement, au moment dont on parle. L’adverbe est courant dans l’usage québécois.",
+        "example": "Présentement, on se rencontre surtout en ligne."
+      },
+      {
+        "surface": "un petit plus",
+        "expression": "un petit plus",
+        "definition": "Un avantage ou un apport supplémentaire, sans prétendre résoudre entièrement le problème.",
+        "example": "Une occasion de jaser ensemble, c’est un petit plus."
+      },
+      {
+        "surface": "quand même",
+        "expression": "quand même",
+        "definition": "Marqueur qui souligne ici l’importance d’un fait malgré d’autres éléments du raisonnement.",
+        "example": "L’activité est courte, mais elle apporte quand même un contact utile."
+      },
+      {
+        "surface": "disons que",
+        "expression": "disons que",
+        "definition": "Formule qui présente une appréciation en l’atténuant ou en cherchant une manière de la formuler.",
+        "example": "Disons que le moment serait bien choisi pour en parler."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quel type d’activités est moins disponible dans la situation décrite ?",
+        "answer": "Les activités parascolaires et les activités sociales en dehors des cours."
+      },
+      {
+        "question": "Quel lieu garde alors une importance particulière pour la socialisation ?",
+        "answer": "Le groupe-classe, à l’intérieur des cours."
+      },
+      {
+        "question": "Les cours dynamiques sont-ils présentés comme une solution totale ou comme un apport supplémentaire ?",
+        "answer": "Comme un apport supplémentaire, un petit plus dans une situation où une partie de la vie sociale manque."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-dans-le-fond",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 614.7,
+    "end": 650.15,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional round-table: invitation and response",
+    "title": "Dans le fond, trois effets attendus",
+    "topic": "Motivation et réussite",
+    "difficulty": "C1",
+    "transcript": "Super intéressant. Toby, je te donnerai la parole. Oui, bien dans le fond, moi, ça rejoint ce que nos collègues ont dit. Je vois trois choses qui sont très importantes. Dans le fond, au niveau de dynamiser l'apprentissage, pourquoi c'est important ? C'est parce que ça va augmenter, en tout cas, ça va favoriser la motivation. Ensuite de ça, au niveau de l'engagement, c'est le même principe aussi. Donc, si on dynamise nos situations d'apprentissage, ça va augmenter ou ça va favoriser l'engagement chez nos élèves. Et par-dessus tout, ça va probablement favoriser la réussite de nos élèves. Super intéressant, effectivement.",
+    "uncertainties": [],
+    "reformulation": "Le participant se reconnaît dans les idées déjà exprimées. Il retient trois effets possibles d’un apprentissage plus vivant : soutenir la motivation, renforcer l’engagement et, à terme, favoriser la réussite. Sa formulation est progressive et nuancée, notamment lorsqu’il parle d’un effet probable sur la réussite.",
+    "summary": "La motivation et l’engagement sont présentés comme des voies possibles vers une meilleure réussite.",
+    "expressions": [
+      {
+        "surface": "dans le fond",
+        "expression": "dans le fond",
+        "definition": "Au fond, essentiellement. Dans la conversation, cette formule peut aussi servir à organiser la prise de parole.",
+        "example": "Dans le fond, on veut surtout que chacun puisse participer."
+      },
+      {
+        "surface": "ça rejoint",
+        "expression": "ça rejoint ce que…",
+        "definition": "Cela va dans le même sens qu’une idée déjà exprimée ou y fait écho.",
+        "example": "Ça rejoint ce que tu disais sur la confiance."
+      },
+      {
+        "surface": "Ensuite de ça",
+        "expression": "ensuite de ça",
+        "definition": "Après cela ou en deuxième lieu, dans une formulation orale courante au Québec.",
+        "example": "On va clarifier le problème ; ensuite de ça, on choisira une solution."
+      },
+      {
+        "surface": "par-dessus tout",
+        "expression": "par-dessus tout",
+        "definition": "Surtout, au-delà des autres éléments énumérés.",
+        "example": "Par-dessus tout, il faut garder le dialogue ouvert."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Le participant s’oppose-t-il aux interventions précédentes ?",
+        "answer": "Non. Il dit que son point de vue rejoint celui des collègues."
+      },
+      {
+        "question": "Quels trois effets énumère-t-il ?",
+        "answer": "Favoriser la motivation, favoriser l’engagement et probablement favoriser la réussite."
+      },
+      {
+        "question": "Quel mot rend la conclusion sur la réussite moins catégorique ?",
+        "answer": "Probablement : il ne la présente pas comme une conséquence garantie."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-plusieurs-chemins",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 650.2,
+    "end": 683.5,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional round-table: question and response",
+    "title": "Rejoindre les personnes de différentes façons",
+    "topic": "Inclusion et variété des approches",
+    "difficulty": "C2",
+    "transcript": "Et toi, Julie, qu'est-ce que tu en penses ? Pourquoi c'est important de dynamiser l'apprentissage ? En fait, on parle beaucoup depuis plusieurs années de la conception universelle d'apprentissage qui demande à ce qu'on puisse aller chercher les élèves de différentes façons pour pouvoir non seulement aller chercher ceux et celles qui ont des difficultés d'apprentissage, mais aussi à plus large [expression incertaine] donner des outils multiples pour des mêmes situations. Mais pour moi, dynamiser, c'est ça. Donc, on rentre tout à fait dans la conception universelle d'apprentissage, d'une part.",
+    "uncertainties": [
+      {
+        "text": "[expression incertaine]",
+        "reason": "L’expression suivant à plus large est mal reconnue dans les deux transcriptions. La compréhension du principe général ne dépend pas de ce mot."
+      }
+    ],
+    "reformulation": "La participante relie le fait de rendre l’apprentissage plus vivant à une démarche qui propose plusieurs façons d’y accéder. Elle souhaite rejoindre les personnes rencontrant des difficultés, tout en offrant une variété d’outils qui peut servir plus largement. Aucun savoir préalable sur la théorie citée n’est nécessaire pour comprendre cette idée.",
+    "summary": "Varier les façons d’entrer dans une activité peut aider des personnes aux besoins différents.",
+    "expressions": [
+      {
+        "surface": "aller chercher les élèves",
+        "expression": "aller chercher quelqu’un",
+        "definition": "Ici, rejoindre la personne, éveiller son intérêt ou lui permettre de participer ; le sens n’est pas celui d’un déplacement pour la ramener.",
+        "example": "Une autre manière d’expliquer peut aller chercher des personnes qui restaient en retrait."
+      },
+      {
+        "surface": "ceux et celles",
+        "expression": "ceux et celles",
+        "definition": "Formulation inclusive désignant les personnes concernées sans changer de groupe au milieu de la phrase.",
+        "example": "Ceux et celles qui ont une question peuvent intervenir."
+      },
+      {
+        "surface": "on rentre tout à fait dans",
+        "expression": "rentrer dans une démarche",
+        "definition": "S’inscrire dans une logique ou un cadre d’action. Il ne s’agit pas d’entrer physiquement dans un lieu.",
+        "example": "Cette adaptation rentre dans notre démarche d’accueil."
+      },
+      {
+        "surface": "d'une part",
+        "expression": "d’une part",
+        "definition": "Annonce une première partie du raisonnement, qui peut être suivie de d’autre part.",
+        "example": "D’une part, il faut expliquer ; d’autre part, il faut laisser essayer."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Pourquoi proposer différentes façons d’aborder les apprentissages ?",
+        "answer": "Pour rejoindre des élèves ayant des besoins ou des façons de participer différents."
+      },
+      {
+        "question": "Quel groupe est explicitement cité parmi les personnes à rejoindre ?",
+        "answer": "Les personnes qui ont des difficultés d’apprentissage."
+      },
+      {
+        "question": "La participante propose-t-elle un seul outil identique pour tout le monde ?",
+        "answer": "Non. Elle parle d’outils multiples et de différentes façons de rejoindre les élèves."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-propre-couleur",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 683.55,
+    "end": 716.4,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional round-table: extended response",
+    "title": "Mettre sa propre couleur dans ce qu’on fait",
+    "topic": "Créativité et adaptation au changement",
+    "difficulty": "C1",
+    "transcript": "D'autre part, je crois qu'on a quand même vécu un traumatisme, tout le monde. C'est clair qu'il y en a certains qui étaient déjà plus à l'aise avec le numérique que d'autres. Mais je crois que dynamiser son enseignement à distance permet aussi de motiver l'enseignant parce qu'il va aller à la découverte de nouvelles façons de faire et ça, ça va amener son côté créatif. Ça va lui permettre de pouvoir aller mettre sa propre couleur dans les différentes façons de pouvoir aller chercher l'élève. Intéressant.",
+    "uncertainties": [],
+    "reformulation": "La participante reconnaît le caractère déstabilisant du changement et les différences d’aisance avec les outils numériques. Elle voit cependant une possibilité positive : découvrir de nouvelles méthodes peut aussi stimuler la motivation et la créativité de l’enseignant. Celui-ci peut alors imprimer davantage son style personnel aux activités.",
+    "summary": "L’adaptation au numérique peut être déstabilisante, mais aussi ouvrir un espace de créativité personnelle.",
+    "expressions": [
+      {
+        "surface": "plus à l'aise",
+        "expression": "être à l’aise avec",
+        "definition": "Se sentir suffisamment familier et en confiance pour utiliser quelque chose ou agir dans une situation.",
+        "example": "Je suis plus à l’aise avec cet outil depuis que je l’ai essayé."
+      },
+      {
+        "surface": "de nouvelles façons de faire",
+        "expression": "une façon de faire",
+        "definition": "Une méthode ou une manière d’organiser une activité, souvent utilisée dans le langage professionnel courant.",
+        "example": "On pourrait essayer une autre façon de faire."
+      },
+      {
+        "surface": "mettre sa propre couleur",
+        "expression": "mettre sa couleur",
+        "definition": "Apporter son style, sa personnalité ou sa touche personnelle. L’expression est figurée.",
+        "example": "Chaque animateur peut mettre sa couleur dans la rencontre."
+      },
+      {
+        "surface": "son côté créatif",
+        "expression": "son côté créatif",
+        "definition": "La dimension de sa personnalité qui imagine et invente des solutions ou des formes nouvelles.",
+        "example": "Ce projet lui permet d’exprimer son côté créatif."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Les personnes étaient-elles toutes également à l’aise avec le numérique ?",
+        "answer": "Non. Certaines l’étaient davantage que d’autres."
+      },
+      {
+        "question": "Comment de nouvelles façons de faire peuvent-elles agir sur l’enseignant ?",
+        "answer": "Elles peuvent le motiver et stimuler son côté créatif."
+      },
+      {
+        "question": "Que signifie mettre sa propre couleur dans ce contexte ?",
+        "answer": "Apporter son style ou sa touche personnelle à sa manière d’enseigner et de rejoindre les élèves."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-faire-participer",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 716.45,
+    "end": 756.9,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional round-table: question and response",
+    "title": "Ne pas oublier les élèves dans la discussion",
+    "topic": "Participation et collaboration",
+    "difficulty": "C2",
+    "transcript": "Toi, Richard, as-tu quelque chose à dire là-dessus ? Est-ce que c'est important pour toi, la dynamique ou la dynamisation de l'apprentissage ? As-tu un point de vue là-dessus ? J'en ai un, mais je vais le garder pour moi-même parce qu'il y a des gens qui ont vraiment réfléchi à ça. Mais si je peux me permettre, on parle beaucoup de l'implication des profs. On fait peu mention de l'implication des élèves. Puis des élèves qui sont plus engagés, je pense, c'est les élèves qui sont plus motivés. Donc, n'hésitez pas à poser des questions ouvertes, les faire travailler en petites équipes, en équipe, demander leur collaboration. Plusieurs d'entre eux ont des connaissances techniques qui pourraient [enchaînement incertain] aider. Donc, n'oubliez pas les élèves.",
+    "uncertainties": [
+      {
+        "text": "[enchaînement incertain]",
+        "reason": "La reprise des pronoms avant aider est mal reconnue. Le type de connaissances évoqué et la proposition de collaboration restent explicites."
+      }
+    ],
+    "reformulation": "Interrogé sur son point de vue, le participant commence par une réserve puis recentre la discussion sur la participation des élèves. Il suggère de leur poser des questions ouvertes, de les faire travailler en équipe et de solliciter leur collaboration, notamment leurs connaissances techniques. Il rappelle ainsi que le dynamisme d’une activité ne relève pas seulement du professeur.",
+    "summary": "La participation et les compétences des élèves peuvent elles aussi contribuer à rendre les activités plus vivantes.",
+    "expressions": [
+      {
+        "surface": "là-dessus",
+        "expression": "là-dessus",
+        "definition": "À propos de ce sujet précis. Dans cet échange, le mot ne désigne pas une position au-dessus d’un objet.",
+        "example": "J’aimerais connaître ton avis là-dessus."
+      },
+      {
+        "surface": "si je peux me permettre",
+        "expression": "si je peux me permettre",
+        "definition": "Formule polie pour ajouter une remarque, une nuance ou un point de vue qui déplace légèrement la discussion.",
+        "example": "Si je peux me permettre, il manque peut-être le point de vue des usagers."
+      },
+      {
+        "surface": "On fait peu mention",
+        "expression": "faire mention de",
+        "definition": "Évoquer ou citer quelque chose dans la discussion.",
+        "example": "On fait peu mention du travail de préparation."
+      },
+      {
+        "surface": "demander leur collaboration",
+        "expression": "demander la collaboration de",
+        "definition": "Inviter une personne à contribuer activement, plutôt que la considérer seulement comme destinataire.",
+        "example": "On peut demander la collaboration des participants pour tester l’idée."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quel point de vue le participant souhaite-t-il remettre davantage au centre ?",
+        "answer": "L’implication et la contribution des élèves, dont on parle moins que de celles des professeurs."
+      },
+      {
+        "question": "Quelles formes de participation propose-t-il ?",
+        "answer": "Des questions ouvertes, du travail en petites équipes et une collaboration des élèves."
+      },
+      {
+        "question": "Quelles compétences des élèves pourraient aussi être utiles ?",
+        "answer": "Leurs connaissances techniques."
+      }
+    ]
+  },
+  {
+    "id": "qc-podga-initiatives-video",
+    "sourceId": "podga-02",
+    "sourceRecording": "podga-02.mp3",
+    "start": 757.3,
+    "end": 802.9,
+    "boundaryChecked": true,
+    "privacyChecked": true,
+    "transcriptStatus": "local-asr-compared",
+    "recordingKind": "professional round-table: transition, question and response",
+    "title": "Une autre manière de rendre les activités vivantes",
+    "topic": "Initiatives et communication vidéo",
+    "difficulty": "C1",
+    "transcript": "Effectivement, peut-être que de stimuler l'engagement, ça peut aussi rendre ça dynamique. Donc, c'est un peu comme la question qu'on voit à l'inverse. Donc, oui, merci. Dans un deuxième temps, j'aimerais vous poser quelles sont vos initiatives ou les éléments que vous avez mis de l'avant dans vos milieux pour justement stimuler la dynamisation de l'apprentissage et surtout l'engagement, soit des élèves ou l'engagement des enseignants. Donc, Richard, est-ce que tu peux nous faire un portrait de qu'est-ce qui se fait en ce moment dans les communautés des après-cours? Absolument. On sait que, par exemple, en francisation, francisation alpha, l'importance de l'enseignant est prépondérante. Donc, on utilise YouTube, les profs s'enregistrent et donnent les leçons sur YouTube.",
+    "uncertainties": [],
+    "reformulation": "L’animateur observe que le lien peut fonctionner dans les deux sens : des activités vivantes soutiennent l’engagement, et la participation peut rendre les activités plus dynamiques. Il demande ensuite des exemples d’initiatives. Le participant cite l’usage de vidéos enregistrées par les enseignants et diffusées sur YouTube, dans un contexte où leur présence demeure importante.",
+    "summary": "L’échange passe des raisons générales d’impliquer les personnes à un exemple concret : les leçons vidéo enregistrées par les enseignants.",
+    "expressions": [
+      {
+        "surface": "à l'inverse",
+        "expression": "voir la question à l’inverse",
+        "definition": "Examiner la relation dans l’autre sens, en échangeant ce qui est présenté comme cause et comme effet.",
+        "example": "On peut aussi voir la question à l’inverse : la confiance rend la participation plus facile."
+      },
+      {
+        "surface": "mis de l'avant",
+        "expression": "mettre de l’avant",
+        "definition": "Présenter, proposer ou promouvoir une idée ou une initiative ; tournure très courante au Québec.",
+        "example": "L’équipe a mis de l’avant une nouvelle façon d’accueillir les participants."
+      },
+      {
+        "surface": "faire un portrait",
+        "expression": "faire un portrait de",
+        "definition": "Donner une vue d’ensemble descriptive d’une situation, sans réaliser un dessin.",
+        "example": "Peux-tu nous faire un portrait de ce qui a changé ?"
+      },
+      {
+        "surface": "prépondérante",
+        "expression": "avoir une importance prépondérante",
+        "definition": "Jouer un rôle particulièrement important par rapport aux autres éléments.",
+        "example": "La confiance peut avoir une importance prépondérante dans une nouvelle équipe."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Quelle relation l’animateur propose-t-il de regarder dans l’autre sens ?",
+        "answer": "Le lien entre dynamisme et engagement : stimuler l’engagement peut aussi rendre l’activité plus dynamique."
+      },
+      {
+        "question": "Que demande-t-il au groupe après cette remarque ?",
+        "answer": "Des exemples d’initiatives ou de pratiques mises en place dans leurs milieux."
+      },
+      {
+        "question": "Quel usage concret de YouTube est décrit à la fin ?",
+        "answer": "Les enseignants s’enregistrent et y diffusent des leçons."
+      }
+    ]
+  }
+]

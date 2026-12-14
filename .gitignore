@@ -42,3 +42,9 @@ coverage/
 
 # Env files
 .env
+
+# Development-only audio originals, models and processing dependencies
+.local-media/
+.local-tools/
+__pycache__/
+*.pyc

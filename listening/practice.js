@@ -43,11 +43,19 @@
     activity.innerHTML = `<article class="card">${body}<div class="actions"><button class="primary" id="next">Next recording</button></div>${attribution()}</article>`;
     document.getElementById('next').addEventListener('click', next);
   }
-  document.querySelectorAll('[data-tab]').forEach(button => button.addEventListener('click', () => {
-    tab = button.dataset.tab;
-    document.querySelectorAll('[data-tab]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  const tabs = [...document.querySelectorAll('[data-tab]')];
+  function selectFromHash() {
+    const requested = location.hash.slice(1);
+    tab = tabs.some(button => button.dataset.tab === requested) ? requested : 'listen';
+    tabs.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.tab === tab)));
     render();
+  }
+  tabs.forEach(button => button.addEventListener('click', () => {
+    if (location.hash.slice(1) === button.dataset.tab) selectFromHash();
+    else location.hash = button.dataset.tab;
   }));
+  window.addEventListener('hashchange', selectFromHash);
+  selectFromHash();
   fetch('clips.json').then(response => { if (!response.ok) throw new Error(); return response.json(); }).then(data => {
     clips = data.clips;
     if (!clips.length) throw new Error();

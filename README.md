@@ -1,5 +1,9 @@
 # Word Randomizer + offline speaking practice
 
+## Current practice interface
+
+The speaking and Québec listening screens now offer simplified, unsaved exercises. Québec French includes listening comprehension, dictation, spoken retelling, and links to learner-oriented videos. Recordings are local, authentic Québec voices and are mainly advanced; videos require internet access. The previous progress data is not deleted, but the new interface does not use it. The sections below describe the earlier implementation and its underlying content and infrastructure; references to history, progress, recording, filters, and backup controls no longer describe the current interface.
+
 Run `npm ci`, then `npm start`. Open `http://localhost:8080/` for the existing word application or `http://localhost:8080/speaking/` for speaking practice. `PORT` is optional and defaults to 8080.
 
 Advanced Quebec French Listening Comprehension is available at `http://localhost:8080/listening/`. It reuses the interface and vocabulary collection, adds authentic local MP3 listening, and keeps its own progress. See [the listening implementation and licensing report](listening/README.md) for the actual collection, access blockers, offline use and reusable Python/FFmpeg import pipeline.

@@ -1,5 +1,5 @@
-const CACHE = 'wordrandom-speaking-50baae58204dd912';
-const ASSETS = ['./', './index.html', './styles.css', './core.js', './app.js', './recordings.js', '../content/en-reformulation.json', '../content/fr-reformulation.json', '../content/en-impromptu.json', '../content/fr-impromptu.json'];
+const CACHE = 'wordrandom-speaking-ad7406c92e5c8210';
+const ASSETS = ['./', './index.html', './styles.css', './practice.js', './core.js', './app.js', './recordings.js', '../content/en-reformulation.json', '../content/fr-reformulation.json', '../content/en-impromptu.json', '../content/fr-impromptu.json'];
 self.addEventListener('install', event => {
     event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
